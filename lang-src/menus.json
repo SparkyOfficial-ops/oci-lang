@@ -322,5 +322,563 @@
     "ru": "Shift+ЛКМ — удалить",
     "uk": "Shift+ЛКМ — видалити",
     "ja": "Shift+左クリック — 削除"
+  },
+  "menu.players-title": {
+    "en": "World players",
+    "ru": "Игроки мира",
+    "uk": "Гравці світу",
+    "ja": "ワールドのプレイヤー"
+  },
+  "menu.settings-players": {
+    "en": "World players",
+    "ru": "Игроки мира",
+    "uk": "Гравці світу",
+    "ja": "ワールドのプレイヤー"
+  },
+  "menu.settings-players-lore": {
+    "en": "Rights, whitelist, ban, kick and world transfer",
+    "ru": "Права, вайтлист, бан, кик и передача мира",
+    "uk": "Права, вайтлист, бан, кік і передача світу",
+    "ja": "権限、ホワイトリスト、BAN、キック、ワールド譲渡"
+  },
+  "menu.settings-entities": {
+    "en": "World entities",
+    "ru": "Сущности мира",
+    "uk": "Сутності світу",
+    "ja": "ワールドのエンティティ"
+  },
+  "menu.settings-entities-lore": {
+    "en": "List of mobs, displays and click zones",
+    "ru": "Список мобов, дисплеев и зон клика",
+    "uk": "Список мобів, дисплеїв і зон кліку",
+    "ja": "モブ、ディスプレイ、クリックゾーンの一覧"
+  },
+  "menu.prev": {
+    "en": "◀ Back",
+    "ru": "◀ Назад",
+    "uk": "◀ Назад",
+    "ja": "◀ 戻る"
+  },
+  "menu.filter-label": {
+    "en": "Filter: {filter}",
+    "ru": "Фильтр: {filter}",
+    "uk": "Фільтр: {filter}",
+    "ja": "フィルター: {filter}"
+  },
+  "menu.filter-hint": {
+    "en": "LMB — switch filter",
+    "ru": "ЛКМ — переключить фильтр",
+    "uk": "ЛКМ — перемкнути фільтр",
+    "ja": "左クリック — フィルターを切り替え"
+  },
+  "menu.filter-player-all": {
+    "en": "All",
+    "ru": "Все",
+    "uk": "Усі",
+    "ja": "すべて"
+  },
+  "menu.filter-player-online": {
+    "en": "In world",
+    "ru": "В мире",
+    "uk": "У світі",
+    "ja": "ワールド内"
+  },
+  "menu.filter-player-builders": {
+    "en": "Builders",
+    "ru": "Строители",
+    "uk": "Будівельники",
+    "ja": "建築者"
+  },
+  "menu.filter-player-developers": {
+    "en": "Developers",
+    "ru": "Разработчики",
+    "uk": "Розробники",
+    "ja": "開発者"
+  },
+  "menu.filter-player-moderators": {
+    "en": "Moderators",
+    "ru": "Модераторы",
+    "uk": "Модератори",
+    "ja": "モデレーター"
+  },
+  "menu.filter-player-whitelist": {
+    "en": "Whitelist",
+    "ru": "Белый список",
+    "uk": "Білий список",
+    "ja": "ホワイトリスト"
+  },
+  "menu.filter-player-banned": {
+    "en": "Banned",
+    "ru": "Забанены",
+    "uk": "Забанені",
+    "ja": "BAN済み"
+  },
+  "menu.filter-entity-all": {
+    "en": "All",
+    "ru": "Все",
+    "uk": "Усі",
+    "ja": "すべて"
+  },
+  "menu.filter-entity-mobs": {
+    "en": "Mobs",
+    "ru": "Мобы",
+    "uk": "Моби",
+    "ja": "モブ"
+  },
+  "menu.filter-entity-displays": {
+    "en": "Displays",
+    "ru": "Дисплеи",
+    "uk": "Дисплеї",
+    "ja": "ディスプレイ"
+  },
+  "menu.filter-entity-interactions": {
+    "en": "Click zones",
+    "ru": "Зоны клика",
+    "uk": "Зони кліку",
+    "ja": "クリックゾーン"
+  },
+  "menu.filter-entity-items": {
+    "en": "Items",
+    "ru": "Предметы",
+    "uk": "Предмети",
+    "ja": "アイテム"
+  },
+  "menu.filter-entity-vehicles": {
+    "en": "Vehicles",
+    "ru": "Транспорт",
+    "uk": "Транспорт",
+    "ja": "乗り物"
+  },
+  "menu.filter-entity-other": {
+    "en": "Other",
+    "ru": "Прочее",
+    "uk": "Інше",
+    "ja": "その他"
+  },
+  "menu.player-title": {
+    "en": "Player: {player}",
+    "ru": "Игрок: {player}",
+    "uk": "Гравець: {player}",
+    "ja": "プレイヤー: {player}"
+  },
+  "menu.players-teleported-to-you": {
+    "en": "{player} was teleported to you",
+    "ru": "Игрок {player} телепортирован к вам",
+    "uk": "Гравця {player} телепортовано до вас",
+    "ja": "{player} をあなたの元へテレポートしました"
+  },
+  "menu.role-builder": {
+    "en": "Builder",
+    "ru": "Строитель",
+    "uk": "Будівельник",
+    "ja": "建築者"
+  },
+  "menu.role-builder-lore": {
+    "en": "Right to build in Build mode",
+    "ru": "Право строить в режиме Build",
+    "uk": "Право будувати в режимі Build",
+    "ja": "Build モードで建築する権限"
+  },
+  "menu.role-developer": {
+    "en": "Developer",
+    "ru": "Разработчик",
+    "uk": "Розробник",
+    "ja": "開発者"
+  },
+  "menu.role-developer-lore": {
+    "en": "Access to /dev and world code",
+    "ru": "Доступ к /dev и коду мира",
+    "uk": "Доступ до /dev і коду світу",
+    "ja": "/dev とワールドコードへのアクセス"
+  },
+  "menu.role-moderator": {
+    "en": "Moderator",
+    "ru": "Модератор",
+    "uk": "Модератор",
+    "ja": "モデレーター"
+  },
+  "menu.role-moderator-lore": {
+    "en": "Right to kick and mute in the world",
+    "ru": "Право кикать и мутить в мире",
+    "uk": "Право кікати та мутити у світі",
+    "ja": "ワールドでキックとミュートを行う権限"
+  },
+  "menu.role-whitelist": {
+    "en": "Whitelist",
+    "ru": "Белый список",
+    "uk": "Білий список",
+    "ja": "ホワイトリスト"
+  },
+  "menu.role-whitelist-lore": {
+    "en": "Access to a private world",
+    "ru": "Доступ в приватный мир",
+    "uk": "Доступ до приватного світу",
+    "ja": "非公開ワールドへのアクセス"
+  },
+  "menu.role-guest": {
+    "en": "Guest",
+    "ru": "Гость",
+    "uk": "Гість",
+    "ja": "ゲスト"
+  },
+  "menu.role-flight": {
+    "en": "Flight",
+    "ru": "Полёт",
+    "uk": "Політ",
+    "ja": "飛行"
+  },
+  "menu.role-flight-lore": {
+    "en": "Toggle flight for the player",
+    "ru": "Включить/выключить полёт игроку",
+    "uk": "Увімкнути/вимкнути політ гравцю",
+    "ja": "プレイヤーの飛行を切り替え"
+  },
+  "menu.role-kick": {
+    "en": "Kick from world",
+    "ru": "Кикнуть из мира",
+    "uk": "Кікнути зі світу",
+    "ja": "ワールドからキック"
+  },
+  "menu.role-kick-lore": {
+    "en": "Send the player to the lobby",
+    "ru": "Отправить игрока в лобби",
+    "uk": "Відправити гравця в лобі",
+    "ja": "プレイヤーをロビーへ送る"
+  },
+  "menu.role-ban": {
+    "en": "Ban in world",
+    "ru": "Забанить в мире",
+    "uk": "Забанити у світі",
+    "ja": "ワールドで BAN"
+  },
+  "menu.role-ban-lore": {
+    "en": "Forbid joining this world",
+    "ru": "Запретить вход в этот мир",
+    "uk": "Заборонити вхід у цей світ",
+    "ja": "このワールドへの入室を禁止"
+  },
+  "menu.role-unban": {
+    "en": "Unban",
+    "ru": "Разбанить",
+    "uk": "Розбанити",
+    "ja": "BAN 解除"
+  },
+  "menu.role-unban-lore": {
+    "en": "Lift the ban from this world",
+    "ru": "Снять блокировку входа в мир",
+    "uk": "Зняти блокування входу у світ",
+    "ja": "このワールドへの入室禁止を解除"
+  },
+  "menu.role-transfer": {
+    "en": "Transfer ownership",
+    "ru": "Передать права владельца",
+    "uk": "Передати права власника",
+    "ja": "所有権を譲渡"
+  },
+  "menu.role-transfer-lore": {
+    "en": "Make {player} the new world owner",
+    "ru": "Сделать {player} новым владельцем мира",
+    "uk": "Зробити {player} новим власником світу",
+    "ja": "{player} を新しいワールドの所有者にする"
+  },
+  "menu.transfer-title": {
+    "en": "Transfer world to {player}?",
+    "ru": "Передать мир {player}?",
+    "uk": "Передати світ {player}?",
+    "ja": "ワールドを {player} に譲渡しますか？"
+  },
+  "menu.transfer-confirm": {
+    "en": "Confirm transfer",
+    "ru": "Подтвердить передачу",
+    "uk": "Підтвердити передачу",
+    "ja": "譲渡を確定"
+  },
+  "menu.transfer-confirm-lore": {
+    "en": "You will lose ownership of world #{id}",
+    "ru": "Вы потеряете права владельца мира #{id}",
+    "uk": "Ви втратите права власника світу #{id}",
+    "ja": "ワールド #{id} の所有権を失います"
+  },
+  "menu.transfer-cancel": {
+    "en": "Cancel",
+    "ru": "Отмена",
+    "uk": "Скасувати",
+    "ja": "キャンセル"
+  },
+  "menu.transfer-cancel-lore": {
+    "en": "Back to player management",
+    "ru": "Вернуться к управлению игроком",
+    "uk": "Повернутися до керування гравцем",
+    "ja": "プレイヤー管理に戻る"
+  },
+  "menu.entity-leave-dev": {
+    "en": "Leave /dev first",
+    "ru": "Сначала выйдите из /dev",
+    "uk": "Спершу вийдіть із /dev",
+    "ja": "先に /dev を抜けてください"
+  },
+  "menu.entity-no-tp-dev": {
+    "en": "Cannot teleport here from /dev",
+    "ru": "Нельзя телепортировать сюда из /dev",
+    "uk": "Не можна телепортувати сюди з /dev",
+    "ja": "/dev からここへテレポートできません"
+  },
+  "menu.entity-teleported-to-you": {
+    "en": "Entity teleported to you",
+    "ru": "Сущность телепортирована к вам",
+    "uk": "Сутність телепортовано до вас",
+    "ja": "エンティティをあなたの元へテレポートしました"
+  },
+  "menu.entity-removed": {
+    "en": "Entity removed",
+    "ru": "Сущность удалена",
+    "uk": "Сутність видалено",
+    "ja": "エンティティを削除しました"
+  },
+  "menu.entities-title": {
+    "en": "World entities ({page}/{pages})",
+    "ru": "Сущности мира ({page}/{pages})",
+    "uk": "Сутності світу ({page}/{pages})",
+    "ja": "ワールドのエンティティ ({page}/{pages})"
+  },
+  "menu.entities-remove-all": {
+    "en": "Remove all ({count})",
+    "ru": "Удалить всех ({count})",
+    "uk": "Видалити всіх ({count})",
+    "ja": "すべて削除 ({count})"
+  },
+  "menu.entities-remove-all-lore": {
+    "en": "Asks for confirmation before deleting",
+    "ru": "Попросит подтверждение перед удалением",
+    "uk": "Попросить підтвердження перед видаленням",
+    "ja": "削除前に確認を求めます"
+  },
+  "menu.entities-removed": {
+    "en": "Entities removed: {count}",
+    "ru": "Удалено сущностей: {count}",
+    "uk": "Видалено сутностей: {count}",
+    "ja": "削除したエンティティ: {count}"
+  },
+  "menu.entities-confirm-title": {
+    "en": "Delete entities?",
+    "ru": "Удалить сущности?",
+    "uk": "Видалити сутності?",
+    "ja": "エンティティを削除しますか？"
+  },
+  "menu.entities-confirm": {
+    "en": "Confirm deletion",
+    "ru": "Подтвердить удаление",
+    "uk": "Підтвердити видалення",
+    "ja": "削除を確定"
+  },
+  "menu.entities-confirm-lore": {
+    "en": "Will be deleted: {count}",
+    "ru": "Будет удалено: {count}",
+    "uk": "Буде видалено: {count}",
+    "ja": "削除予定: {count}"
+  },
+  "menu.entities-cancel": {
+    "en": "Cancel",
+    "ru": "Отмена",
+    "uk": "Скасувати",
+    "ja": "キャンセル"
+  },
+  "menu.entities-cancel-lore": {
+    "en": "Back to the list",
+    "ru": "Вернуться к списку",
+    "uk": "Повернутися до списку",
+    "ja": "一覧に戻る"
+  },
+  "menu.status-banned": {
+    "en": "Banned",
+    "ru": "Забанен",
+    "uk": "Забанений",
+    "ja": "BAN済み"
+  },
+  "menu.status-online": {
+    "en": "In world",
+    "ru": "В мире",
+    "uk": "У світі",
+    "ja": "ワールド内"
+  },
+  "menu.status-offline": {
+    "en": "Offline",
+    "ru": "Оффлайн",
+    "uk": "Офлайн",
+    "ja": "オフライン"
+  },
+  "menu.head-status": {
+    "en": "Status: {status}",
+    "ru": "Статус: {status}",
+    "uk": "Статус: {status}",
+    "ja": "ステータス: {status}"
+  },
+  "menu.head-roles": {
+    "en": "Roles: {roles}",
+    "ru": "Роли: {roles}",
+    "uk": "Ролі: {roles}",
+    "ja": "役割: {roles}"
+  },
+  "menu.head-left": {
+    "en": "LMB — manage rights",
+    "ru": "ЛКМ — управление правами",
+    "uk": "ЛКМ — керування правами",
+    "ja": "左クリック — 権限を管理"
+  },
+  "menu.head-right": {
+    "en": "RMB — teleport to player",
+    "ru": "ПКМ — телепорт к игроку",
+    "uk": "ПКМ — телепорт до гравця",
+    "ja": "右クリック — プレイヤーの元へ"
+  },
+  "menu.head-shift-right": {
+    "en": "Shift+RMB — teleport to yourself",
+    "ru": "Shift+ПКМ — телепорт к себе",
+    "uk": "Shift+ПКМ — телепорт до себе",
+    "ja": "Shift+右クリック — 自分の元へ"
+  },
+  "menu.entity-type": {
+    "en": "Type: {type}",
+    "ru": "Тип: {type}",
+    "uk": "Тип: {type}",
+    "ja": "種類: {type}"
+  },
+  "menu.entity-coords": {
+    "en": "Coordinates: {x}, {y}, {z}",
+    "ru": "Координаты: {x}, {y}, {z}",
+    "uk": "Координати: {x}, {y}, {z}",
+    "ja": "座標: {x}, {y}, {z}"
+  },
+  "menu.entity-left": {
+    "en": "LMB — teleport to entity",
+    "ru": "ЛКМ — телепорт к сущности",
+    "uk": "ЛКМ — телепорт до сутності",
+    "ja": "左クリック — エンティティの元へ"
+  },
+  "menu.entity-right": {
+    "en": "RMB — teleport to yourself",
+    "ru": "ПКМ — телепорт к себе",
+    "uk": "ПКМ — телепорт до себе",
+    "ja": "右クリック — 自分の元へ"
+  },
+  "menu.entity-shift-left": {
+    "en": "Shift+LMB — delete",
+    "ru": "Shift+ЛКМ — удалить",
+    "uk": "Shift+ЛКМ — видалити",
+    "ja": "Shift+左クリック — 削除"
+  },
+  "menu.toggle-on": {
+    "en": "On",
+    "ru": "Вкл",
+    "uk": "Увімк",
+    "ja": "オン"
+  },
+  "menu.toggle-off": {
+    "en": "Off",
+    "ru": "Выкл",
+    "uk": "Вимк",
+    "ja": "オフ"
+  },
+  "menu.toggle-hint": {
+    "en": "LMB — toggle",
+    "ru": "ЛКМ — переключить",
+    "uk": "ЛКМ — перемкнути",
+    "ja": "左クリック — 切り替え"
+  },
+  "catalog.shelf.all": {
+    "en": "All worlds",
+    "ru": "Все миры",
+    "uk": "Усі світи",
+    "ja": "すべてのワールド"
+  },
+  "catalog.shelf.favorites": {
+    "en": "Favorites",
+    "ru": "Избранное",
+    "uk": "Обране",
+    "ja": "お気に入り"
+  },
+  "catalog.shelf.parkour": {
+    "en": "Parkour",
+    "ru": "Паркур",
+    "uk": "Паркур",
+    "ja": "パルクール"
+  },
+  "catalog.shelf.rpg": {
+    "en": "RPG / Quests",
+    "ru": "RPG / Квесты",
+    "uk": "RPG / Квести",
+    "ja": "RPG / クエスト"
+  },
+  "catalog.shelf.pvp": {
+    "en": "PvP Arenas",
+    "ru": "PvP Арены",
+    "uk": "PvP Арени",
+    "ja": "PvP アリーナ"
+  },
+  "catalog.shelf.tycoon": {
+    "en": "Tycoons / Simulators",
+    "ru": "Тайкуны / Симуляторы",
+    "uk": "Тайкуни / Симулятори",
+    "ja": "タイクーン / シミュレーター"
+  },
+  "catalog.shelf.minigame": {
+    "en": "Minigames",
+    "ru": "Мини-игры",
+    "uk": "Міні-ігри",
+    "ja": "ミニゲーム"
+  },
+  "catalog.shelf.new_week": {
+    "en": "New this week",
+    "ru": "Новинка недели",
+    "uk": "Новинка тижня",
+    "ja": "今週の新着"
+  },
+  "catalog.shelf.trending": {
+    "en": "Trending",
+    "ru": "Тренды",
+    "uk": "Тренди",
+    "ja": "トレンド"
+  },
+  "catalog.shelf.featured": {
+    "en": "Staff picks",
+    "ru": "Выбор администрации",
+    "uk": "Вибір адміністрації",
+    "ja": "運営おすすめ"
+  },
+  "catalog.genre.parkour": {
+    "en": "Parkour",
+    "ru": "Паркур",
+    "uk": "Паркур",
+    "ja": "パルクール"
+  },
+  "catalog.genre.rpg": {
+    "en": "RPG / Quests",
+    "ru": "RPG / Квесты",
+    "uk": "RPG / Квести",
+    "ja": "RPG / クエスト"
+  },
+  "catalog.genre.pvp": {
+    "en": "PvP Arenas",
+    "ru": "PvP Арены",
+    "uk": "PvP Арени",
+    "ja": "PvP アリーナ"
+  },
+  "catalog.genre.tycoon": {
+    "en": "Tycoons / Simulators",
+    "ru": "Тайкуны / Симуляторы",
+    "uk": "Тайкуни / Симулятори",
+    "ja": "タイクーン / シミュレーター"
+  },
+  "catalog.genre.minigame": {
+    "en": "Minigames",
+    "ru": "Мини-игры",
+    "uk": "Міні-ігри",
+    "ja": "ミニゲーム"
+  },
+  "catalog.genre.sandbox": {
+    "en": "Sandbox",
+    "ru": "Песочница",
+    "uk": "Пісочниця",
+    "ja": "サンドボックス"
   }
 }

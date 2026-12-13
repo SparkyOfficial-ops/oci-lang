@@ -340,5 +340,119 @@
     "ru": "Прочность: {amount}.",
     "uk": "Міцність: {amount}.",
     "ja": "耐久値: {amount}。"
+  },
+  "cmd.edit-no-name": {
+    "en": "The item has no name.",
+    "ru": "У предмета нет названия.",
+    "uk": "У предмета немає назви.",
+    "ja": "アイテムに名前がありません。"
+  },
+  "cmd.edit-too-long": {
+    "en": "Text is too long (limit: {limit} characters).",
+    "ru": "Слишком длинный текст (лимит: {limit} символов).",
+    "uk": "Занадто довгий текст (ліміт: {limit} символів).",
+    "ja": "テキストが長すぎます（上限: {limit} 文字）。"
+  },
+  "cmd.edit-name-set": {
+    "en": "Name changed: ",
+    "ru": "Название изменено: ",
+    "uk": "Назву змінено: ",
+    "ja": "名前を変更しました: "
+  },
+  "cmd.edit-line-empty": {
+    "en": "Line #{line} is empty.",
+    "ru": "Строка #{line} пуста.",
+    "uk": "Рядок #{line} порожній.",
+    "ja": "{line} 行目は空です。"
+  },
+  "cmd.edit-line-set": {
+    "en": "Line #{line} set: ",
+    "ru": "Строка #{line} установлена: ",
+    "uk": "Рядок #{line} встановлено: ",
+    "ja": "{line} 行目を設定しました: "
+  },
+  "cmd.edit-lore-limit": {
+    "en": "Lore line limit reached ({limit}).",
+    "ru": "Достигнут лимит строк описания ({limit}).",
+    "uk": "Досягнуто ліміту рядків опису ({limit}).",
+    "ja": "説明の行数上限に達しました（{limit}）。"
+  },
+  "cmd.edit-line-added": {
+    "en": "Added line #{line}: ",
+    "ru": "Добавлена строка #{line}: ",
+    "uk": "Додано рядок #{line}: ",
+    "ja": "{line} 行目を追加しました: "
+  },
+  "cmd.edit-line-removed": {
+    "en": "Line #{line} removed.",
+    "ru": "Строка #{line} удалена.",
+    "uk": "Рядок #{line} видалено.",
+    "ja": "{line} 行目を削除しました。"
+  },
+  "cmd.edit-glow-on": {
+    "en": "Glow enabled.",
+    "ru": "Свечение включено.",
+    "uk": "Світіння увімкнено.",
+    "ja": "発光をオンにしました。"
+  },
+  "cmd.edit-glow-off": {
+    "en": "Glow disabled.",
+    "ru": "Свечение отключено.",
+    "uk": "Світіння вимкнено.",
+    "ja": "発光をオフにしました。"
+  },
+  "cmd.edit-enchant-max": {
+    "en": "Maximum enchantment level: {level}.",
+    "ru": "Максимальный уровень чар: {level}.",
+    "uk": "Максимальний рівень чарів: {level}.",
+    "ja": "エンチャントの最大レベル: {level}。"
+  },
+  "cmd.edit-enchant-unknown": {
+    "en": "Unknown enchantment: {name}",
+    "ru": "Неизвестные чары: {name}",
+    "uk": "Невідомі чари: {name}",
+    "ja": "不明なエンチャント: {name}"
+  },
+  "cmd.edit-enchant-applied": {
+    "en": "Applied enchantment {enchant} {level}.",
+    "ru": "Наложены чары {enchant} {level}.",
+    "uk": "Накладено чари {enchant} {level}.",
+    "ja": "エンチャント {enchant} {level} を付与しました。"
+  },
+  "cmd.edit-enchant-removed": {
+    "en": "Removed enchantment {enchant}.",
+    "ru": "Сняты чары {enchant}.",
+    "uk": "Знято чари {enchant}.",
+    "ja": "エンチャント {enchant} を解除しました。"
+  },
+  "cmd.edit-enchants-cleared": {
+    "en": "All enchantments removed.",
+    "ru": "Все чары сняты.",
+    "uk": "Усі чари знято.",
+    "ja": "すべてのエンチャントを解除しました。"
+  },
+  "cmd.edit-cleared": {
+    "en": "Item name and lore cleared.",
+    "ru": "Название и описание предмета очищены.",
+    "uk": "Назву та опис предмета очищено.",
+    "ja": "アイテムの名前と説明を消去しました。"
+  },
+  "cmd.edit-help-1": {
+    "en": "/edit name <text> | lore <line> <text> | addlore <text> | removelore <line>",
+    "ru": "/edit name <текст> | lore <строка> <текст> | addlore <текст> | removelore <строка>",
+    "uk": "/edit name <текст> | lore <рядок> <текст> | addlore <текст> | removelore <рядок>",
+    "ja": "/edit name <テキスト> | lore <行> <テキスト> | addlore <テキスト> | removelore <行>"
+  },
+  "cmd.edit-help-2": {
+    "en": "/edit glow | unglow | enchant <enchant> <level> | unenchant <enchant> | clearenchants | clear",
+    "ru": "/edit glow | unglow | enchant <чары> <ур.> | unenchant <чары> | clearenchants | clear",
+    "uk": "/edit glow | unglow | enchant <чари> <рів.> | unenchant <чари> | clearenchants | clear",
+    "ja": "/edit glow | unglow | enchant <エンチャント> <レベル> | unenchant <エンチャント> | clearenchants | clear"
+  },
+  "cmd.edit-help-3": {
+    "en": "/edit durability <number> | maxdurability <number>",
+    "ru": "/edit durability <число> | maxdurability <число>",
+    "uk": "/edit durability <число> | maxdurability <число>",
+    "ja": "/edit durability <数値> | maxdurability <数値>"
   }
 }

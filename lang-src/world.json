@@ -22,5 +22,35 @@
     "ru": "Книга",
     "uk": "Книга",
     "ja": "本"
+  },
+  "world.owner-transferred": {
+    "en": "Ownership of the world was transferred to {player}.",
+    "ru": "Права владельца мира переданы игроку {player}.",
+    "uk": "Права власника світу передано гравцю {player}.",
+    "ja": "ワールドの所有権を {player} に譲渡しました。"
+  },
+  "world.owner-received": {
+    "en": "You are now the owner of {world} (#{id}).",
+    "ru": "Вы стали владельцем мира {world} (#{id}).",
+    "uk": "Ви стали власником світу {world} (#{id}).",
+    "ja": "あなたは {world} (#{id}) の所有者になりました。"
+  },
+  "world.info-public": {
+    "en": "public",
+    "ru": "публичный",
+    "uk": "публічний",
+    "ja": "公開"
+  },
+  "world.info-private": {
+    "en": "private",
+    "ru": "приватный",
+    "uk": "приватний",
+    "ja": "非公開"
+  },
+  "world.info-card": {
+    "en": "{world} (#{id}) · Owner: {owner} · Genre: {category} · Mode: {mode} · Access: {status} · Online: {online} · Likes: {likes}",
+    "ru": "{world} (#{id}) · Владелец: {owner} · Жанр: {category} · Режим: {mode} · Доступ: {status} · Онлайн: {online} · Лайки: {likes}",
+    "uk": "{world} (#{id}) · Власник: {owner} · Жанр: {category} · Режим: {mode} · Доступ: {status} · Онлайн: {online} · Лайки: {likes}",
+    "ja": "{world} (#{id}) · 所有者: {owner} · ジャンル: {category} · モード: {mode} · アクセス: {status} · オンライン: {online} · いいね: {likes}"
   }
 }
