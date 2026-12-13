@@ -1,0 +1,383 @@
+{
+  "prefix": {
+    "en": "<gradient:#5eead4:#38bdf8><bold>oci</bold></gradient> <dark_gray>\u00bb</dark_gray> ",
+    "ru": "<gradient:#5eead4:#38bdf8><bold>oci</bold></gradient> <dark_gray>\u00bb</dark_gray> ",
+    "uk": "<gradient:#5eead4:#38bdf8><bold>oci</bold></gradient> <dark_gray>\u00bb</dark_gray> ",
+    "ja": "<gradient:#5eead4:#38bdf8><bold>oci</bold></gradient> <dark_gray>\u00bb</dark_gray> "
+  },
+  "no-permission": {
+    "en": "{prefix}<red>Not enough permissions.",
+    "ru": "{prefix}<red>Недостаточно прав.",
+    "uk": "{prefix}<red>Недостатньо прав.",
+    "ja": "{prefix}<red>権限が足りません。"
+  },
+  "only-player": {
+    "en": "{prefix}<red>Only a player can run this command.",
+    "ru": "{prefix}<red>Эту команду может выполнить только игрок.",
+    "uk": "{prefix}<red>Цю команду може виконати лише гравець.",
+    "ja": "{prefix}<red>このコマンドはプレイヤーのみ実行できます。"
+  },
+  "creating": {
+    "en": "{prefix}<gray>Creating world <yellow>{terrain}</yellow>…",
+    "ru": "{prefix}<gray>Создаю мир <yellow>{terrain}</yellow>…",
+    "uk": "{prefix}<gray>Створюю світ <yellow>{terrain}</yellow>…",
+    "ja": "{prefix}<gray>ワールド <yellow>{terrain}</yellow> を作成中…"
+  },
+  "created": {
+    "en": "{prefix}<green>World <gold>{world}</gold> is ready. Join number: <aqua>{id}</aqua>.",
+    "ru": "{prefix}<green>Мир <gold>{world}</gold> готов. Номер для входа: <aqua>{id}</aqua>.",
+    "uk": "{prefix}<green>Світ <gold>{world}</gold> готовий. Номер для входу: <aqua>{id}</aqua>.",
+    "ja": "{prefix}<green>ワールド <gold>{world}</gold> の準備ができました。入室番号: <aqua>{id}</aqua>。"
+  },
+  "create-failed": {
+    "en": "{prefix}<red>The world was not created. Check the server console.",
+    "ru": "{prefix}<red>Мир не создался. Смотри консоль сервера.",
+    "uk": "{prefix}<red>Світ не створився. Дивись консоль сервера.",
+    "ja": "{prefix}<red>ワールドを作成できませんでした。サーバーコンソールを確認してください。"
+  },
+  "limit": {
+    "en": "{prefix}<red>World limit: <white>{limit}</white>.",
+    "ru": "{prefix}<red>Лимит миров: <white>{limit}</white>.",
+    "uk": "{prefix}<red>Ліміт світів: <white>{limit}</white>.",
+    "ja": "{prefix}<red>ワールド上限: <white>{limit}</white>。"
+  },
+  "no-world": {
+    "en": "{prefix}<red>No such world.",
+    "ru": "{prefix}<red>Такого мира нет.",
+    "uk": "{prefix}<red>Такого світу немає.",
+    "ja": "{prefix}<red>そのワールドはありません。"
+  },
+  "banned": {
+    "en": "{prefix}<red>You are banned from this world.",
+    "ru": "{prefix}<red>Тебе закрыт вход в этот мир.",
+    "uk": "{prefix}<red>Тобі закрито вхід у цей світ.",
+    "ja": "{prefix}<red>このワールドへの入室は禁止されています。"
+  },
+  "private": {
+    "en": "{prefix}<red>This world is closed.",
+    "ru": "{prefix}<red>Мир закрыт.",
+    "uk": "{prefix}<red>Світ закритий.",
+    "ja": "{prefix}<red>このワールドは非公開です。"
+  },
+  "joined": {
+    "en": "{prefix}<green>You are in world <gold>{world}</gold>.",
+    "ru": "{prefix}<green>Ты в мире <gold>{world}</gold>.",
+    "uk": "{prefix}<green>Ти у світі <gold>{world}</gold>.",
+    "ja": "{prefix}<green>ワールド <gold>{world}</gold> にいます。"
+  },
+  "lobby-missing": {
+    "en": "{prefix}<red>Lobby world <white>{world}</white> is not loaded.",
+    "ru": "{prefix}<red>Мир лобби <white>{world}</white> не загружен.",
+    "uk": "{prefix}<red>Світ лобі <white>{world}</white> не завантажено.",
+    "ja": "{prefix}<red>ロビーワールド <white>{world}</white> が読み込まれていません。"
+  },
+  "lobby": {
+    "en": "{prefix}<aqua>You are in the lobby.",
+    "ru": "{prefix}<aqua>Ты в лобби.",
+    "uk": "{prefix}<aqua>Ти в лобі.",
+    "ja": "{prefix}<aqua>ロビーにいます。"
+  },
+  "build-mode": {
+    "en": "{prefix}<yellow>Mode: <white>build</white>. You can build.",
+    "ru": "{prefix}<yellow>Режим <white>стройки</white>. Можно строить.",
+    "uk": "{prefix}<yellow>Режим <white>будівництва</white>. Можна будувати.",
+    "ja": "{prefix}<yellow>モード: <white>建築</white>。建築できます。"
+  },
+  "play-mode": {
+    "en": "{prefix}<green>Mode: <white>play</white>. Code is running.",
+    "ru": "{prefix}<green>Режим <white>игры</white>. Код запущен.",
+    "uk": "{prefix}<green>Режим <white>гри</white>. Код запущено.",
+    "ja": "{prefix}<green>モード: <white>プレイ</white>。コードが動作中です。"
+  },
+  "dev-mode": {
+    "en": "{prefix}<aqua>Code pad. The event is on the blue block, actions further east.",
+    "ru": "{prefix}<aqua>Площадка кода. Событие — на синей клетке, действия дальше на восток.",
+    "uk": "{prefix}<aqua>Майданчик коду. Подія — на синій клітинці, дії далі на схід.",
+    "ja": "{prefix}<aqua>コード広場。イベントは青いブロック、アクションはその東側です。"
+  },
+  "coding-off": {
+    "en": "{prefix}<red>Coding is disabled in config.yml.",
+    "ru": "{prefix}<red>Кодинг выключен в config.yml.",
+    "uk": "{prefix}<red>Кодинг вимкнено в config.yml.",
+    "ja": "{prefix}<red>コーディングは config.yml で無効です。"
+  },
+  "not-here": {
+    "en": "{prefix}<red>Stand inside your world.",
+    "ru": "{prefix}<red>Встань в свой мир.",
+    "uk": "{prefix}<red>Стань у свій світ.",
+    "ja": "{prefix}<red>自分のワールドに立ち入ってください。"
+  },
+  "not-owner": {
+    "en": "{prefix}<red>Only the world owner can do this.",
+    "ru": "{prefix}<red>Это может сделать владелец мира.",
+    "uk": "{prefix}<red>Це може зробити власник світу.",
+    "ja": "{prefix}<red>これはワールドの所有者のみ実行できます。"
+  },
+  "deleted": {
+    "en": "{prefix}<red>World <gold>{world}</gold> <dark_gray>#<aqua>{id}</aqua></dark_gray> deleted.",
+    "ru": "{prefix}<red>Мир <gold>{world}</gold> <dark_gray>#<aqua>{id}</aqua></dark_gray> удалён.",
+    "uk": "{prefix}<red>Світ <gold>{world}</gold> <dark_gray>#<aqua>{id}</aqua></dark_gray> видалено.",
+    "ja": "{prefix}<red>ワールド <gold>{world}</gold> <dark_gray>#<aqua>{id}</aqua></dark_gray> を削除しました。"
+  },
+  "liked": {
+    "en": "{prefix}<light_purple>World liked. Total: <white>{count}</white>.",
+    "ru": "{prefix}<light_purple>Мир отмечен. Всего: <white>{count}</white>.",
+    "uk": "{prefix}<light_purple>Світ відмічено. Всього: <white>{count}</white>.",
+    "ja": "{prefix}<light_purple>ワールドを評価しました。合計: <white>{count}</white>。"
+  },
+  "unliked": {
+    "en": "{prefix}<gray>Like removed.",
+    "ru": "{prefix}<gray>Отметка снята.",
+    "uk": "{prefix}<gray>Відмітку знято.",
+    "ja": "{prefix}<gray>評価を取り消しました。"
+  },
+  "ad-wait": {
+    "en": "{prefix}<yellow>You can advertise again in <white>{seconds}</white> s.",
+    "ru": "{prefix}<yellow>Рекламу можно отправить через <white>{seconds}</white> с.",
+    "uk": "{prefix}<yellow>Рекламу можна надіслати через <white>{seconds}</white> с.",
+    "ja": "{prefix}<yellow>宣伝は <white>{seconds}</white> 秒後に送信できます。"
+  },
+  "renamed": {
+    "en": "{prefix}<green>Name: <gold>{world}</gold>.",
+    "ru": "{prefix}<green>Название: <gold>{world}</gold>.",
+    "uk": "{prefix}<green>Назва: <gold>{world}</gold>.",
+    "ja": "{prefix}<green>名前: <gold>{world}</gold>。"
+  },
+  "described": {
+    "en": "{prefix}<green>Description saved.",
+    "ru": "{prefix}<green>Описание сохранено.",
+    "uk": "{prefix}<green>Опис збережено.",
+    "ja": "{prefix}<green>説明を保存しました。"
+  },
+  "player-offline": {
+    "en": "{prefix}<red>The player must join the server at least once.",
+    "ru": "{prefix}<red>Игрок должен зайти на сервер хотя бы один раз.",
+    "uk": "{prefix}<red>Гравець має зайти на сервер хоча б один раз.",
+    "ja": "{prefix}<red>プレイヤーは一度サーバーに参加する必要があります。"
+  },
+  "added": {
+    "en": "{prefix}<green><white>{player}</white> added.",
+    "ru": "{prefix}<green><white>{player}</white> добавлен.",
+    "uk": "{prefix}<green><white>{player}</white> додано.",
+    "ja": "{prefix}<green><white>{player}</white> を追加しました。"
+  },
+  "removed": {
+    "en": "{prefix}<yellow><white>{player}</white> removed.",
+    "ru": "{prefix}<yellow><white>{player}</white> убран.",
+    "uk": "{prefix}<yellow><white>{player}</white> прибрано.",
+    "ja": "{prefix}<yellow><white>{player}</white> を削除しました。"
+  },
+  "invalid-name": {
+    "en": "{prefix}<red>Name: 1 to 32 characters.",
+    "ru": "{prefix}<red>Название: от 1 до 32 символов.",
+    "uk": "{prefix}<red>Назва: від 1 до 32 символів.",
+    "ja": "{prefix}<red>名前は1〜32文字です。"
+  },
+  "invalid-text": {
+    "en": "{prefix}<red>Text is too short or too long.",
+    "ru": "{prefix}<red>Слишком короткий или длинный текст.",
+    "uk": "{prefix}<red>Занадто короткий або довгий текст.",
+    "ja": "{prefix}<red>テキストが短すぎるか長すぎます。"
+  },
+  "prompt-name": {
+    "en": "{prefix}<gold>Type the world name in chat.",
+    "ru": "{prefix}<gold>Напиши название мира в чат.",
+    "uk": "{prefix}<gold>Напиши назву світу в чат.",
+    "ja": "{prefix}<gold>チャットにワールド名を入力してください。"
+  },
+  "prompt-desc": {
+    "en": "{prefix}<gold>Type the world description in chat.",
+    "ru": "{prefix}<gold>Напиши описание мира в чат.",
+    "uk": "{prefix}<gold>Напиши опис світу в чат.",
+    "ja": "{prefix}<gold>チャットにワールドの説明を入力してください。"
+  },
+  "reloaded": {
+    "en": "{prefix}<green>Settings reloaded.",
+    "ru": "{prefix}<green>Настройки перечитаны.",
+    "uk": "{prefix}<green>Налаштування перечитано.",
+    "ja": "{prefix}<green>設定を再読み込みしました。"
+  },
+  "compass": {
+    "en": "Worlds",
+    "ru": "Миры",
+    "uk": "Світи",
+    "ja": "ワールド"
+  },
+  "compass-lore": {
+    "en": "RMB — menu",
+    "ru": "ПКМ — меню",
+    "uk": "ПКМ — меню",
+    "ja": "右クリック — メニュー"
+  },
+  "coding-help": {
+    "en": "{prefix}<aqua>Iron ingot</aqua> <gray>— variables. <yellow>Scaffolding</yellow> <gray>— new floor. A chest above the block is not placed: settings open in the menu.",
+    "ru": "{prefix}<aqua>Слиток железа</aqua> <gray>— переменные. <yellow>Строительные леса</yellow> <gray>— новый этаж. Сундук над блоком не ставится: настройки открываются меню.",
+    "uk": "{prefix}<aqua>Злиток заліза</aqua> <gray>— змінні. <yellow>Будівельні ліси</yellow> <gray>— новий поверх. Сундук над блоком не ставиться: налаштування відкриваються меню.",
+    "ja": "{prefix}<aqua>鉄インゴット</aqua> <gray>— 変数。<yellow>足場</yellow> <gray>— 新しい階。ブロック上のチェストは設置されません。設定はメニューで開きます。"
+  },
+  "chat": {
+    "en": "<gradient:#5eead4:#38bdf8>{player}</gradient><dark_gray>:</dark_gray> <white>{message}</white>",
+    "ru": "<gradient:#5eead4:#38bdf8>{player}</gradient><dark_gray>:</dark_gray> <white>{message}</white>",
+    "uk": "<gradient:#5eead4:#38bdf8>{player}</gradient><dark_gray>:</dark_gray> <white>{message}</white>",
+    "ja": "<gradient:#5eead4:#38bdf8>{player}</gradient><dark_gray>:</dark_gray> <white>{message}</white>"
+  },
+  "delete-confirm": {
+    "en": "{prefix}<red>Confirm the world deletion.",
+    "ru": "{prefix}<red>Подтверди удаление мира.",
+    "uk": "{prefix}<red>Підтверди видалення світу.",
+    "ja": "{prefix}<red>ワールドの削除を確認してください。"
+  },
+  "muted": {
+    "en": "{prefix}<red>Chat is disabled for you in this world.",
+    "ru": "{prefix}<red>В этом мире тебе закрыт чат.",
+    "uk": "{prefix}<red>У цьому світі тобі закрито чат.",
+    "ja": "{prefix}<red>このワールドではチャットが禁止されています。"
+  },
+  "muted-on": {
+    "en": "{prefix}<yellow><white>{player}</white> can no longer write in the world chat.",
+    "ru": "{prefix}<yellow><white>{player}</white> не может писать в чат мира.",
+    "uk": "{prefix}<yellow><white>{player}</white> не може писати в чат світу.",
+    "ja": "{prefix}<yellow><white>{player}</white> はワールドチャットに書き込めなくなりました。"
+  },
+  "muted-off": {
+    "en": "{prefix}<green><white>{player}</white> can write again.",
+    "ru": "{prefix}<green><white>{player}</white> снова может писать.",
+    "uk": "{prefix}<green><white>{player}</white> знову може писати.",
+    "ja": "{prefix}<green><white>{player}</white> は再び書き込めます。"
+  },
+  "kicked": {
+    "en": "{prefix}<yellow><white>{player}</white> was sent to the lobby.",
+    "ru": "{prefix}<yellow><white>{player}</white> отправлен в лобби.",
+    "uk": "{prefix}<yellow><white>{player}</white> відправлено в лобі.",
+    "ja": "{prefix}<yellow><white>{player}</white> をロビーへ送りました。"
+  },
+  "kicked-you": {
+    "en": "{prefix}<red>You were returned to the lobby from world <gold>{world}</gold>.",
+    "ru": "{prefix}<red>Тебя вернули в лобби из мира <gold>{world}</gold>.",
+    "uk": "{prefix}<red>Тебе повернули в лобі зі світу <gold>{world}</gold>.",
+    "ja": "{prefix}<red>ワールド <gold>{world}</gold> からロビーへ戻されました。"
+  },
+  "script-stopped": {
+    "en": "{prefix}<red>Script stopped: <white>{reason}</white>.",
+    "ru": "{prefix}<red>Скрипт остановлен: <white>{reason}</white>.",
+    "uk": "{prefix}<red>Скрипт зупинено: <white>{reason}</white>.",
+    "ja": "{prefix}<red>スクリプト停止: <white>{reason}</white>。"
+  },
+  "call-stack": {
+    "en": "{prefix}<red>Call stack is larger than <white>{limit}</white>.",
+    "ru": "{prefix}<red>Стек функций больше <white>{limit}</white>.",
+    "uk": "{prefix}<red>Стек функцій більший за <white>{limit}</white>.",
+    "ja": "{prefix}<red>コールスタックが <white>{limit}</white> を超えました。"
+  },
+  "rate-limit": {
+    "en": "{prefix}<red>Limit \"<white>{kind}</white>\": <white>{cap}</white> per second.",
+    "ru": "{prefix}<red>Лимит «<white>{kind}</white>»: <white>{cap}</white> в секунду.",
+    "uk": "{prefix}<red>Ліміт «<white>{kind}</white>»: <white>{cap}</white> на секунду.",
+    "ja": "{prefix}<red>制限「<white>{kind}</white>」: 毎秒 <white>{cap}</white>。"
+  },
+  "language-current": {
+    "en": "{prefix}<gray>Language: <white>{language}</white>. Available: <white>{list}</white>.",
+    "ru": "{prefix}<gray>Язык: <white>{language}</white>. Доступно: <white>{list}</white>.",
+    "uk": "{prefix}<gray>Мова: <white>{language}</white>. Доступно: <white>{list}</white>.",
+    "ja": "{prefix}<gray>言語: <white>{language}</white>。利用可能: <white>{list}</white>。"
+  },
+  "language-changed": {
+    "en": "{prefix}<green>Language: <white>{language}</white>.",
+    "ru": "{prefix}<green>Язык: <white>{language}</white>.",
+    "uk": "{prefix}<green>Мова: <white>{language}</white>.",
+    "ja": "{prefix}<green>言語: <white>{language}</white>。"
+  },
+  "language-unknown": {
+    "en": "{prefix}<red>Unknown language: <white>{code}</white>. Available: <white>{list}</white>.",
+    "ru": "{prefix}<red>Неизвестный язык: <white>{code}</white>. Доступно: <white>{list}</white>.",
+    "uk": "{prefix}<red>Невідома мова: <white>{code}</white>. Доступно: <white>{list}</white>.",
+    "ja": "{prefix}<red>不明な言語: <white>{code}</white>。利用可能: <white>{list}</white>。"
+  },
+  "chat-blocked": {
+    "en": "{prefix}<red>Your message contains a blocked word.",
+    "ru": "{prefix}<red>Сообщение содержит запрещённое слово.",
+    "uk": "{prefix}<red>Повідомлення містить заборонене слово.",
+    "ja": "{prefix}<red>メッセージに禁止ワードが含まれています。"
+  },
+  "spy.on": {
+    "en": "{prefix}<green>Spy mode <white>enabled</white>.",
+    "ru": "{prefix}<green>Режим наблюдения <white>включён</white>.",
+    "uk": "{prefix}<green>Режим спостереження <white>увімкнено</white>.",
+    "ja": "{prefix}<green>監視モード<white>有効</white>。"
+  },
+  "spy.off": {
+    "en": "{prefix}<yellow>Spy mode <white>disabled</white>.",
+    "ru": "{prefix}<yellow>Режим наблюдения <white>выключен</white>.",
+    "uk": "{prefix}<yellow>Режим спостереження <white>вимкнено</white>.",
+    "ja": "{prefix}<yellow>監視モード<white>無効</white>。"
+  },
+  "spy.sign": {
+    "en": "<dark_gray>[<red>SPY</red><dark_gray>] <white>{player}</white> <gray>in #<aqua>{id}</aqua> ({x},{y},{z}) sign: <yellow>{text}</yellow>",
+    "ru": "<dark_gray>[<red>SPY</red><dark_gray>] <white>{player}</white> <gray>в #<aqua>{id}</aqua> ({x},{y},{z}) табличка: <yellow>{text}</yellow>",
+    "uk": "<dark_gray>[<red>SPY</red><dark_gray>] <white>{player}</white> <gray>у #<aqua>{id}</aqua> ({x},{y},{z}) табличка: <yellow>{text}</yellow>",
+    "ja": "<dark_gray>[<red>SPY</red><dark_gray>] <white>{player}</white> <gray>#<aqua>{id}</aqua> ({x},{y},{z}) 看板: <yellow>{text}</yellow>"
+  },
+  "spy.book": {
+    "en": "<dark_gray>[<red>SPY</red><dark_gray>] <white>{player}</white> <gray>in #<aqua>{id}</aqua> book «<yellow>{title}</yellow>»",
+    "ru": "<dark_gray>[<red>SPY</red><dark_gray>] <white>{player}</white> <gray>в #<aqua>{id}</aqua> книга «<yellow>{title}</yellow>»",
+    "uk": "<dark_gray>[<red>SPY</red><dark_gray>] <white>{player}</white> <gray>у #<aqua>{id}</aqua> книга «<yellow>{title}</yellow>»",
+    "ja": "<dark_gray>[<red>SPY</red><dark_gray>] <white>{player}</white> <gray>#<aqua>{id}</aqua> の本「<yellow>{title}</yellow>」"
+  },
+  "spy.book-open": {
+    "en": "[Open]",
+    "ru": "[Открыть]",
+    "uk": "[Відкрити]",
+    "ja": "[開く]"
+  },
+  "spy.book-hover": {
+    "en": "<gray>Click to read the book",
+    "ru": "<gray>Нажми, чтобы прочитать книгу",
+    "uk": "<gray>Натисни, щоб прочитати книгу",
+    "ja": "<gray>クリックして本を読む"
+  },
+  "spy.cmd": {
+    "en": "<dark_gray>[<red>SPY</red><dark_gray>] <white>{player}</white> <gray>in #<aqua>{id}</aqua>: <aqua>{cmd}</aqua>",
+    "ru": "<dark_gray>[<red>SPY</red><dark_gray>] <white>{player}</white> <gray>в #<aqua>{id}</aqua>: <aqua>{cmd}</aqua>",
+    "uk": "<dark_gray>[<red>SPY</red><dark_gray>] <white>{player}</white> <gray>у #<aqua>{id}</aqua>: <aqua>{cmd}</aqua>",
+    "ja": "<dark_gray>[<red>SPY</red><dark_gray>] <white>{player}</white> <gray>#<aqua>{id}</aqua>: <aqua>{cmd}</aqua>"
+  },
+  "tools.brick-name": {
+    "en": "Build tools",
+    "ru": "Инструменты стройки",
+    "uk": "Інструменти будівництва",
+    "ja": "建築ツール"
+  },
+  "tools.brick-lore": {
+    "en": "Right-click for the WorldEdit and world menu",
+    "ru": "ПКМ — быстрое меню WorldEdit и мира",
+    "uk": "ПКМ — швидке меню WorldEdit і світу",
+    "ja": "右クリック — WorldEdit とワールドメニュー"
+  },
+  "tools.menu-title": {
+    "en": "Build tools",
+    "ru": "Инструменты стройки",
+    "uk": "Інструменти будівництва",
+    "ja": "建築ツール"
+  },
+  "tools.wand": {"en": "WorldEdit wand", "ru": "Топор WorldEdit", "uk": "Топір WorldEdit", "ja": "WorldEdit選択ツール"},
+  "tools.wand-lore": {"en": "Give //wand for selection", "ru": "Выдать //wand для выделения", "uk": "Видати //wand для виділення", "ja": "//wand を使用"},
+  "tools.undo": {"en": "Undo (//undo)", "ru": "Отменить (//undo)", "uk": "Скасувати (//undo)", "ja": "取り消す (//undo)"},
+  "tools.undo-lore": {"en": "Roll back the last action", "ru": "Откатить последнее действие", "uk": "Відкотити останню дію", "ja": "最後の操作を取り消す"},
+  "tools.redo": {"en": "Redo (//redo)", "ru": "Вернуть (//redo)", "uk": "Повторити (//redo)", "ja": "やり直す (//redo)"},
+  "tools.redo-lore": {"en": "Repeat the undone action", "ru": "Повторить отменённое действие", "uk": "Повторити скасовану дію", "ja": "取り消した操作を再実行"},
+  "tools.copy": {"en": "Copy (//copy)", "ru": "Копировать (//copy)", "uk": "Копіювати (//copy)", "ja": "コピー (//copy)"},
+  "tools.copy-lore": {"en": "Copy the selected region", "ru": "Скопировать выделенную область", "uk": "Скопіювати виділену область", "ja": "選択範囲をコピー"},
+  "tools.paste": {"en": "Paste (//paste)", "ru": "Вставить (//paste)", "uk": "Вставити (//paste)", "ja": "貼り付け (//paste)"},
+  "tools.paste-lore": {"en": "Paste the clipboard", "ru": "Вставить из буфера обмена", "uk": "Вставити з буфера", "ja": "クリップボードを貼り付け"},
+  "tools.rotate": {"en": "Rotate 90°", "ru": "Повернуть 90°", "uk": "Повернути 90°", "ja": "90°回転"},
+  "tools.rotate-lore": {"en": "Rotate the clipboard clockwise", "ru": "Повернуть буфер по часовой стрелке", "uk": "Повернути буфер за годинниковою стрілкою", "ja": "クリップボードを時計回りに回転"},
+  "tools.fly": {"en": "Flight speed", "ru": "Скорость полёта", "uk": "Швидкість польоту", "ja": "飛行速度"},
+  "tools.fly-lore": {"en": "Cycle flight speed", "ru": "Переключить скорость", "uk": "Змінити швидкість", "ja": "飛行速度を切り替える"},
+  "tools.fly-speed": {"en": "<aqua>Flight speed: <white>{speed}</white>", "ru": "<aqua>Скорость полёта: <white>{speed}</white>", "uk": "<aqua>Швидкість польоту: <white>{speed}</white>", "ja": "<aqua>飛行速度: <white>{speed}</white>"},
+  "tools.vision": {"en": "Night vision", "ru": "Ночное зрение", "uk": "Нічне бачення", "ja": "暗視"},
+  "tools.vision-lore": {"en": "Toggle night vision", "ru": "Включить или выключить ночное зрение", "uk": "Увімкнути або вимкнути нічне бачення", "ja": "暗視を切り替える"},
+  "tools.settings": {"en": "World settings", "ru": "Настройки мира", "uk": "Налаштування світу", "ja": "ワールド設定"},
+  "tools.settings-lore": {"en": "Open /world", "ru": "Открыть /world", "uk": "Відкрити /world", "ja": "/world を開く"},
+  "tools.dev": {"en": "Coding platform", "ru": "Площадка кода", "uk": "Платформа коду", "ja": "コーディング空間"},
+  "tools.dev-lore": {"en": "Go to /dev", "ru": "Перейти в /dev", "uk": "Перейти в /dev", "ja": "/dev に移動"}
+}

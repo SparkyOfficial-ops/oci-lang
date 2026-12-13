@@ -1,0 +1,104 @@
+{
+  "mod.mark-on": {
+    "en": "Line marked",
+    "ru": "Строка отмечена",
+    "uk": "Рядок позначено",
+    "ja": "行をマークしました"
+  },
+  "mod.mark-off": {
+    "en": "Mark removed",
+    "ru": "Отметка снята",
+    "uk": "Позначку знято",
+    "ja": "マークを解除しました"
+  },
+  "mod.bad-name": {
+    "en": "Module name: letters, digits, _ and -.",
+    "ru": "Имя модуля: буквы, цифры, _ и -.",
+    "uk": "Ім'я модуля: літери, цифри, _ та -.",
+    "ja": "モジュール名: 英数字、_、-。"
+  },
+  "mod.need-line": {
+    "en": "Stand on a code line or mark it with a comparator.",
+    "ru": "Встань на строку кода или отметь её компаратором.",
+    "uk": "Стань на рядок коду або познач його компаратором.",
+    "ja": "コード行の上に立つか、コンパレーターでマークしてください。"
+  },
+  "mod.saved": {
+    "en": "Module {name} saved. Lines: {lines}. Points inside: {points}.",
+    "ru": "Модуль {name} сохранён. Строк: {lines}. Точек внутри: {points}.",
+    "uk": "Модуль {name} збережено. Рядків: {lines}. Точок усередині: {points}.",
+    "ja": "モジュール {name} を保存しました。行数: {lines}。内部のポイント: {points}。"
+  },
+  "mod.missing": {
+    "en": "No such module.",
+    "ru": "Такого модуля нет.",
+    "uk": "Такого модуля немає.",
+    "ja": "そのモジュールはありません。"
+  },
+  "mod.need-platform-line": {
+    "en": "Stand on a platform line.",
+    "ru": "Встань на строку площадки.",
+    "uk": "Стань на рядок майданчика.",
+    "ja": "プラットフォームの行の上に立ってください。"
+  },
+  "mod.need-mark": {
+    "en": "First mark lines with left click",
+    "ru": "Сначала отметь строки левым кликом",
+    "uk": "Спочатку познач рядки лівим кліком",
+    "ja": "まず左クリックで行をマークしてください"
+  },
+  "mod.list-empty": {
+    "en": "No modules yet.",
+    "ru": "Модулей пока нет.",
+    "uk": "Модулів поки немає.",
+    "ja": "モジュールはまだありません。"
+  },
+  "mod.list": {
+    "en": "Modules: {names}",
+    "ru": "Модули: {names}",
+    "uk": "Модулі: {names}",
+    "ja": "モジュール: {names}"
+  },
+  "mod.deleted": {
+    "en": "Module {name} deleted.",
+    "ru": "Модуль {name} удалён.",
+    "uk": "Модуль {name} видалено.",
+    "ja": "モジュール {name} を削除しました。"
+  },
+  "mod.no-points": {
+    "en": "The module has no separate points.",
+    "ru": "В модуле нет отдельных точек.",
+    "uk": "У модулі немає окремих точок.",
+    "ja": "モジュールに個別のポイントはありません。"
+  },
+  "mod.no-point": {
+    "en": "No point with such number.",
+    "ru": "Нет точки с таким номером.",
+    "uk": "Немає точки з таким номером.",
+    "ja": "その番号のポイントはありません。"
+  },
+  "mod.point-moved": {
+    "en": "Point {index} is now {value}",
+    "ru": "Точка {index} теперь {value}",
+    "uk": "Точка {index} тепер {value}",
+    "ja": "ポイント {index} は {value} になりました"
+  },
+  "mod.pasted": {
+    "en": "Module {name} pasted.",
+    "ru": "Модуль {name} вставлен.",
+    "uk": "Модуль {name} вставлено.",
+    "ja": "モジュール {name} を貼り付けました。"
+  },
+  "mod.copied-lines": {
+    "en": "Lines copied: {count}",
+    "ru": "Скопировано строк: {count}",
+    "uk": "Скопійовано рядків: {count}",
+    "ja": "コピーした行数: {count}"
+  },
+  "mod.no-room": {
+    "en": "There is already code there, or the line sticks out of the platform.",
+    "ru": "Там уже стоит код, или строка вылезает за площадку.",
+    "uk": "Там уже стоїть код, або рядок виходить за межі майданчика.",
+    "ja": "すでにコードがあるか、行がプラットフォームからはみ出しています。"
+  }
+}

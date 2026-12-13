@@ -1,0 +1,1376 @@
+{
+  "editor.code-on-floor": {
+    "en": "Code pieces go on the platform floor",
+    "ru": "Код ставится на пол площадки",
+    "uk": "Код ставиться на підлогу майданчика",
+    "ja": "コードは床面に置きます"
+  },
+  "editor.slot-event": {
+    "en": "Put an event, loop, function or method here",
+    "ru": "Сюда ставится событие, цикл, функция или метод",
+    "uk": "Сюди ставиться подія, цикл, функція або метод",
+    "ja": "ここにはイベント・ループ・関数・メソッドを置きます"
+  },
+  "editor.slot-action": {
+    "en": "Put an action here",
+    "ru": "Сюда ставится действие",
+    "uk": "Сюди ставиться дія",
+    "ja": "ここにはアクションを置きます"
+  },
+  "editor.arrow-moves": {
+    "en": "The arrow moves a block on the gray cell of the line",
+    "ru": "Стрелка двигает блок на серой клетке строки",
+    "uk": "Стрілка рухає блок на сірій клітинці рядка",
+    "ja": "矢印は行の灰色マス上のブロックを動かします"
+  },
+  "editor.tail-right": {
+    "en": "Line tail moved to the right",
+    "ru": "Хвост строки сдвинут вправо",
+    "uk": "Хвіст рядка зсунуто праворуч",
+    "ja": "行の末尾を右へ移動しました"
+  },
+  "editor.tail-left": {
+    "en": "Line tail pulled to the left",
+    "ru": "Хвост строки подтянут влево",
+    "uk": "Хвіст рядка підтягнуто ліворуч",
+    "ja": "行の末尾を左へ寄せました"
+  },
+  "editor.no-right": {
+    "en": "No room further to the right",
+    "ru": "Дальше вправо места нет",
+    "uk": "Далі праворуч місця немає",
+    "ja": "これ以上右にはスペースがありません"
+  },
+  "editor.no-left": {
+    "en": "No empty cell on the left",
+    "ru": "Слева нет пустой клетки",
+    "uk": "Ліворуч немає порожньої клітинки",
+    "ja": "左側に空きマスがありません"
+  },
+  "editor.comparator-start": {
+    "en": "The comparator marks the start of the line",
+    "ru": "Компаратор отмечает начало строки",
+    "uk": "Компаратор позначає початок рядка",
+    "ja": "コンパレーターは行の先頭を示します"
+  },
+  "editor.args-cycle": {
+    "en": "Loop name",
+    "ru": "Имя цикла",
+    "uk": "Ім'я циклу",
+    "ja": "ループ名"
+  },
+  "editor.args-function": {
+    "en": "Function name",
+    "ru": "Имя функции",
+    "uk": "Ім'я функції",
+    "ja": "関数名"
+  },
+  "editor.args-method": {
+    "en": "Method name",
+    "ru": "Имя метода",
+    "uk": "Ім'я методу",
+    "ja": "メソッド名"
+  },
+  "editor.args-call-method": {
+    "en": "Call method",
+    "ru": "Вызвать метод",
+    "uk": "Викликати метод",
+    "ja": "メソッドを呼び出す"
+  },
+  "editor.cycle-ticks": {
+    "en": "Loop: {ticks} ticks",
+    "ru": "Цикл: {ticks} тиков",
+    "uk": "Цикл: {ticks} тіків",
+    "ja": "ループ: {ticks} ティック"
+  },
+  "editor.window-else-if": {
+    "en": "Else if",
+    "ru": "Иначе если",
+    "uk": "Інакше якщо",
+    "ja": "そうでなければもし"
+  },
+  "editor.block-open": {
+    "en": "Open bracket",
+    "ru": "Открыть скобку",
+    "uk": "Відкрити дужку",
+    "ja": "開き括弧"
+  },
+  "editor.block-close": {
+    "en": "Close bracket",
+    "ru": "Закрыть скобку",
+    "uk": "Закрити дужку",
+    "ja": "閉じ括弧"
+  },
+  "editor.block-else": {
+    "en": "Else",
+    "ru": "Иначе",
+    "uk": "Інакше",
+    "ja": "そうでなければ"
+  },
+  "editor.block-else-if": {
+    "en": "Else if",
+    "ru": "Иначе если",
+    "uk": "Інакше якщо",
+    "ja": "そうでなければもし"
+  },
+  "editor.window-line-start": {
+    "en": "Line start",
+    "ru": "Начало строки",
+    "uk": "Початок рядка",
+    "ja": "行の先頭"
+  },
+  "editor.window-code-block": {
+    "en": "Code block",
+    "ru": "Блок кода",
+    "uk": "Блок коду",
+    "ja": "コードブロック"
+  },
+  "editor.hint-brackets": {
+    "en": "Code inside the brackets belongs to the check or loop on the left.",
+    "ru": "Код внутри скобок относится к проверке или повтору слева.",
+    "uk": "Код усередині дужок належить перевірці або повтору ліворуч.",
+    "ja": "括弧内のコードは左側の条件または繰り返しに属します。"
+  },
+  "editor.hint-brackets-end": {
+    "en": "End of brackets.",
+    "ru": "Конец скобок.",
+    "uk": "Кінець дужок.",
+    "ja": "括弧の終わり。"
+  },
+  "editor.hint-else": {
+    "en": "Code on the right if the check on the left fails.",
+    "ru": "Код справа, если проверка слева не прошла.",
+    "uk": "Код праворуч, якщо перевірка ліворуч не пройшла.",
+    "ja": "左側の条件が成立しないときの右側のコード。"
+  },
+  "editor.hint-else-if": {
+    "en": "Next check without a new row. Right-click — choose the condition.",
+    "ru": "Следующая проверка без новой лесенки. ПКМ — какое условие.",
+    "uk": "Наступна перевірка без нової драбинки. ПКМ — яка умова.",
+    "ja": "新しい段を作らない次の条件。右クリックで条件を選びます。"
+  },
+  "editor.section-hint": {
+    "en": "Pick a section. Inside are this block's actions.",
+    "ru": "Выбери раздел. Внутри — действия этого блока.",
+    "uk": "Обери розділ. Усередині — дії цього блоку.",
+    "ja": "セクションを選んでください。中にこのブロックのアクションがあります。"
+  },
+  "editor.section-count": {
+    "en": "{count} in section",
+    "ru": "{count} в разделе",
+    "uk": "{count} у розділі",
+    "ja": "セクション内 {count}"
+  },
+  "editor.back": {
+    "en": "Back",
+    "ru": "Назад",
+    "uk": "Назад",
+    "ja": "戻る"
+  },
+  "editor.back-lore": {
+    "en": "Return to sections.",
+    "ru": "Вернуться к разделам.",
+    "uk": "Повернутися до розділів.",
+    "ja": "セクションに戻る。"
+  },
+  "editor.menu-open-already": {
+    "en": "This menu is already open",
+    "ru": "Это меню уже открыто",
+    "uk": "Це меню вже відкрито",
+    "ja": "このメニューはすでに開いています"
+  },
+  "editor.arg-fn-name": {
+    "en": "Function name",
+    "ru": "Имя функции",
+    "uk": "Ім'я функції",
+    "ja": "関数名"
+  },
+  "editor.arg-fn-hint": {
+    "en": "This is how it is called. Latin or your own letters.",
+    "ru": "Так её вызывают. Латиница или русские буквы.",
+    "uk": "Так її викликають. Латиниця або українські літери.",
+    "ja": "この名前で呼び出します。英字または各国の文字。"
+  },
+  "editor.arg-fn-sample": {
+    "en": "start",
+    "ru": "старт",
+    "uk": "старт",
+    "ja": "スタート"
+  },
+  "editor.arg-method-name": {
+    "en": "Method name",
+    "ru": "Имя метода",
+    "uk": "Ім'я методу",
+    "ja": "メソッド名"
+  },
+  "editor.arg-method-hint": {
+    "en": "This is how the emerald block calls it.",
+    "ru": "Так его вызывает изумрудный блок.",
+    "uk": "Так його викликає смарагдовий блок.",
+    "ja": "エメラルドブロックがこの名前で呼び出します。"
+  },
+  "editor.arg-method-sample": {
+    "en": "start",
+    "ru": "старт",
+    "uk": "старт",
+    "ja": "スタート"
+  },
+  "editor.arg-cycle-name": {
+    "en": "Loop name",
+    "ru": "Имя цикла",
+    "uk": "Ім'я циклу",
+    "ja": "ループ名"
+  },
+  "editor.arg-cycle-hint": {
+    "en": "This is how it is started with the «Run loop» action.",
+    "ru": "Так его запускают действием «Запустить цикл».",
+    "uk": "Так його запускають дією «Запустити цикл».",
+    "ja": "「ループを実行」アクションでこの名前を起動します。"
+  },
+  "editor.arg-cycle-sample": {
+    "en": "mobs",
+    "ru": "мобы",
+    "uk": "моби",
+    "ja": "モブ"
+  },
+  "editor.example": {
+    "en": "Example",
+    "ru": "Пример",
+    "uk": "Приклад",
+    "ja": "例"
+  },
+  "editor.ev-player": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "editor.ev-player-hint": {
+    "en": "Who caused this event.",
+    "ru": "Кто сделал это событие.",
+    "uk": "Хто зробив цю подію.",
+    "ja": "このイベントを起こした人。"
+  },
+  "editor.ev-selected": {
+    "en": "Selected",
+    "ru": "Выбранный",
+    "uk": "Вибраний",
+    "ja": "選択済み"
+  },
+  "editor.ev-selected-hint": {
+    "en": "Who the selection block chose.",
+    "ru": "Кого выбрал блок выбора.",
+    "uk": "Кого вибрав блок вибору.",
+    "ja": "選択ブロックが選んだ対象。"
+  },
+  "editor.ev-message": {
+    "en": "Message",
+    "ru": "Сообщение",
+    "uk": "Повідомлення",
+    "ja": "メッセージ"
+  },
+  "editor.ev-message-hint": {
+    "en": "Text of the chat, command or state.",
+    "ru": "Текст чата, команды или состояния.",
+    "uk": "Текст чату, команди або стану.",
+    "ja": "チャット・コマンド・状態のテキスト。"
+  },
+  "editor.ev-block": {
+    "en": "Block",
+    "ru": "Блок",
+    "uk": "Блок",
+    "ja": "ブロック"
+  },
+  "editor.ev-block-hint": {
+    "en": "The block of a click, break or place.",
+    "ru": "Блок клика, слома или установки.",
+    "uk": "Блок кліку, зламу або встановлення.",
+    "ja": "クリック・破壊・設置されたブロック。"
+  },
+  "editor.ev-location": {
+    "en": "Location",
+    "ru": "Точка",
+    "uk": "Точка",
+    "ja": "座標"
+  },
+  "editor.ev-location-hint": {
+    "en": "Three numbers: where the event happened.",
+    "ru": "Три числа: где случилось событие.",
+    "uk": "Три числа: де сталася подія.",
+    "ja": "3つの数値: イベントが起きた場所。"
+  },
+  "editor.value-number": {
+    "en": "Number",
+    "ru": "Число",
+    "uk": "Число",
+    "ja": "数値"
+  },
+  "editor.value-number-hint": {
+    "en": "The item's name is the number. An empty name uses the stack size.",
+    "ru": "Имя предмета — число. Пустое имя берёт размер стака.",
+    "uk": "Ім'я предмета — число. Порожнє ім'я бере розмір стаку.",
+    "ja": "アイテム名が数値です。名前が空ならスタック数を使います。"
+  },
+  "editor.value-text": {
+    "en": "Text",
+    "ru": "Текст",
+    "uk": "Текст",
+    "ja": "テキスト"
+  },
+  "editor.value-text-hint": {
+    "en": "Write the text in the book or in the name.",
+    "ru": "Напиши текст в книге или в имени.",
+    "uk": "Напиши текст у книзі або в імені.",
+    "ja": "本か名前のテキストに書きます。"
+  },
+  "editor.value-var": {
+    "en": "Variable",
+    "ru": "Переменная",
+    "uk": "Змінна",
+    "ja": "変数"
+  },
+  "editor.value-var-hint": {
+    "en": "The slimeball's name is the variable name.",
+    "ru": "Имя сгустка — имя переменной.",
+    "uk": "Ім'я згустка — ім'я змінної.",
+    "ja": "スライムボールの名前が変数名です。"
+  },
+  "editor.value-saved": {
+    "en": "Saved",
+    "ru": "Сохранено",
+    "uk": "Збережено",
+    "ja": "保存済み"
+  },
+  "editor.value-saved-hint": {
+    "en": "Kept even after the player leaves.",
+    "ru": "Остаётся, когда игрок выходит.",
+    "uk": "Залишається, коли гравець виходить.",
+    "ja": "プレイヤーが退出しても残ります。"
+  },
+  "editor.story-example": {
+    "en": "Example: {sample}",
+    "ru": "Пример: {sample}",
+    "uk": "Приклад: {sample}",
+    "ja": "例: {sample}"
+  },
+  "editor.story-works": {
+    "en": "Works: {works}",
+    "ru": "Работает: {works}",
+    "uk": "Працює: {works}",
+    "ja": "動作: {works}"
+  },
+  "editor.story-placeholders": {
+    "en": "You can use %player%, %var(name)% and event values.",
+    "ru": "Можно %player%, %var(имя)% и значения события.",
+    "uk": "Можна %player%, %var(ім'я)% і значення події.",
+    "ja": "%player%、%var(名前)% とイベント値が使えます。"
+  },
+  "editor.point": {
+    "en": "Location: {text}",
+    "ru": "Точка: {text}",
+    "uk": "Точка: {text}",
+    "ja": "座標: {text}"
+  },
+  "editor.back-to-code": {
+    "en": "Back in the code",
+    "ru": "Снова в коде",
+    "uk": "Знову в коді",
+    "ja": "コードに戻りました"
+  },
+  "editor.point-hint": {
+    "en": "Right-click a block to save the point. Left-click the air to return to code.",
+    "ru": "ПКМ по блоку запомнит точку. ЛКМ в воздухе вернёт в код.",
+    "uk": "ПКМ по блоку запам'ятає точку. ЛКМ у повітрі поверне в код.",
+    "ja": "ブロックを右クリックで座標を記憶。空中で左クリックでコードに戻ります。"
+  },
+  "editor.floors-full": {
+    "en": "Already {cap} floors. No more allowed.",
+    "ru": "Этажей уже {cap}. Больше нельзя.",
+    "uk": "Поверхів уже {cap}. Більше не можна.",
+    "ja": "フロアはすでに {cap} です。これ以上は不可。"
+  },
+  "editor.floor": {
+    "en": "Floor {n} of {cap}",
+    "ru": "Этаж {n} из {cap}",
+    "uk": "Поверх {n} з {cap}",
+    "ja": "フロア {n} / {cap}"
+  },
+  "editor.window-vars": {
+    "en": "Variables",
+    "ru": "Переменные",
+    "uk": "Змінні",
+    "ja": "変数"
+  },
+  "editor.var-number": {
+    "en": "Number",
+    "ru": "Число",
+    "uk": "Число",
+    "ja": "数値"
+  },
+  "editor.var-number-hint": {
+    "en": "Rename to a number, e.g. 10. Example: 20",
+    "ru": "Переименуй в число, например 10. Пример: 20",
+    "uk": "Перейменуй у число, наприклад 10. Приклад: 20",
+    "ja": "数値に名前を変えます（例: 10）。例: 20"
+  },
+  "editor.var-text": {
+    "en": "Text",
+    "ru": "Текст",
+    "uk": "Текст",
+    "ja": "テキスト"
+  },
+  "editor.var-text-hint": {
+    "en": "Rename to the text you want. Example: Hello, %player%!",
+    "ru": "Переименуй в нужный текст. Пример: Привет, %player%!",
+    "uk": "Перейменуй у потрібний текст. Приклад: Привіт, %player%!",
+    "ja": "好きなテキストに名前を変えます。例: こんにちは、%player%!"
+  },
+  "editor.var-var": {
+    "en": "Variable",
+    "ru": "Переменная",
+    "uk": "Змінна",
+    "ja": "変数"
+  },
+  "editor.var-var-hint": {
+    "en": "Rename to a variable name. Example: score",
+    "ru": "Переименуй в имя переменной. Пример: очки",
+    "uk": "Перейменуй в ім'я змінної. Приклад: бали",
+    "ja": "変数名に名前を変えます。例: スコア"
+  },
+  "editor.var-saved": {
+    "en": "Saved",
+    "ru": "Сохранено",
+    "uk": "Збережено",
+    "ja": "保存済み"
+  },
+  "editor.var-saved-hint": {
+    "en": "Not reset on exit. Example: coins",
+    "ru": "Не сбрасывается при выходе. Пример: монеты",
+    "uk": "Не скидається при виході. Приклад: монети",
+    "ja": "退出しても消えません。例: コイン"
+  },
+  "editor.var-location": {
+    "en": "Location",
+    "ru": "Локация",
+    "uk": "Локація",
+    "ja": "座標"
+  },
+  "editor.var-location-hint": {
+    "en": "Right-click a block or the air to save the point. Left-click the air in code opens the world to pick a place, then returns.",
+    "ru": "ПКМ по блоку или по воздуху записывает точку. ЛКМ в воздухе в коде открывает мир, чтобы выбрать место, и оттуда возвращает обратно.",
+    "uk": "ПКМ по блоку або в повітрі записує точку. ЛКМ у повітрі в коді відкриває світ, щоб вибрати місце, і звідти повертає назад.",
+    "ja": "ブロックまたは空中を右クリックで座標を記録。コード内で空中を左クリックすると世界が開き、場所を選んで戻ります。"
+  },
+  "editor.var-bool": {
+    "en": "Yes or no",
+    "ru": "Да или нет",
+    "uk": "Так чи ні",
+    "ja": "はい・いいえ"
+  },
+  "editor.var-bool-hint": {
+    "en": "Rename to true or false.",
+    "ru": "Переименуй в true или false.",
+    "uk": "Перейменуй у true або false.",
+    "ja": "true か false に名前を変えます。"
+  },
+  "editor.var-link": {
+    "en": "Reference",
+    "ru": "Ссылка",
+    "uk": "Посилання",
+    "ja": "参照"
+  },
+  "editor.var-link-hint": {
+    "en": "Name of the variable to read from. Example: score",
+    "ru": "Имя переменной, из которой читать. Пример: очки",
+    "uk": "Ім'я змінної, з якої читати. Приклад: бали",
+    "ja": "読み取る変数の名前。例: スコア"
+  },
+  "editor.var-value-hint": {
+    "en": "Categories: player, location, event, world. Example: %value(health)% or %value(name, victim)%",
+    "ru": "Категории: игрок, точка, событие, мир. Пример: %value(health)% или %value(name, victim)%",
+    "uk": "Категорії: гравець, точка, подія, світ. Приклад: %value(health)% або %value(name, victim)%",
+    "ja": "カテゴリ: プレイヤー、座標、イベント、ワールド。例: %value(health)% または %value(name, victim)%"
+  },
+  "editor.var-item": {
+    "en": "Item",
+    "ru": "Предмет",
+    "uk": "Предмет",
+    "ja": "アイテム"
+  },
+  "editor.var-item-hint": {
+    "en": "Put the actual item into the argument slot, not this placeholder.",
+    "ru": "В слот аргумента кладётся сам предмет, не эта заготовка.",
+    "uk": "У слот аргументу кладеться сам предмет, не ця заготовка.",
+    "ja": "引数スロットにはこの見本ではなく実際のアイテムを入れます。"
+  },
+  "editor.var-player": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "editor.var-player-hint": {
+    "en": "Injects the event's player.",
+    "ru": "Подставит игрока события.",
+    "uk": "Підставить гравця події.",
+    "ja": "イベントのプレイヤーを差し込みます。"
+  },
+  "editor.var-potion-hint": {
+    "en": "Pick an effect. Its name goes into the action.",
+    "ru": "Выбор эффекта. В действие уйдёт его имя.",
+    "uk": "Вибір ефекту. У дію піде його ім'я.",
+    "ja": "エフェクトを選択。その名前がアクションに入ります。"
+  },
+  "editor.var-potion": {
+    "en": "Potion effect",
+    "ru": "Зелье",
+    "uk": "Зілля",
+    "ja": "ポーション効果"
+  },
+  "editor.var-particle-hint": {
+    "en": "Pick a particle. Its name goes into the action.",
+    "ru": "Выбор частицы. В действие уйдёт её имя.",
+    "uk": "Вибір частинки. У дію піде її ім'я.",
+    "ja": "パーティクルを選択。その名前がアクションに入ります。"
+  },
+  "editor.var-particle": {
+    "en": "Particle",
+    "ru": "Частица",
+    "uk": "Частинка",
+    "ja": "パーティクル"
+  },
+  "editor.window-value": {
+    "en": "Game value",
+    "ru": "Игровое значение",
+    "uk": "Ігрове значення",
+    "ja": "ゲーム値"
+  },
+  "editor.value-group-player": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "editor.value-group-place": {
+    "en": "Place",
+    "ru": "Место",
+    "uk": "Місце",
+    "ja": "場所"
+  },
+  "editor.value-group-event": {
+    "en": "Event",
+    "ru": "Событие",
+    "uk": "Подія",
+    "ja": "イベント"
+  },
+  "editor.value-group-world": {
+    "en": "World",
+    "ru": "Мир",
+    "uk": "Світ",
+    "ja": "ワールド"
+  },
+  "editor.value-next-hint": {
+    "en": "Next — which value.",
+    "ru": "Дальше — какое значение.",
+    "uk": "Далі — яке значення.",
+    "ja": "次へ — どの値か。"
+  },
+  "editor.window-which-value": {
+    "en": "Which value",
+    "ru": "Какое значение",
+    "uk": "Яке значення",
+    "ja": "どの値"
+  },
+  "editor.window-whose-target": {
+    "en": "Whose target",
+    "ru": "Чья цель",
+    "uk": "Чия ціль",
+    "ja": "誰の対象"
+  },
+  "editor.target-hint": {
+    "en": "Injects %value({id})%",
+    "ru": "Подставит %value({id})%",
+    "uk": "Підставить %value({id})%",
+    "ja": "%value({id})% を差し込みます"
+  },
+  "editor.target-current": {
+    "en": "Current",
+    "ru": "Текущий",
+    "uk": "Поточний",
+    "ja": "現在"
+  },
+  "editor.target-player": {
+    "en": "Event player",
+    "ru": "Игрок события",
+    "uk": "Гравець події",
+    "ja": "イベントのプレイヤー"
+  },
+  "editor.target-damager": {
+    "en": "Attacker",
+    "ru": "Атакующий",
+    "uk": "Атакуючий",
+    "ja": "攻撃者"
+  },
+  "editor.target-killer": {
+    "en": "Killer",
+    "ru": "Убийца",
+    "uk": "Вбивця",
+    "ja": "殺害者"
+  },
+  "editor.target-victim": {
+    "en": "Victim",
+    "ru": "Жертва",
+    "uk": "Жертва",
+    "ja": "被害者"
+  },
+  "editor.target-shooter": {
+    "en": "Shooter",
+    "ru": "Стрелок",
+    "uk": "Стрілець",
+    "ja": "射手"
+  },
+  "editor.target-entity": {
+    "en": "Event entity",
+    "ru": "Сущность события",
+    "uk": "Сутність події",
+    "ja": "イベントのエンティティ"
+  },
+  "editor.value.name": {
+    "en": "Name",
+    "ru": "Имя",
+    "uk": "Ім'я",
+    "ja": "名前"
+  },
+  "editor.value.uuid": {
+    "en": "UUID",
+    "ru": "UUID",
+    "uk": "UUID",
+    "ja": "UUID"
+  },
+  "editor.value.health": {
+    "en": "Health",
+    "ru": "Здоровье",
+    "uk": "Здоров'я",
+    "ja": "体力"
+  },
+  "editor.value.food": {
+    "en": "Food",
+    "ru": "Голод",
+    "uk": "Голод",
+    "ja": "満腹度"
+  },
+  "editor.value.level": {
+    "en": "Level",
+    "ru": "Уровень",
+    "uk": "Рівень",
+    "ja": "レベル"
+  },
+  "editor.value.gamemode": {
+    "en": "Game mode",
+    "ru": "Режим",
+    "uk": "Режим",
+    "ja": "ゲームモード"
+  },
+  "editor.value.x": {
+    "en": "X",
+    "ru": "X",
+    "uk": "X",
+    "ja": "X"
+  },
+  "editor.value.y": {
+    "en": "Y",
+    "ru": "Y",
+    "uk": "Y",
+    "ja": "Y"
+  },
+  "editor.value.z": {
+    "en": "Z",
+    "ru": "Z",
+    "uk": "Z",
+    "ja": "Z"
+  },
+  "editor.value.yaw": {
+    "en": "Yaw",
+    "ru": "Поворот",
+    "uk": "Поворот",
+    "ja": "向き(左右)"
+  },
+  "editor.value.pitch": {
+    "en": "Pitch",
+    "ru": "Наклон",
+    "uk": "Нахил",
+    "ja": "向き(上下)"
+  },
+  "editor.value.world": {
+    "en": "World",
+    "ru": "Мир",
+    "uk": "Світ",
+    "ja": "ワールド"
+  },
+  "editor.value.damage": {
+    "en": "Damage",
+    "ru": "Урон",
+    "uk": "Урон",
+    "ja": "ダメージ"
+  },
+  "editor.value.cause": {
+    "en": "Cause",
+    "ru": "Причина",
+    "uk": "Причина",
+    "ja": "原因"
+  },
+  "editor.value.message": {
+    "en": "Message",
+    "ru": "Сообщение",
+    "uk": "Повідомлення",
+    "ja": "メッセージ"
+  },
+  "editor.value.block": {
+    "en": "Block",
+    "ru": "Блок",
+    "uk": "Блок",
+    "ja": "ブロック"
+  },
+  "editor.value.item": {
+    "en": "Item",
+    "ru": "Предмет",
+    "uk": "Предмет",
+    "ja": "アイテム"
+  },
+  "editor.value.victim": {
+    "en": "Victim",
+    "ru": "Жертва",
+    "uk": "Жертва",
+    "ja": "被害者"
+  },
+  "editor.value.damager": {
+    "en": "Attacker",
+    "ru": "Атакующий",
+    "uk": "Атакуючий",
+    "ja": "攻撃者"
+  },
+  "editor.value.killer": {
+    "en": "Killer",
+    "ru": "Убийца",
+    "uk": "Вбивця",
+    "ja": "殺害者"
+  },
+  "editor.value.shooter": {
+    "en": "Shooter",
+    "ru": "Стрелок",
+    "uk": "Стрілець",
+    "ja": "射手"
+  },
+  "editor.value.online": {
+    "en": "Players",
+    "ru": "Игроков",
+    "uk": "Гравців",
+    "ja": "プレイヤー数"
+  },
+  "editor.value.time": {
+    "en": "Time",
+    "ru": "Время",
+    "uk": "Час",
+    "ja": "時刻"
+  },
+  "editor.value.guests": {
+    "en": "Guests",
+    "ru": "Гости",
+    "uk": "Гості",
+    "ja": "ゲスト"
+  },
+  "editor.mob-point": {
+    "en": "Point {n}",
+    "ru": "Точка {n}",
+    "uk": "Точка {n}",
+    "ja": "ポイント {n}"
+  },
+  "editor.mob-point-hint": {
+    "en": "Where to spawn the mob. Empty points are skipped. If all are empty, the mob appears at the player's feet.",
+    "ru": "Куда поставить моба. Пустые точки пропускаются. Если пусты все — моб появится у ног игрока.",
+    "uk": "Куди поставити моба. Порожні точки пропускаються. Якщо порожні всі — моб з'явиться біля ніг гравця.",
+    "ja": "モブを出す場所。空のポイントは飛ばします。すべて空ならプレイヤーの足元に出現します。"
+  },
+  "editor.mob-type": {
+    "en": "Type",
+    "ru": "Тип",
+    "uk": "Тип",
+    "ja": "種類"
+  },
+  "editor.mob-type-hint": {
+    "en": "A spawn egg or text like ZOMBIE. Empty — a chicken.",
+    "ru": "Яйцо призыва или текст ZOMBIE. Пусто — курица.",
+    "uk": "Яйце виклику або текст ZOMBIE. Порожньо — курка.",
+    "ja": "スポーンエッグまたは ZOMBIE などのテキスト。空ならニワトリ。"
+  },
+  "editor.mob-name": {
+    "en": "Name",
+    "ru": "Имя",
+    "uk": "Ім'я",
+    "ja": "名前"
+  },
+  "editor.mob-name-hint": {
+    "en": "Text above the head. May be left empty.",
+    "ru": "Текст над головой. Можно оставить пустым.",
+    "uk": "Текст над головою. Можна залишити порожнім.",
+    "ja": "頭上のテキスト。空でもかまいません。"
+  },
+  "editor.mobswitch.show-name.title": {
+    "en": "Name visible",
+    "ru": "Имя видно",
+    "uk": "Ім'я видно",
+    "ja": "名前を表示"
+  },
+  "editor.mobswitch.show-name.hint": {
+    "en": "Show the name above the head.",
+    "ru": "Показывать имя над головой.",
+    "uk": "Показувати ім'я над головою.",
+    "ja": "頭上の名前を表示します。"
+  },
+  "editor.mobswitch.gravity.title": {
+    "en": "Gravity",
+    "ru": "Гравитация",
+    "uk": "Гравітація",
+    "ja": "重力"
+  },
+  "editor.mobswitch.gravity.hint": {
+    "en": "The mob falls instead of floating.",
+    "ru": "Моб падает, а не висит в воздухе.",
+    "uk": "Моб падає, а не висить у повітрі.",
+    "ja": "モブは宙に浮かず落下します。"
+  },
+  "editor.mobswitch.ai.title": {
+    "en": "AI",
+    "ru": "Интеллект",
+    "uk": "Інтелект",
+    "ja": "AI"
+  },
+  "editor.mobswitch.ai.hint": {
+    "en": "Walks, looks and attacks on its own.",
+    "ru": "Сам ходит, смотрит и атакует.",
+    "uk": "Сам ходить, дивиться й атакує.",
+    "ja": "自分で歩き、見て、攻撃します。"
+  },
+  "editor.mobswitch.glowing.title": {
+    "en": "Glowing",
+    "ru": "Свечение",
+    "uk": "Свічення",
+    "ja": "発光"
+  },
+  "editor.mobswitch.glowing.hint": {
+    "en": "The outline is visible through blocks.",
+    "ru": "Обводка видна сквозь блоки.",
+    "uk": "Обведення видно крізь блоки.",
+    "ja": "輪郭がブロック越しに見えます。"
+  },
+  "editor.mobswitch.invisible.title": {
+    "en": "Invisible",
+    "ru": "Невидимость",
+    "uk": "Невидимість",
+    "ja": "透明"
+  },
+  "editor.mobswitch.invisible.hint": {
+    "en": "The model is hidden, but the mob can still be hit.",
+    "ru": "Модель скрыта, задеть моба всё ещё можно.",
+    "uk": "Модель прихована, але зачепити моба все ще можна.",
+    "ja": "モデルは隠れますが、モブにはまだ当たります。"
+  },
+  "editor.mobswitch.invulnerable.title": {
+    "en": "Invulnerable",
+    "ru": "Бессмертие",
+    "uk": "Безсмертя",
+    "ja": "無敵"
+  },
+  "editor.mobswitch.invulnerable.hint": {
+    "en": "Damage does not get through.",
+    "ru": "Урон не проходит.",
+    "uk": "Урон не проходить.",
+    "ja": "ダメージを受けません。"
+  },
+  "editor.mobswitch.visible.title": {
+    "en": "Visible to all",
+    "ru": "Видно всем",
+    "uk": "Видно всім",
+    "ja": "全員に表示"
+  },
+  "editor.mobswitch.visible.hint": {
+    "en": "If off, the mob is hidden until shown separately.",
+    "ru": "Если выключить, моб скрыт, пока его отдельно не покажут.",
+    "uk": "Якщо вимкнути, моб прихований, доки його окремо не покажуть.",
+    "ja": "オフにすると、別途表示するまでモブは隠れます。"
+  },
+  "editor.mob-gear": {
+    "en": "Gear",
+    "ru": "Снаряжение",
+    "uk": "Спорядження",
+    "ja": "装備"
+  },
+  "editor.mob-gear-hint": {
+    "en": "After the sign on the right: helmet, chestplate, leggings, boots, hand. An empty slot equips nothing.",
+    "ru": "После таблички справа: шлем, нагрудник, поножи, ботинки, рука. Пустой слот ничего не надевает.",
+    "uk": "Після таблички праворуч: шолом, нагрудник, штани, черевики, рука. Порожній слот нічого не надягає.",
+    "ja": "右の看板の後: ヘルメット、チェストプレート、レギンス、ブーツ、手。空のスロットは何も装備しません。"
+  },
+  "editor.mob-after": {
+    "en": "After spawn",
+    "ru": "После спавна",
+    "uk": "Після спавну",
+    "ja": "スポーン後"
+  },
+  "editor.mob-after-hint": {
+    "en": "After the gear: baby, then «continue with it». «no» keeps it adult and does not change the target.",
+    "ru": "За снаряжением: ребёнок, затем «дальше с ним». «нет» оставляет взрослого и не меняет цель.",
+    "uk": "За спорядженням: дитинча, далі «далі з ним». «ні» залишає дорослого і не змінює ціль.",
+    "ja": "装備の後: 子供、次に「続けて操作」。「no」なら大人のまま、対象も変えません。"
+  },
+  "editor.arg-baby": {
+    "en": "Baby",
+    "ru": "Ребёнок",
+    "uk": "Дитинча",
+    "ja": "子供"
+  },
+  "editor.arg-baby-hint": {
+    "en": "yes — a baby, if this type has one.",
+    "ru": "да — детёныш, если у этого типа он есть.",
+    "uk": "так — дитинча, якщо в цього типу воно є.",
+    "ja": "yes — その種類に子供がいれば子供にします。"
+  },
+  "editor.arg-follow": {
+    "en": "Continue",
+    "ru": "Дальше",
+    "uk": "Далі",
+    "ja": "続行"
+  },
+  "editor.arg-follow-hint": {
+    "en": "yes — the following actions target this mob.",
+    "ru": "да — следующие действия идут по этому мобу.",
+    "uk": "так — наступні дії йдуть по цьому мобу.",
+    "ja": "yes — 以降のアクションはこのモブを対象にします。"
+  },
+  "editor.mob-event-point": {
+    "en": "Event location",
+    "ru": "Точка события",
+    "uk": "Точка події",
+    "ja": "イベント座標"
+  },
+  "editor.mob-event-point-hint": {
+    "en": "The place where the event fired.",
+    "ru": "Место, где сработало событие.",
+    "uk": "Місце, де спрацювала подія.",
+    "ja": "イベントが起きた場所。"
+  },
+  "editor.mob-coords-hint": {
+    "en": "Your own coordinates: x,y,z.",
+    "ru": "Свои координаты: x,y,z.",
+    "uk": "Свої координати: x,y,z.",
+    "ja": "自分の座標: x,y,z。"
+  },
+  "editor.mob-var": {
+    "en": "Variable",
+    "ru": "Переменная",
+    "uk": "Змінна",
+    "ja": "変数"
+  },
+  "editor.mob-var-hint": {
+    "en": "The book's name is the variable name with a point, type or yes/no.",
+    "ru": "Имя книги — имя переменной с точкой, типом или да/нет.",
+    "uk": "Ім'я книги — ім'я змінної з точкою, типом або так/ні.",
+    "ja": "本の名前が、座標・種類・真偽値を持つ変数名です。"
+  },
+  "editor.mob-saved": {
+    "en": "Saved variable",
+    "ru": "Сохранённая переменная",
+    "uk": "Збережена змінна",
+    "ja": "保存された変数"
+  },
+  "editor.mob-saved-hint": {
+    "en": "Kept when the player leaves.",
+    "ru": "Остаётся, когда игрок выходит.",
+    "uk": "Залишається, коли гравець виходить.",
+    "ja": "プレイヤーが退出しても残ります。"
+  },
+  "editor.mob-zombie": {
+    "en": "Zombie",
+    "ru": "Зомби",
+    "uk": "Зомбі",
+    "ja": "ゾンビ"
+  },
+  "editor.mob-zombie-hint": {
+    "en": "Put an egg into the «Type» slot. Any spawn egg works.",
+    "ru": "Положи яйцо в слот «Тип». Подойдёт любое яйцо призыва.",
+    "uk": "Поклади яйце в слот «Тип». Підійде будь-яке яйце виклику.",
+    "ja": "「種類」スロットに卵を入れます。どのスポーンエッグでも可。"
+  },
+  "editor.mob-guardian": {
+    "en": "Guardian",
+    "ru": "Страж",
+    "uk": "Страж",
+    "ja": "ガーディアン"
+  },
+  "editor.mob-guardian-hint": {
+    "en": "The name text. Put it into the «Name» slot.",
+    "ru": "Текст имени. Положи в слот «Имя».",
+    "uk": "Текст імені. Поклади в слот «Ім'я».",
+    "ja": "名前テキスト。「名前」スロットに入れます。"
+  },
+  "editor.switch-hint": {
+    "en": "Left-click toggles. You can also put a variable here.",
+    "ru": "ЛКМ переключает. Сюда же можно положить переменную.",
+    "uk": "ЛКМ перемикає. Сюди ж можна покласти змінну.",
+    "ja": "左クリックで切替。ここに変数を入れてもかまいません。"
+  },
+  "editor.pick-hint": {
+    "en": "Right-click — number, text, potion, particle and location",
+    "ru": "ПКМ — число, текст, зелье, частица и точка",
+    "uk": "ПКМ — число, текст, зілля, частинка й точка",
+    "ja": "右クリック — 数値・テキスト・ポーション・パーティクル・座標"
+  },
+  "editor.item-copied": {
+    "en": "Build item copied",
+    "ru": "Предмет стройки скопирован",
+    "uk": "Предмет будівництва скопійовано",
+    "ja": "建築アイテムをコピーしました"
+  },
+  "editor.stash-title": {
+    "en": "Build kit",
+    "ru": "Стройка",
+    "uk": "Будівництво",
+    "ja": "建築キット"
+  },
+  "editor.book-title": {
+    "en": "Code",
+    "ru": "Код",
+    "uk": "Код",
+    "ja": "コード"
+  },
+  "editor.fly": {
+    "en": "Flight: {step} of 10",
+    "ru": "Полёт: {step} из 10",
+    "uk": "Політ: {step} з 10",
+    "ja": "飛行: {step} / 10"
+  },
+  "editor.debug-on": {
+    "en": "Debug on",
+    "ru": "Отладка включена",
+    "uk": "Відладку увімкнено",
+    "ja": "デバッグをオンにしました"
+  },
+  "editor.debug-off": {
+    "en": "Debug off",
+    "ru": "Отладка выключена",
+    "uk": "Відладку вимкнено",
+    "ja": "デバッグをオフにしました"
+  },
+  "editor.chests-cleaned": {
+    "en": "In world {id}, removed chests with huge books: {count}. Owner: {owner}.",
+    "ru": "В мире {id} убрано сундуков с огромными книгами: {count}. Владелец: {owner}.",
+    "uk": "У світі {id} прибрано скринь із величезними книгами: {count}. Власник: {owner}.",
+    "ja": "ワールド {id} で巨大な本のチェストを除去しました: {count}。所有者: {owner}。"
+  },
+  "editor.potion.SPEED": {
+    "en": "Speed",
+    "ru": "Скорость",
+    "uk": "Швидкість",
+    "ja": "速度上昇"
+  },
+  "editor.potion.SLOWNESS": {
+    "en": "Slowness",
+    "ru": "Замедление",
+    "uk": "Уповільнення",
+    "ja": "移動速度低下"
+  },
+  "editor.potion.HASTE": {
+    "en": "Haste",
+    "ru": "Спешка",
+    "uk": "Поспіх",
+    "ja": "採掘速度上昇"
+  },
+  "editor.potion.MINING_FATIGUE": {
+    "en": "Mining Fatigue",
+    "ru": "Усталость",
+    "uk": "Втома",
+    "ja": "採掘速度低下"
+  },
+  "editor.potion.STRENGTH": {
+    "en": "Strength",
+    "ru": "Сила",
+    "uk": "Сила",
+    "ja": "攻撃力上昇"
+  },
+  "editor.potion.INSTANT_HEALTH": {
+    "en": "Instant Health",
+    "ru": "Лечение",
+    "uk": "Лікування",
+    "ja": "即時回復"
+  },
+  "editor.potion.INSTANT_DAMAGE": {
+    "en": "Instant Damage",
+    "ru": "Урон",
+    "uk": "Шкода",
+    "ja": "即時ダメージ"
+  },
+  "editor.potion.JUMP_BOOST": {
+    "en": "Jump Boost",
+    "ru": "Прыжок",
+    "uk": "Стрибок",
+    "ja": "跳躍力上昇"
+  },
+  "editor.potion.NAUSEA": {
+    "en": "Nausea",
+    "ru": "Тошнота",
+    "uk": "Нудота",
+    "ja": "吐き気"
+  },
+  "editor.potion.REGENERATION": {
+    "en": "Regeneration",
+    "ru": "Регенерация",
+    "uk": "Регенерація",
+    "ja": "再生"
+  },
+  "editor.potion.RESISTANCE": {
+    "en": "Resistance",
+    "ru": "Сопротивление",
+    "uk": "Опір",
+    "ja": "耐性"
+  },
+  "editor.potion.FIRE_RESISTANCE": {
+    "en": "Fire Resistance",
+    "ru": "Огнестойкость",
+    "uk": "Вогнестійкість",
+    "ja": "炎耐性"
+  },
+  "editor.potion.WATER_BREATHING": {
+    "en": "Water Breathing",
+    "ru": "Подводное дыхание",
+    "uk": "Підводне дихання",
+    "ja": "水中呼吸"
+  },
+  "editor.potion.INVISIBILITY": {
+    "en": "Invisibility",
+    "ru": "Невидимость",
+    "uk": "Невидимість",
+    "ja": "透明化"
+  },
+  "editor.potion.BLINDNESS": {
+    "en": "Blindness",
+    "ru": "Слепота",
+    "uk": "Сліпота",
+    "ja": "盲目"
+  },
+  "editor.potion.NIGHT_VISION": {
+    "en": "Night Vision",
+    "ru": "Ночное зрение",
+    "uk": "Нічний зір",
+    "ja": "暗視"
+  },
+  "editor.potion.HUNGER": {
+    "en": "Hunger",
+    "ru": "Голод",
+    "uk": "Голод",
+    "ja": "空腹"
+  },
+  "editor.potion.WEAKNESS": {
+    "en": "Weakness",
+    "ru": "Слабость",
+    "uk": "Слабкість",
+    "ja": "弱体化"
+  },
+  "editor.potion.POISON": {
+    "en": "Poison",
+    "ru": "Яд",
+    "uk": "Отрута",
+    "ja": "毒"
+  },
+  "editor.potion.WITHER": {
+    "en": "Wither",
+    "ru": "Иссушение",
+    "uk": "Висушування",
+    "ja": "衰弱"
+  },
+  "editor.potion.HEALTH_BOOST": {
+    "en": "Health Boost",
+    "ru": "Прилив здоровья",
+    "uk": "Приплив здоров'я",
+    "ja": "体力増強"
+  },
+  "editor.potion.ABSORPTION": {
+    "en": "Absorption",
+    "ru": "Поглощение",
+    "uk": "Поглинання",
+    "ja": "ダメージ吸収"
+  },
+  "editor.potion.SATURATION": {
+    "en": "Saturation",
+    "ru": "Насыщение",
+    "uk": "Насичення",
+    "ja": "満腹度回復"
+  },
+  "editor.potion.GLOWING": {
+    "en": "Glowing",
+    "ru": "Свечение",
+    "uk": "Свічення",
+    "ja": "発光"
+  },
+  "editor.potion.LEVITATION": {
+    "en": "Levitation",
+    "ru": "Левитация",
+    "uk": "Левітація",
+    "ja": "浮遊"
+  },
+  "editor.potion.LUCK": {
+    "en": "Luck",
+    "ru": "Удача",
+    "uk": "Удача",
+    "ja": "幸運"
+  },
+  "editor.potion.SLOW_FALLING": {
+    "en": "Slow Falling",
+    "ru": "Плавное падение",
+    "uk": "Повільне падіння",
+    "ja": "落下速度低下"
+  },
+  "editor.potion.CONDUIT_POWER": {
+    "en": "Conduit Power",
+    "ru": "Сила источника",
+    "uk": "Сила джерела",
+    "ja": "コンジットパワー"
+  },
+  "editor.potion.DOLPHINS_GRACE": {
+    "en": "Dolphin's Grace",
+    "ru": "Грация дельфина",
+    "uk": "Грація дельфіна",
+    "ja": "イルカの恩恵"
+  },
+  "editor.potion.BAD_OMEN": {
+    "en": "Bad Omen",
+    "ru": "Дурное знамение",
+    "uk": "Лихий знак",
+    "ja": "凶兆"
+  },
+  "editor.potion.HERO_OF_THE_VILLAGE": {
+    "en": "Hero of the Village",
+    "ru": "Герой деревни",
+    "uk": "Герой села",
+    "ja": "村の英雄"
+  },
+  "editor.particle.FLAME": {
+    "en": "Flame",
+    "ru": "Пламя",
+    "uk": "Полум'я",
+    "ja": "炎"
+  },
+  "editor.particle.HEART": {
+    "en": "Heart",
+    "ru": "Сердце",
+    "uk": "Серце",
+    "ja": "ハート"
+  },
+  "editor.particle.SMOKE": {
+    "en": "Smoke",
+    "ru": "Дым",
+    "uk": "Дим",
+    "ja": "煙"
+  },
+  "editor.particle.ENCHANT": {
+    "en": "Enchant",
+    "ru": "Чары",
+    "uk": "Чари",
+    "ja": "エンチャント"
+  },
+  "editor.particle.PORTAL": {
+    "en": "Portal",
+    "ru": "Портал",
+    "uk": "Портал",
+    "ja": "ポータル"
+  },
+  "editor.particle.WITCH": {
+    "en": "Witch",
+    "ru": "Ведьма",
+    "uk": "Відьма",
+    "ja": "ウィッチ"
+  },
+  "editor.particle.NOTE": {
+    "en": "Note",
+    "ru": "Нота",
+    "uk": "Нота",
+    "ja": "音符"
+  },
+  "editor.particle.TOTEM_OF_UNDYING": {
+    "en": "Totem of Undying",
+    "ru": "Тотем",
+    "uk": "Тотем",
+    "ja": "トーテム"
+  },
+  "editor.particle.EXPLOSION": {
+    "en": "Explosion",
+    "ru": "Взрыв",
+    "uk": "Вибух",
+    "ja": "爆発"
+  },
+  "editor.particle.CLOUD": {
+    "en": "Cloud",
+    "ru": "Облако",
+    "uk": "Хмара",
+    "ja": "雲"
+  },
+  "editor.particle.CRIT": {
+    "en": "Crit",
+    "ru": "Крит",
+    "uk": "Крит",
+    "ja": "クリティカル"
+  },
+  "editor.particle.SOUL": {
+    "en": "Soul",
+    "ru": "Душа",
+    "uk": "Душа",
+    "ja": "魂"
+  },
+  "editor.particle.END_ROD": {
+    "en": "End Rod",
+    "ru": "Стержень",
+    "uk": "Стрижень",
+    "ja": "エンドロッド"
+  },
+  "editor.particle.HAPPY_VILLAGER": {
+    "en": "Happy Villager",
+    "ru": "Удача",
+    "uk": "Удача",
+    "ja": "村人(幸せ)"
+  },
+  "editor.particle.ANGRY_VILLAGER": {
+    "en": "Angry Villager",
+    "ru": "Злость",
+    "uk": "Злість",
+    "ja": "村人(怒り)"
+  },
+  "editor.particle.LAVA": {
+    "en": "Lava",
+    "ru": "Лава",
+    "uk": "Лава",
+    "ja": "溶岩"
+  },
+  "editor.particle.DRIPPING_WATER": {
+    "en": "Dripping Water",
+    "ru": "Капля",
+    "uk": "Крапля",
+    "ja": "水滴"
+  },
+  "editor.particle.SNOWFLAKE": {
+    "en": "Snowflake",
+    "ru": "Снежинка",
+    "uk": "Сніжинка",
+    "ja": "雪の結晶"
+  },
+  "editor.particle.ASH": {
+    "en": "Ash",
+    "ru": "Пепел",
+    "uk": "Попіл",
+    "ja": "灰"
+  },
+  "editor.particle.GLOW": {
+    "en": "Glow",
+    "ru": "Светляк",
+    "uk": "Світляк",
+    "ja": "輝き"
+  }
+}

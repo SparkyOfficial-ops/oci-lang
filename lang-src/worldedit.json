@@ -1,0 +1,188 @@
+{
+  "we.wand-name": {
+    "en": "WorldEdit Wand",
+    "ru": "Кисть WorldEdit",
+    "uk": "Пензель WorldEdit",
+    "ja": "WorldEditの斧"
+  },
+  "we.wand-lore": {
+    "en": "Left-click: position 1 · Right-click: position 2",
+    "ru": "ЛКМ — точка 1 · ПКМ — точка 2",
+    "uk": "ЛКМ — точка 1 · ПКМ — точка 2",
+    "ja": "左クリック：位置1 · 右クリック：位置2"
+  },
+  "we.wand-given": {
+    "en": "WorldEdit wand added to your inventory.",
+    "ru": "Кисть WorldEdit добавлена в инвентарь.",
+    "uk": "Пензель WorldEdit додано до інвентарю.",
+    "ja": "WorldEditの斧をインベントリに追加しました。"
+  },
+  "we.pos1": {
+    "en": "Position 1 set to {x}, {y}, {z}{size}",
+    "ru": "Точка 1: {x}, {y}, {z}{size}",
+    "uk": "Точку 1 встановлено: {x}, {y}, {z}{size}",
+    "ja": "位置1を {x}, {y}, {z}{size} に設定しました"
+  },
+  "we.pos2": {
+    "en": "Position 2 set to {x}, {y}, {z}{size}",
+    "ru": "Точка 2: {x}, {y}, {z}{size}",
+    "uk": "Точку 2 встановлено: {x}, {y}, {z}{size}",
+    "ja": "位置2を {x}, {y}, {z}{size} に設定しました"
+  },
+  "we.no-target": {
+    "en": "No block found in your line of sight.",
+    "ru": "Взглядом не удалось найти блок.",
+    "uk": "Не вдалося знайти блок у полі зору.",
+    "ja": "視線の先にブロックがありません。"
+  },
+  "we.deselected": {
+    "en": "Selection cleared.",
+    "ru": "Выделение сброшено.",
+    "uk": "Виділення скинуто.",
+    "ja": "選択範囲を解除しました。"
+  },
+  "we.expanded": {
+    "en": "Selection expanded. Volume: {size} blocks.",
+    "ru": "Выделение расширено. Объём: {size} блоков.",
+    "uk": "Виділення розширено. Об'єм: {size} блоків.",
+    "ja": "選択範囲を拡張しました。体積：{size}ブロック。"
+  },
+  "we.copied": {
+    "en": "Copied {count} blocks.",
+    "ru": "Скопировано блоков: {count}.",
+    "uk": "Скопійовано блоків: {count}.",
+    "ja": "{count}ブロックをコピーしました。"
+  },
+  "we.clipboard-empty": {
+    "en": "Your clipboard is empty.",
+    "ru": "Буфер обмена пуст.",
+    "uk": "Буфер обміну порожній.",
+    "ja": "クリップボードは空です。"
+  },
+  "we.rotated": {
+    "en": "Clipboard rotated by {angle} degrees.",
+    "ru": "Содержимое буфера повёрнуто на {angle}°.",
+    "uk": "Вміст буфера повернуто на {angle}°.",
+    "ja": "クリップボードを{angle}度回転しました。"
+  },
+  "we.flipped": {
+    "en": "Clipboard mirrored.",
+    "ru": "Содержимое буфера отражено.",
+    "uk": "Вміст буфера віддзеркалено.",
+    "ja": "クリップボードを反転しました。"
+  },
+  "we.bad-angle": {
+    "en": "Rotation must be 90, 180, or 270 degrees.",
+    "ru": "Угол поворота должен быть 90, 180 или 270 градусов.",
+    "uk": "Кут повороту має бути 90, 180 або 270 градусів.",
+    "ja": "回転角度は90、180、270度のいずれかにしてください。"
+  },
+  "we.nothing-undo": {
+    "en": "There is nothing to undo.",
+    "ru": "Отменять нечего.",
+    "uk": "Нічого скасовувати.",
+    "ja": "取り消す操作がありません。"
+  },
+  "we.nothing-redo": {
+    "en": "There is nothing to redo.",
+    "ru": "Повторять нечего.",
+    "uk": "Нічого повторювати.",
+    "ja": "やり直す操作がありません。"
+  },
+  "we.history-unavailable": {
+    "en": "The world for this history entry is unavailable or you cannot edit there.",
+    "ru": "Мир для этой операции недоступен или у вас нет права его изменять.",
+    "uk": "Світ для цієї операції недоступний або ви не маєте права його змінювати.",
+    "ja": "この履歴のワールドが利用できないか、編集権限がありません。"
+  },
+  "we.done": {
+    "en": "Changed {count} blocks.",
+    "ru": "Изменено блоков: {count}.",
+    "uk": "Змінено блоків: {count}.",
+    "ja": "{count}ブロックを変更しました。"
+  },
+  "we.undone": {
+    "en": "Undid changes to {count} blocks.",
+    "ru": "Отменены изменения блоков: {count}.",
+    "uk": "Скасовано зміни блоків: {count}.",
+    "ja": "{count}ブロックの変更を取り消しました。"
+  },
+  "we.redone": {
+    "en": "Redid changes to {count} blocks.",
+    "ru": "Повторно применены изменения блоков: {count}.",
+    "uk": "Повторно застосовано зміни блоків: {count}.",
+    "ja": "{count}ブロックの変更をやり直しました。"
+  },
+  "we.build-only": {
+    "en": "WorldEdit can only be used in build worlds where you can edit blocks.",
+    "ru": "WorldEdit доступен только в мирах строительства, где вам разрешено менять блоки.",
+    "uk": "WorldEdit доступний лише у світах будівництва, де вам дозволено змінювати блоки.",
+    "ja": "WorldEditはブロック編集が許可された建築ワールドでのみ使用できます。"
+  },
+  "we.disabled": {
+    "en": "WorldEdit is currently disabled.",
+    "ru": "WorldEdit сейчас отключён.",
+    "uk": "WorldEdit зараз вимкнено.",
+    "ja": "WorldEditは現在無効です。"
+  },
+  "we.busy": {
+    "en": "A WorldEdit operation is already running.",
+    "ru": "Операция WorldEdit уже выполняется.",
+    "uk": "Операція WorldEdit уже виконується.",
+    "ja": "WorldEditの処理がすでに実行中です。"
+  },
+  "we.cooldown": {
+    "en": "Please wait before starting another operation.",
+    "ru": "Подождите немного перед следующей операцией.",
+    "uk": "Зачекайте трохи перед наступною операцією.",
+    "ja": "次の操作を始める前に少しお待ちください。"
+  },
+  "we.need-selection": {
+    "en": "Set both selection positions first.",
+    "ru": "Сначала укажите обе точки выделения.",
+    "uk": "Спочатку вкажіть обидві точки виділення.",
+    "ja": "先に選択範囲の両端を指定してください。"
+  },
+  "we.limit-blocks": {
+    "en": "This affects {amount} blocks, above your limit of {limit}.",
+    "ru": "Операция затронет {amount} блоков, ваш лимит — {limit}.",
+    "uk": "Операція зачепить {amount} блоків, ваш ліміт — {limit}.",
+    "ja": "対象は{amount}ブロックです。上限は{limit}ブロックです。"
+  },
+  "we.radius-limit": {
+    "en": "The maximum radius or size for you is {limit}.",
+    "ru": "Ваш максимальный радиус или размер — {limit}.",
+    "uk": "Ваш максимальний радіус або розмір — {limit}.",
+    "ja": "使用できる半径またはサイズの上限は{limit}です。"
+  },
+  "we.bad-block": {
+    "en": "Unknown block: {block}.",
+    "ru": "Неизвестный блок: {block}.",
+    "uk": "Невідомий блок: {block}.",
+    "ja": "不明なブロックです：{block}"
+  },
+  "we.blocked-block": {
+    "en": "You cannot use protected block {block}.",
+    "ru": "Защищённый блок {block} использовать нельзя.",
+    "uk": "Захищений блок {block} використовувати не можна.",
+    "ja": "保護されたブロック{block}は使用できません。"
+  },
+  "we.bad-dir": {
+    "en": "Unknown direction: {dir}.",
+    "ru": "Неизвестное направление: {dir}.",
+    "uk": "Невідомий напрямок: {dir}.",
+    "ja": "不明な方向です：{dir}"
+  },
+  "we.limits-unlimited": {
+    "en": "You have unlimited WorldEdit limits.",
+    "ru": "Для вас лимиты WorldEdit не ограничены.",
+    "uk": "Для вас ліміти WorldEdit не обмежені.",
+    "ja": "WorldEditの利用制限はありません。"
+  },
+  "we.limits-limited": {
+    "en": "Limits: {blocks} blocks · {undo} undo entries · radius {radius}.",
+    "ru": "Лимиты: {blocks} блоков · {undo} отмен · радиус {radius}.",
+    "uk": "Ліміти: {blocks} блоків · {undo} скасувань · радіус {radius}.",
+    "ja": "上限：{blocks}ブロック · 取り消し{undo}回 · 半径{radius}。"
+  }
+}

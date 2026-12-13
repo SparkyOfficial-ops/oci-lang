@@ -1,0 +1,182 @@
+{
+  "join.normal-1": {
+    "en": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>joined the server.",
+    "ru": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>зашёл на сервер.",
+    "uk": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>приєднався до сервера.",
+    "ja": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>がサーバーに参加しました。"
+  },
+  "join.normal-2": {
+    "en": "<dark_gray>[<aqua>▸</aqua>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>connected to the worlds.",
+    "ru": "<dark_gray>[<aqua>▸</aqua>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>подключился к мирам.",
+    "uk": "<dark_gray>[<aqua>▸</aqua>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>підключився до світів.",
+    "ja": "<dark_gray>[<aqua>▸</aqua>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>がワールドに接続しました。"
+  },
+  "join.normal-3": {
+    "en": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>appeared in the lobby.",
+    "ru": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>появился в лобби.",
+    "uk": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>з'явився в лобі.",
+    "ja": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>がロビーに現れました。"
+  },
+  "join.normal-4": {
+    "en": "<dark_gray>[<aqua>▸</aqua>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>returned to the game.",
+    "ru": "<dark_gray>[<aqua>▸</aqua>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>вернулся в игру.",
+    "uk": "<dark_gray>[<aqua>▸</aqua>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>повернувся до гри.",
+    "ja": "<dark_gray>[<aqua>▸</aqua>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>がゲームに戻りました。"
+  },
+  "join.normal-5": {
+    "en": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>joined Open Creative++.",
+    "ru": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>присоединился к Open Creative++.",
+    "uk": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>приєднався до Open Creative++.",
+    "ja": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>がOpen Creative++に参加しました。"
+  },
+  "join.odd": {
+    "en": "<dark_gray>[<dark_red>?</dark_red>]</dark_gray> <white>{player}</white> <gray>joined. <dark_gray>The hum behind the door went quiet for a second.",
+    "ru": "<dark_gray>[<dark_red>?</dark_red>]</dark_gray> <white>{player}</white> <gray>зашёл. <dark_gray>Шум за дверью на секунду стих.",
+    "uk": "<dark_gray>[<dark_red>?</dark_red>]</dark_gray> <white>{player}</white> <gray>увійшов. <dark_gray>Шум за дверима на мить стих.",
+    "ja": "<dark_gray>[<dark_red>?</dark_red>]</dark_gray> <white>{player}</white> <gray>が参加しました。<dark_gray>扉の向こうの音が、一瞬だけ止まった。"
+  },
+  "board.title": {
+    "en": "<gradient:#5eead4:#38bdf8><bold>✦ Creative++ ✦</bold></gradient>",
+    "ru": "<gradient:#5eead4:#38bdf8><bold>✦ Creative++ ✦</bold></gradient>",
+    "uk": "<gradient:#5eead4:#38bdf8><bold>✦ Creative++ ✦</bold></gradient>",
+    "ja": "<gradient:#5eead4:#38bdf8><bold>✦ Creative++ ✦</bold></gradient>"
+  },
+  "board.world-lobby": {
+    "en": "<aqua>◈</aqua> <gray>World: </gray><white>Lobby</white>",
+    "ru": "<aqua>◈</aqua> <gray>Мир: </gray><white>Лобби</white>",
+    "uk": "<aqua>◈</aqua> <gray>Світ: </gray><white>Лобі</white>",
+    "ja": "<aqua>◈</aqua> <gray>ワールド: </gray><white>ロビー</white>"
+  },
+  "board.online-server": {
+    "en": "<dark_gray>▸</dark_gray> <gray>Online: </gray><aqua>{online}</aqua>",
+    "ru": "<dark_gray>▸</dark_gray> <gray>Онлайн: </gray><aqua>{online}</aqua>",
+    "uk": "<dark_gray>▸</dark_gray> <gray>Онлайн: </gray><aqua>{online}</aqua>",
+    "ja": "<dark_gray>▸</dark_gray> <gray>オンライン: </gray><aqua>{online}</aqua>"
+  },
+  "board.world-realm": {
+    "en": "<aqua>◈</aqua> <gold>{name}</gold> <dark_gray>#<aqua>{id}</aqua>",
+    "ru": "<aqua>◈</aqua> <gold>{name}</gold> <dark_gray>#<aqua>{id}</aqua>",
+    "uk": "<aqua>◈</aqua> <gold>{name}</gold> <dark_gray>#<aqua>{id}</aqua>",
+    "ja": "<aqua>◈</aqua> <gold>{name}</gold> <dark_gray>#<aqua>{id}</aqua>"
+  },
+  "board.world-mode": {
+    "en": "<dark_gray>▸</dark_gray> <gray>Mode: </gray>{mode}",
+    "ru": "<dark_gray>▸</dark_gray> <gray>Режим: </gray>{mode}",
+    "uk": "<dark_gray>▸</dark_gray> <gray>Режим: </gray>{mode}",
+    "ja": "<dark_gray>▸</dark_gray> <gray>モード: </gray>{mode}"
+  },
+  "board.mode-build": {
+    "en": "<yellow>Build</yellow>",
+    "ru": "<yellow>Стройка</yellow>",
+    "uk": "<yellow>Будівництво</yellow>",
+    "ja": "<yellow>建築</yellow>"
+  },
+  "board.mode-play": {
+    "en": "<green>Play</green>",
+    "ru": "<green>Игра</green>",
+    "uk": "<green>Гра</green>",
+    "ja": "<green>プレイ</green>"
+  },
+  "board.mode-dev": {
+    "en": "<aqua>Code</aqua>",
+    "ru": "<aqua>Код</aqua>",
+    "uk": "<aqua>Код</aqua>",
+    "ja": "<aqua>コード</aqua>"
+  },
+  "board.world-stats": {
+    "en": "<dark_gray>▸</dark_gray> <gray>Online </gray><white>{online}</white> <dark_gray>·</dark_gray> <red>❤</red> <light_purple>{likes}</light_purple>",
+    "ru": "<dark_gray>▸</dark_gray> <gray>Онлайн </gray><white>{online}</white> <dark_gray>·</dark_gray> <red>❤</red> <light_purple>{likes}</light_purple>",
+    "uk": "<dark_gray>▸</dark_gray> <gray>Онлайн </gray><white>{online}</white> <dark_gray>·</dark_gray> <red>❤</red> <light_purple>{likes}</light_purple>",
+    "ja": "<dark_gray>▸</dark_gray> <gray>オンライン </gray><white>{online}</white> <dark_gray>·</dark_gray> <red>❤</red> <light_purple>{likes}</light_purple>"
+  },
+  "board.profile": {
+    "en": "<aqua>◈</aqua> <gray>Profile: </gray><white>{player}</white>",
+    "ru": "<aqua>◈</aqua> <gray>Профиль: </gray><white>{player}</white>",
+    "uk": "<aqua>◈</aqua> <gray>Профіль: </gray><white>{player}</white>",
+    "ja": "<aqua>◈</aqua> <gray>プロフィール: </gray><white>{player}</white>"
+  },
+  "board.balance": {
+    "en": "<dark_gray>▸</dark_gray> <gray>Balance: </gray><gold>{balance} ◆</gold>",
+    "ru": "<dark_gray>▸</dark_gray> <gray>Баланс: </gray><gold>{balance} ◆</gold>",
+    "uk": "<dark_gray>▸</dark_gray> <gray>Баланс: </gray><gold>{balance} ◆</gold>",
+    "ja": "<dark_gray>▸</dark_gray> <gray>残高: </gray><gold>{balance} ◆</gold>"
+  },
+  "board.eggs": {
+    "en": "<dark_gray>▸</dark_gray> <gray>Eggs: </gray><white>{eggs} ●</white>",
+    "ru": "<dark_gray>▸</dark_gray> <gray>Яйца: </gray><white>{eggs} ●</white>",
+    "uk": "<dark_gray>▸</dark_gray> <gray>Яйця: </gray><white>{eggs} ●</white>",
+    "ja": "<dark_gray>▸</dark_gray> <gray>タマゴ: </gray><white>{eggs} ●</white>"
+  },
+  "board.worlds": {
+    "en": "<dark_gray>▸</dark_gray> <gray>My worlds: </gray><aqua>{owned}</aqua>",
+    "ru": "<dark_gray>▸</dark_gray> <gray>Мои миры: </gray><aqua>{owned}</aqua>",
+    "uk": "<dark_gray>▸</dark_gray> <gray>Мої світи: </gray><aqua>{owned}</aqua>",
+    "ja": "<dark_gray>▸</dark_gray> <gray>自分のワールド: </gray><aqua>{owned}</aqua>"
+  },
+  "board.footer": {
+    "en": "<dark_gray>▸ TPS <green>{tps}</green> · oci</dark_gray>",
+    "ru": "<dark_gray>▸ TPS <green>{tps}</green> · oci</dark_gray>",
+    "uk": "<dark_gray>▸ TPS <green>{tps}</green> · oci</dark_gray>",
+    "ja": "<dark_gray>▸ TPS <green>{tps}</green> · oci</dark_gray>"
+  },
+  "tab.header-lobby": {
+    "en": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>World: <white>Lobby</white></gray>\n",
+    "ru": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>Мир: <white>Лобби</white></gray>\n",
+    "uk": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>Світ: <white>Лобі</white></gray>\n",
+    "ja": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>ワールド: <white>ロビー</white></gray>\n"
+  },
+  "tab.header-realm": {
+    "en": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>World: </gray><gold>{world}</gold> <dark_gray>#</dark_gray><aqua>{id}</aqua> <dark_gray>·</dark_gray> {mode}\n",
+    "ru": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>Мир: </gray><gold>{world}</gold> <dark_gray>#</dark_gray><aqua>{id}</aqua> <dark_gray>·</dark_gray> {mode}\n",
+    "uk": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>Світ: </gray><gold>{world}</gold> <dark_gray>#</dark_gray><aqua>{id}</aqua> <dark_gray>·</dark_gray> {mode}\n",
+    "ja": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>ワールド: </gray><gold>{world}</gold> <dark_gray>#</dark_gray><aqua>{id}</aqua> <dark_gray>·</dark_gray> {mode}\n"
+  },
+  "tab.footer": {
+    "en": "\n<gray>Online: <aqua>{online}</aqua><dark_gray>/</dark_gray><gray>{max}</gray>  ·  Ping: {ping} ms  ·  TPS: {tps}</gray>\n<dark_gray>Menu: <aqua>/oci</aqua>  ·  Lobby: <aqua>/spawn</aqua></dark_gray>\n",
+    "ru": "\n<gray>Онлайн: <aqua>{online}</aqua><dark_gray>/</dark_gray><gray>{max}</gray>  ·  Пинг: {ping} мс  ·  TPS: {tps}</gray>\n<dark_gray>Меню: <aqua>/oci</aqua>  ·  Лобби: <aqua>/spawn</aqua></dark_gray>\n",
+    "uk": "\n<gray>Онлайн: <aqua>{online}</aqua><dark_gray>/</dark_gray><gray>{max}</gray>  ·  Пінг: {ping} мс  ·  TPS: {tps}</gray>\n<dark_gray>Меню: <aqua>/oci</aqua>  ·  Лобі: <aqua>/spawn</aqua></dark_gray>\n",
+    "ja": "\n<gray>オンライン: <aqua>{online}</aqua><dark_gray>/</dark_gray><gray>{max}</gray>  ·  Ping: {ping} ms  ·  TPS: {tps}</gray>\n<dark_gray>メニュー: <aqua>/oci</aqua>  ·  ロビー: <aqua>/spawn</aqua></dark_gray>\n"
+  },
+  "tab.name-admin": {
+    "en": "<gradient:#fde68a:#f59e0b>★</gradient> <white>{player}</white>",
+    "ru": "<gradient:#fde68a:#f59e0b>★</gradient> <white>{player}</white>",
+    "uk": "<gradient:#fde68a:#f59e0b>★</gradient> <white>{player}</white>",
+    "ja": "<gradient:#fde68a:#f59e0b>★</gradient> <white>{player}</white>"
+  },
+  "tab.name-lobby": {
+    "en": "<aqua>•</aqua> <gray>{player}</gray>",
+    "ru": "<aqua>•</aqua> <gray>{player}</gray>",
+    "uk": "<aqua>•</aqua> <gray>{player}</gray>",
+    "ja": "<aqua>•</aqua> <gray>{player}</gray>"
+  },
+  "tab.role-owner": {
+    "en": "<gold>✦</gold> <white>{player}</white>",
+    "ru": "<gold>✦</gold> <white>{player}</white>",
+    "uk": "<gold>✦</gold> <white>{player}</white>",
+    "ja": "<gold>✦</gold> <white>{player}</white>"
+  },
+  "tab.role-dev": {
+    "en": "<aqua>◈</aqua> <white>{player}</white>",
+    "ru": "<aqua>◈</aqua> <white>{player}</white>",
+    "uk": "<aqua>◈</aqua> <white>{player}</white>",
+    "ja": "<aqua>◈</aqua> <white>{player}</white>"
+  },
+  "tab.role-builder": {
+    "en": "<yellow>◆</yellow> <white>{player}</white>",
+    "ru": "<yellow>◆</yellow> <white>{player}</white>",
+    "uk": "<yellow>◆</yellow> <white>{player}</white>",
+    "ja": "<yellow>◆</yellow> <white>{player}</white>"
+  },
+  "tab.role-mod": {
+    "en": "<light_purple>❖</light_purple> <white>{player}</white>",
+    "ru": "<light_purple>❖</light_purple> <white>{player}</white>",
+    "uk": "<light_purple>❖</light_purple> <white>{player}</white>",
+    "ja": "<light_purple>❖</light_purple> <white>{player}</white>"
+  },
+  "tab.role-guest": {
+    "en": "<gray>•</gray> <gray>{player}</gray>",
+    "ru": "<gray>•</gray> <gray>{player}</gray>",
+    "uk": "<gray>•</gray> <gray>{player}</gray>",
+    "ja": "<gray>•</gray> <gray>{player}</gray>"
+  }
+}

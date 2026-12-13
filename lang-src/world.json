@@ -1,0 +1,26 @@
+{
+  "world.pack-not-allowed": {
+    "en": "This resource pack link is not allowed.",
+    "ru": "Эта ссылка на пак не разрешена.",
+    "uk": "Це посилання на пак не дозволено.",
+    "ja": "このリソースパックのリンクは許可されていません。"
+  },
+  "world.pack-sha": {
+    "en": "A 40-character SHA-1 is required. The server does not download the pack itself.",
+    "ru": "Нужен SHA-1 из 40 знаков. Сервер сам пак не качает.",
+    "uk": "Потрібен SHA-1 із 40 символів. Сервер сам пак не завантажує.",
+    "ja": "40桁のSHA-1が必要です。サーバーはパックを自らダウンロードしません。"
+  },
+  "world.ender-title": {
+    "en": "Ender",
+    "ru": "Эндер",
+    "uk": "Ендер",
+    "ja": "エンダー"
+  },
+  "world.book-title": {
+    "en": "Book",
+    "ru": "Книга",
+    "uk": "Книга",
+    "ja": "本"
+  }
+}

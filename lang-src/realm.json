@@ -1,0 +1,38 @@
+{
+  "realm.default-name": {
+    "en": "World {id}",
+    "ru": "Мир {id}",
+    "uk": "Світ {id}",
+    "ja": "ワールド {id}"
+  },
+  "realm.join-button": {
+    "en": "[ Join ]",
+    "ru": "[ Войти ]",
+    "uk": "[ Увійти ]",
+    "ja": "[ 入室 ]"
+  },
+  "realm.invites-into": {
+    "en": " invites to ",
+    "ru": " зовёт в ",
+    "uk": " кличе до ",
+    "ja": " が招待: "
+  },
+  "realm.featured-name": {
+    "en": "staff pick",
+    "ru": "выбор администрации",
+    "uk": "вибір адміністрації",
+    "ja": "運営おすすめ"
+  },
+  "realm.normal-name": {
+    "en": "regular world",
+    "ru": "обычный мир",
+    "uk": "звичайний світ",
+    "ja": "通常ワールド"
+  },
+  "listen.recorded": {
+    "en": "Recorded: {value}",
+    "ru": "Записано: {value}",
+    "uk": "Записано: {value}",
+    "ja": "記録: {value}"
+  }
+}

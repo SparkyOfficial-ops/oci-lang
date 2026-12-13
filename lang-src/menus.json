@@ -1,0 +1,326 @@
+{
+  "menu.hub-create": {
+    "en": "Create world",
+    "ru": "Создать мир",
+    "uk": "Створити світ",
+    "ja": "ワールドを作成"
+  },
+  "menu.hub-create-lore": {
+    "en": "Void, flat, normal world or ocean.",
+    "ru": "Пустота, плоскость, обычный мир или океан.",
+    "uk": "Порожнеча, пласка, звичайний світ або океан.",
+    "ja": "虚空、平原、通常ワールド、または海。"
+  },
+  "menu.hub-all": {
+    "en": "All worlds",
+    "ru": "Все миры",
+    "uk": "Усі світи",
+    "ja": "すべてのワールド"
+  },
+  "menu.hub-all-lore": {
+    "en": "Open worlds of the server. LMB — enter, RMB — favorite.",
+    "ru": "Открытые миры сервера. ЛКМ — войти, ПКМ — в избранное.",
+    "uk": "Відкриті світи сервера. ЛКМ — увійти, ПКМ — в обране.",
+    "ja": "サーバーの公開ワールド。左クリックで入室、右クリックでお気に入り。"
+  },
+  "menu.hub-mine": {
+    "en": "My worlds",
+    "ru": "Мои миры",
+    "uk": "Мої світи",
+    "ja": "自分のワールド"
+  },
+  "menu.hub-mine-lore": {
+    "en": "Worlds you own. Shift+LMB — delete.",
+    "ru": "Миры, где ты владелец. Shift+ЛКМ — удалить.",
+    "uk": "Світи, де ти власник. Shift+ЛКМ — видалити.",
+    "ja": "あなたが所有するワールド。Shift+左クリックで削除。"
+  },
+  "menu.create-title": {
+    "en": "New world",
+    "ru": "Новый мир",
+    "uk": "Новий світ",
+    "ja": "新しいワールド"
+  },
+  "menu.terrain-void": {
+    "en": "Void",
+    "ru": "Пустота",
+    "uk": "Порожнеча",
+    "ja": "虚空"
+  },
+  "menu.terrain-void-lore": {
+    "en": "A platform in an empty world",
+    "ru": "Площадка в пустом мире",
+    "uk": "Майданчик у порожньому світі",
+    "ja": "空のワールドの区画"
+  },
+  "menu.terrain-flat": {
+    "en": "Flat",
+    "ru": "Плоскость",
+    "uk": "Пласка",
+    "ja": "平原"
+  },
+  "menu.terrain-flat-lore": {
+    "en": "Superflat",
+    "ru": "Суперплоскость",
+    "uk": "Суперплоска",
+    "ja": "スーパーフラット"
+  },
+  "menu.terrain-normal": {
+    "en": "Normal",
+    "ru": "Обычный",
+    "uk": "Звичайний",
+    "ja": "通常"
+  },
+  "menu.terrain-normal-lore": {
+    "en": "Vanilla generation",
+    "ru": "Ванильная генерация",
+    "uk": "Ванільна генерація",
+    "ja": "バニラ生成"
+  },
+  "menu.terrain-ocean": {
+    "en": "Ocean",
+    "ru": "Океан",
+    "uk": "Океан",
+    "ja": "海"
+  },
+  "menu.terrain-ocean-lore": {
+    "en": "Water and a sandy island",
+    "ru": "Вода и песчаный остров",
+    "uk": "Вода й піщаний острів",
+    "ja": "水と砂の島"
+  },
+  "menu.terrain-default": {
+    "en": "{lore}. Set in the config",
+    "ru": "{lore}. Стоит в конфиге",
+    "uk": "{lore}. Стоїть у конфізі",
+    "ja": "{lore}。コンフィグで設定"
+  },
+  "menu.back": {
+    "en": "Back",
+    "ru": "Назад",
+    "uk": "Назад",
+    "ja": "戻る"
+  },
+  "menu.browser-mine": {
+    "en": "My worlds",
+    "ru": "Мои миры",
+    "uk": "Мої світи",
+    "ja": "自分のワールド"
+  },
+  "menu.browser-open": {
+    "en": "Open",
+    "ru": "Открыто",
+    "uk": "Відкрито",
+    "ja": "公開中"
+  },
+  "menu.browser-open-action": {
+    "en": "Open",
+    "ru": "Открыть",
+    "uk": "Відкрити",
+    "ja": "開く"
+  },
+  "menu.browser-refresh": {
+    "en": "Refresh",
+    "ru": "Обновить",
+    "uk": "Оновити",
+    "ja": "更新"
+  },
+  "menu.browser-next": {
+    "en": "Next",
+    "ru": "Дальше",
+    "uk": "Далі",
+    "ja": "次へ"
+  },
+  "menu.settings-name": {
+    "en": "Name",
+    "ru": "Название",
+    "uk": "Назва",
+    "ja": "名前"
+  },
+  "menu.settings-desc": {
+    "en": "Description",
+    "ru": "Описание",
+    "uk": "Опис",
+    "ja": "説明"
+  },
+  "menu.settings-desc-empty": {
+    "en": "Empty for now. Click and type in chat.",
+    "ru": "Пока пусто. Нажми и напиши в чат.",
+    "uk": "Поки порожньо. Натисни й напиши в чат.",
+    "ja": "今は空です。クリックしてチャットで入力してください。"
+  },
+  "menu.settings-listed": {
+    "en": "Open",
+    "ru": "Открыт",
+    "uk": "Відкритий",
+    "ja": "公開"
+  },
+  "menu.settings-unlisted": {
+    "en": "Closed",
+    "ru": "Закрыт",
+    "uk": "Закритий",
+    "ja": "非公開"
+  },
+  "menu.settings-listed-lore": {
+    "en": "Click to toggle. A closed world is visible only to its members.",
+    "ru": "Нажми, чтобы переключить. Закрытый мир виден только своим.",
+    "uk": "Натисни, щоб перемкнути. Закритий світ видно лише своїм.",
+    "ja": "クリックで切り替え。非公開ワールドは身内だけに表示されます。"
+  },
+  "menu.settings-genre": {
+    "en": "Genre",
+    "ru": "Жанр",
+    "uk": "Жанр",
+    "ja": "ジャンル"
+  },
+  "menu.settings-day": {
+    "en": "Day",
+    "ru": "День",
+    "uk": "День",
+    "ja": "昼"
+  },
+  "menu.settings-day-lore": {
+    "en": "Set morning in the world.",
+    "ru": "Поставить утро в мире.",
+    "uk": "Поставити ранок у світі.",
+    "ja": "ワールドを朝にします。"
+  },
+  "menu.settings-night": {
+    "en": "Night",
+    "ru": "Ночь",
+    "uk": "Ніч",
+    "ja": "夜"
+  },
+  "menu.settings-night-lore": {
+    "en": "Set night in the world.",
+    "ru": "Поставить ночь в мире.",
+    "uk": "Поставити ніч у світі.",
+    "ja": "ワールドを夜にします。"
+  },
+  "menu.settings-clear": {
+    "en": "Clear",
+    "ru": "Ясно",
+    "uk": "Ясно",
+    "ja": "晴れ"
+  },
+  "menu.settings-clear-lore": {
+    "en": "Turn off the rain.",
+    "ru": "Выключить дождь.",
+    "uk": "Вимкнути дощ.",
+    "ja": "雨を止めます。"
+  },
+  "menu.settings-rain": {
+    "en": "Rain",
+    "ru": "Дождь",
+    "uk": "Дощ",
+    "ja": "雨"
+  },
+  "menu.settings-rain-lore": {
+    "en": "Turn on the rain.",
+    "ru": "Включить дождь.",
+    "uk": "Увімкнути дощ.",
+    "ja": "雨を降らせます。"
+  },
+  "menu.settings-delete": {
+    "en": "Delete world",
+    "ru": "Удалить мир",
+    "uk": "Видалити світ",
+    "ja": "ワールドを削除"
+  },
+  "menu.settings-delete-lore": {
+    "en": "World #{id} and its code pad will be gone.",
+    "ru": "Мир #{id} и площадка кода пропадут.",
+    "uk": "Світ #{id} і майданчик коду зникнуть.",
+    "ja": "ワールド #{id} とコード広場は消えます。"
+  },
+  "menu.confirm-title": {
+    "en": "Delete the world?",
+    "ru": "Удалить мир?",
+    "uk": "Видалити світ?",
+    "ja": "ワールドを削除しますか？"
+  },
+  "menu.confirm-delete": {
+    "en": "Delete",
+    "ru": "Удалить",
+    "uk": "Видалити",
+    "ja": "削除"
+  },
+  "menu.confirm-delete-lore": {
+    "en": "\"{name}\" #{id} will be gone along with its code.",
+    "ru": "«{name}» #{id} пропадёт вместе с кодом.",
+    "uk": "«{name}» #{id} зникне разом із кодом.",
+    "ja": "「{name}」 #{id} はコードごと消えます。"
+  },
+  "menu.confirm-back": {
+    "en": "Back",
+    "ru": "Назад",
+    "uk": "Назад",
+    "ja": "戻る"
+  },
+  "menu.confirm-back-lore": {
+    "en": "Keep the world.",
+    "ru": "Оставить мир.",
+    "uk": "Залишити світ.",
+    "ja": "ワールドを残す。"
+  },
+  "menu.icon-play": {
+    "en": "Play",
+    "ru": "Игра",
+    "uk": "Гра",
+    "ja": "プレイ"
+  },
+  "menu.icon-build": {
+    "en": "Build",
+    "ru": "Стройка",
+    "uk": "Будівництво",
+    "ja": "建築"
+  },
+  "menu.icon-number": {
+    "en": "Number {id}",
+    "ru": "Номер {id}",
+    "uk": "Номер {id}",
+    "ja": "番号 {id}"
+  },
+  "menu.icon-author": {
+    "en": "Author {name}",
+    "ru": "Автор {name}",
+    "uk": "Автор {name}",
+    "ja": "作者 {name}"
+  },
+  "menu.icon-mode": {
+    "en": "{category} · {mode}",
+    "ru": "{category} · {mode}",
+    "uk": "{category} · {mode}",
+    "ja": "{category} · {mode}"
+  },
+  "menu.icon-stats": {
+    "en": "Online {online}  ·  Likes {likes}",
+    "ru": "Онлайн {online}  ·  Лайки {likes}",
+    "uk": "Онлайн {online}  ·  Лайки {likes}",
+    "ja": "オンライン {online}  ·  いいね {likes}"
+  },
+  "menu.icon-no-desc": {
+    "en": "No description",
+    "ru": "Без описания",
+    "uk": "Без опису",
+    "ja": "説明なし"
+  },
+  "menu.icon-left": {
+    "en": "LMB — enter",
+    "ru": "ЛКМ — войти",
+    "uk": "ЛКМ — увійти",
+    "ja": "左クリック — 入室"
+  },
+  "menu.icon-right": {
+    "en": "RMB — favorite",
+    "ru": "ПКМ — избранное",
+    "uk": "ПКМ — в обране",
+    "ja": "右クリック — お気に入り"
+  },
+  "menu.icon-shift": {
+    "en": "Shift+LMB — delete",
+    "ru": "Shift+ЛКМ — удалить",
+    "uk": "Shift+ЛКМ — видалити",
+    "ja": "Shift+左クリック — 削除"
+  }
+}

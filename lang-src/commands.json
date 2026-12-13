@@ -1,0 +1,344 @@
+{
+  "cmd.desc-oci": {
+    "en": "Open Creative++ menu",
+    "ru": "Меню Open Creative++",
+    "uk": "Меню Open Creative++",
+    "ja": "Open Creative++ メニュー"
+  },
+  "cmd.desc-color": {
+    "en": "Color palette",
+    "ru": "Палитра цветов",
+    "uk": "Палітра кольорів",
+    "ja": "カラーパレット"
+  },
+  "cmd.desc-edit": {
+    "en": "Edit the held item's name, lore, enchantments, glow, and durability",
+    "ru": "Изменить название, описание, чары, свечение и прочность предмета в руке",
+    "uk": "Змінити назву, опис, чари, сяйво та міцність предмета в руці",
+    "ja": "手に持ったアイテムの名前、説明、エンチャント、光沢、耐久値を編集"
+  },
+  "cmd.desc-join": {
+    "en": "Join a world by number",
+    "ru": "Войти в мир по номеру",
+    "uk": "Увійти у світ за номером",
+    "ja": "番号でワールドに参加"
+  },
+  "cmd.desc-spawn": {
+    "en": "Return to the lobby",
+    "ru": "Вернуться в лобби",
+    "uk": "Повернутися в лобі",
+    "ja": "ロビーに戻る"
+  },
+  "cmd.desc-build": {
+    "en": "Build mode",
+    "ru": "Режим строительства",
+    "uk": "Режим будівництва",
+    "ja": "建築モード"
+  },
+  "cmd.desc-play": {
+    "en": "Play mode",
+    "ru": "Режим игры",
+    "uk": "Режим гри",
+    "ja": "プレイモード"
+  },
+  "cmd.desc-dev": {
+    "en": "Code area",
+    "ru": "Площадка кода",
+    "uk": "Майданчик коду",
+    "ja": "コードエリア"
+  },
+  "cmd.desc-mbhec": {
+    "en": "Send yourself or a player to the secret room",
+    "ru": "Отправить себя или игрока в секретную комнату",
+    "uk": "Відправити себе або гравця до таємної кімнати",
+    "ja": "自分またはプレイヤーを秘密の部屋へ送る"
+  },
+  "cmd.mbhec-busy": {
+    "en": "{prefix}<red>Could not send {player} to the secret room right now.",
+    "ru": "{prefix}<red>Не удалось отправить {player} в секретную комнату.",
+    "uk": "{prefix}<red>Не вдалося відправити {player} до таємної кімнати.",
+    "ja": "{prefix}<red>{player} を今は秘密の部屋へ送れません。"
+  },
+  "cmd.mbhec-started": {
+    "en": "{prefix}<green>Sent {player} to the secret room.",
+    "ru": "{prefix}<green>{player} отправлен в секретную комнату.",
+    "uk": "{prefix}<green>{player} відправлено до таємної кімнати.",
+    "ja": "{prefix}<green>{player} を秘密の部屋へ送りました。"
+  },
+  "cmd.desc-like": {
+    "en": "Like the world",
+    "ru": "Отметить мир",
+    "uk": "Відмітити світ",
+    "ja": "ワールドにいいね"
+  },
+  "cmd.desc-ad": {
+    "en": "Tell everyone about the world",
+    "ru": "Рассказать о мире всем",
+    "uk": "Розповісти про світ усім",
+    "ja": "ワールドをみんなに宣伝する"
+  },
+  "cmd.desc-module": {
+    "en": "Code modules",
+    "ru": "Модули кода",
+    "uk": "Модулі коду",
+    "ja": "コードモジュール"
+  },
+  "cmd.desc-env": {
+    "en": "Build inventory",
+    "ru": "Инвентарь стройки",
+    "uk": "Інвентар будівництва",
+    "ja": "建築インベントリ"
+  },
+  "cmd.desc-placeholders": {
+    "en": "Code placeholders",
+    "ru": "Плейсхолдеры кода",
+    "uk": "Плейсхолдери коду",
+    "ja": "コードのプレースホルダー"
+  },
+  "cmd.desc-world": {
+    "en": "World settings",
+    "ru": "Настройки мира",
+    "uk": "Налаштування світу",
+    "ja": "ワールド設定"
+  },
+  "cmd.desc-cc": {
+    "en": "Creative++ global chat",
+    "ru": "Общий чат Creative++",
+    "uk": "Загальний чат Creative++",
+    "ja": "Creative++ 全体チャット"
+  },
+  "cmd.color-header": {
+    "en": "Colors. Click to copy the code.",
+    "ru": "Цвета. Нажми, чтобы скопировать код.",
+    "uk": "Кольори. Натисни, щоб скопіювати код.",
+    "ja": "色。クリックしてコードをコピー。"
+  },
+  "cmd.color-more-rgb": {
+    "en": "More: /color rgb 255 80 0",
+    "ru": "Ещё: /color rgb 255 80 0",
+    "uk": "Ще: /color rgb 255 80 0",
+    "ja": "その他: /color rgb 255 80 0"
+  },
+  "cmd.color-hsv": {
+    "en": "/color hsv 30 1 1",
+    "ru": "/color hsv 30 1 1",
+    "uk": "/color hsv 30 1 1",
+    "ja": "/color hsv 30 1 1"
+  },
+  "cmd.color-hex": {
+    "en": "/color hex #FF5000",
+    "ru": "/color hex #FF5000",
+    "uk": "/color hex #FF5000",
+    "ja": "/color hex #FF5000"
+  },
+  "cmd.color-bad": {
+    "en": "A color like #RRGGBB or &x&R&R&G&G&B&B is required.",
+    "ru": "Нужен цвет #RRGGBB или &x&R&R&G&G&B&B.",
+    "uk": "Потрібен колір #RRGGBB або &x&R&R&G&G&B&B.",
+    "ja": "#RRGGBB または &x&R&R&G&G&B&B の形式の色が必要です。"
+  },
+  "cmd.color-legacy": {
+    "en": "legacy code",
+    "ru": "старый код",
+    "uk": "старий код",
+    "ja": "旧形式コード"
+  },
+  "cmd.color-copy": {
+    "en": "Copy {code}",
+    "ru": "Скопировать {code}",
+    "uk": "Скопіювати {code}",
+    "ja": "{code} をコピー"
+  },
+  "cmd.color-hover": {
+    "en": "{hex} and {legacy}",
+    "ru": "{hex} и {legacy}",
+    "uk": "{hex} і {legacy}",
+    "ja": "{hex} と {legacy}"
+  },
+  "cmd.color-rgb": {
+    "en": "rgb {r} {g} {b}",
+    "ru": "rgb {r} {g} {b}",
+    "uk": "rgb {r} {g} {b}",
+    "ja": "rgb {r} {g} {b}"
+  },
+  "cmd.color-black": {
+    "en": "black",
+    "ru": "чёрный",
+    "uk": "чорний",
+    "ja": "黒"
+  },
+  "cmd.color-dark-blue": {
+    "en": "dark blue",
+    "ru": "тёмно-синий",
+    "uk": "темно-синій",
+    "ja": "暗い青"
+  },
+  "cmd.color-dark-green": {
+    "en": "dark green",
+    "ru": "тёмно-зелёный",
+    "uk": "темно-зелений",
+    "ja": "暗い緑"
+  },
+  "cmd.color-dark-aqua": {
+    "en": "dark aqua",
+    "ru": "тёмная бирюза",
+    "uk": "темна бірюза",
+    "ja": "暗い水色"
+  },
+  "cmd.color-dark-red": {
+    "en": "dark red",
+    "ru": "тёмно-красный",
+    "uk": "темно-червоний",
+    "ja": "暗い赤"
+  },
+  "cmd.color-dark-purple": {
+    "en": "dark purple",
+    "ru": "тёмно-фиолетовый",
+    "uk": "темно-фіолетовий",
+    "ja": "暗い紫"
+  },
+  "cmd.color-gold": {
+    "en": "gold",
+    "ru": "золотой",
+    "uk": "золотий",
+    "ja": "金色"
+  },
+  "cmd.color-gray": {
+    "en": "gray",
+    "ru": "серый",
+    "uk": "сірий",
+    "ja": "灰色"
+  },
+  "cmd.color-dark-gray": {
+    "en": "dark gray",
+    "ru": "тёмно-серый",
+    "uk": "темно-сірий",
+    "ja": "暗い灰色"
+  },
+  "cmd.color-blue": {
+    "en": "blue",
+    "ru": "синий",
+    "uk": "синій",
+    "ja": "青"
+  },
+  "cmd.color-green": {
+    "en": "green",
+    "ru": "зелёный",
+    "uk": "зелений",
+    "ja": "緑"
+  },
+  "cmd.color-aqua": {
+    "en": "aqua",
+    "ru": "бирюзовый",
+    "uk": "бірюзовий",
+    "ja": "水色"
+  },
+  "cmd.color-red": {
+    "en": "red",
+    "ru": "красный",
+    "uk": "червоний",
+    "ja": "赤"
+  },
+  "cmd.color-pink": {
+    "en": "pink",
+    "ru": "розовый",
+    "uk": "рожевий",
+    "ja": "ピンク"
+  },
+  "cmd.color-yellow": {
+    "en": "yellow",
+    "ru": "жёлтый",
+    "uk": "жовтий",
+    "ja": "黄色"
+  },
+  "cmd.color-white": {
+    "en": "white",
+    "ru": "белый",
+    "uk": "білий",
+    "ja": "白"
+  },
+  "cmd.color-bold": {
+    "en": "bold",
+    "ru": "жирный",
+    "uk": "жирний",
+    "ja": "太字"
+  },
+  "cmd.color-italic": {
+    "en": "italic",
+    "ru": "курсив",
+    "uk": "курсив",
+    "ja": "斜体"
+  },
+  "cmd.color-underlined": {
+    "en": "underlined",
+    "ru": "подчёркнутый",
+    "uk": "підкреслений",
+    "ja": "下線"
+  },
+  "cmd.color-strikethrough": {
+    "en": "strikethrough",
+    "ru": "зачёркнутый",
+    "uk": "закреслений",
+    "ja": "取り消し線"
+  },
+  "cmd.color-obfuscated": {
+    "en": "obfuscated",
+    "ru": "случайный",
+    "uk": "випадковий",
+    "ja": "難読化"
+  },
+  "cmd.color-reset": {
+    "en": "reset",
+    "ru": "сброс",
+    "uk": "скидання",
+    "ja": "リセット"
+  },
+  "cmd.env-dev-only": {
+    "en": "The build inventory opens in the code area.",
+    "ru": "Инвентарь стройки открывается на площадке кода.",
+    "uk": "Інвентар будівництва відкривається на майданчику коду.",
+    "ja": "建築インベントリはコードエリアで開きます。"
+  },
+  "cmd.placeholders-header": {
+    "en": "Placeholders",
+    "ru": "Плейсхолдеры",
+    "uk": "Плейсхолдери",
+    "ja": "プレースホルダー"
+  },
+  "cmd.placeholder-line": {
+    "en": "{token} — {hint}",
+    "ru": "{token} — {hint}",
+    "uk": "{token} — {hint}",
+    "ja": "{token} — {hint}"
+  },
+  "cmd.coder-dev-only": {
+    "en": "This is done in the code area.",
+    "ru": "Это делается на площадке кода.",
+    "uk": "Це робиться на майданчику коду.",
+    "ja": "これはコードエリアで行います。"
+  },
+  "cmd.wear-no-item": {
+    "en": "Take an item in your hand.",
+    "ru": "Возьми предмет в руку.",
+    "uk": "Візьми предмет у руку.",
+    "ja": "アイテムを手に持ってください。"
+  },
+  "cmd.wear-unbreakable": {
+    "en": "This item does not wear out.",
+    "ru": "Этот предмет не изнашивается.",
+    "uk": "Цей предмет не зношується.",
+    "ja": "このアイテムは消耗しません。"
+  },
+  "cmd.wear-max": {
+    "en": "Maximum durability: {amount}.",
+    "ru": "Максимальная прочность: {amount}.",
+    "uk": "Максимальна міцність: {amount}.",
+    "ja": "最大耐久値: {amount}。"
+  },
+  "cmd.wear-damage": {
+    "en": "Durability: {amount}.",
+    "ru": "Прочность: {amount}.",
+    "uk": "Міцність: {amount}.",
+    "ja": "耐久値: {amount}。"
+  }
+}
