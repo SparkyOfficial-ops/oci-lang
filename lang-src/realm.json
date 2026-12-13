@@ -29,6 +29,12 @@
     "uk": "звичайний світ",
     "ja": "通常ワールド"
   },
+  "realm.delete-failed": {
+    "en": "{prefix}<red>World #{id} was not deleted because it could not be safely unloaded or its players could not be moved.",
+    "ru": "{prefix}<red>Мир #{id} не удалён: его не удалось безопасно выгрузить или переместить игроков.",
+    "uk": "{prefix}<red>Світ #{id} не видалено: його не вдалося безпечно вивантажити або перемістити гравців.",
+    "ja": "{prefix}<red>ワールド #{id} を安全にアンロードできなかったか、プレイヤーを移動できなかったため削除しませんでした。"
+  },
   "listen.recorded": {
     "en": "Recorded: {value}",
     "ru": "Записано: {value}",

@@ -328,5 +328,71 @@
     "ru": "Если ты нашёл это... пожалуйста, не стучи в ответ. Оно думает, что ты — это я.",
     "uk": "Якщо ти знайшов це... будь ласка, не стукай у відповідь. Воно думає, що ти — це я.",
     "ja": "これを見つけたなら……お願い、ノックを返さないで。あれはあなたを私だと思っている。"
+  },
+  "boss.mantle.name": {
+    "en": "Mantle Warden",
+    "ru": "Держатель Теневой мантии",
+    "uk": "Вартовий Мантії",
+    "ja": "マントの番人"
+  },
+  "boss.mantle.phase": {
+    "en": "{name} · Phase {phase}",
+    "ru": "{name} · Фаза {phase}",
+    "uk": "{name} · Фаза {phase}",
+    "ja": "{name} · フェーズ {phase}"
+  },
+  "boss.mantle.hud": {
+    "en": "<gray>HP: <red>{hearts}</red>  <dark_gray>|</dark_gray>  <aqua>[Space] Slash  [Shift] Dash</aqua>",
+    "ru": "<gray>ЗД: <red>{hearts}</red>  <dark_gray>|</dark_gray>  <aqua>[Пробел] Меч  [Shift] Рывок</aqua>",
+    "uk": "<gray>ЗД: <red>{hearts}</red>  <dark_gray>|</dark_gray>  <aqua>[Пробіл] Меч  [Shift] Ривок</aqua>",
+    "ja": "<gray>HP: <red>{hearts}</red>  <dark_gray>|</dark_gray>  <aqua>[Space] 剣  [Shift] ダッシュ</aqua>"
+  },
+  "boss.mantle.lose": {
+    "en": "TOO DARK...",
+    "ru": "СЛИШКОМ ТЕМНО...",
+    "uk": "ЗАНАДТО ТЕМНО...",
+    "ja": "暗すぎる……"
+  },
+  "boss.mantle.win": {
+    "en": "TOO BRIGHT...",
+    "ru": "СЛИШКОМ ЯРКО...",
+    "uk": "ЗАНАДТО ЯСКРАВО...",
+    "ja": "眩しすぎる……"
+  },
+  "npc.mantle-01": {
+    "en": "I can see in the dark, you know!",
+    "ru": "Я вижу в темноте, знаешь ли!",
+    "uk": "Я бачу в темряві, знаєш!",
+    "ja": "暗闇でも見えるんだよ！"
+  },
+  "npc.mantle-02": {
+    "en": "The question is...",
+    "ru": "Вопрос в том...",
+    "uk": "Питання в тому...",
+    "ja": "問題は……"
+  },
+  "npc.mantle-03": {
+    "en": "Can you see?",
+    "ru": "Видишь ли ты?",
+    "uk": "А ти бачиш?",
+    "ja": "君には見えるかな？"
+  },
+  "boss.mantle.chest-go": {
+    "en": "Walk north to the red chest",
+    "ru": "Пройди наверх к красному сундуку",
+    "uk": "Пройди нагору до червоної скрині",
+    "ja": "上の赤い宝箱へ進もう"
+  },
+  "boss.mantle.chest-open": {
+    "en": "[Space] Open the chest",
+    "ru": "[Пробел] Открыть сундук",
+    "uk": "[Пробіл] Відкрити скриню",
+    "ja": "[Space] 宝箱を開ける"
+  },
+  "boss.mantle.chest-opened": {
+    "en": "You got the Shadow Mantle.",
+    "ru": "Вы получили Теневую мантию.",
+    "uk": "Ви отримали Тіньову мантію.",
+    "ja": "シャドウマントを手に入れた。"
   }
 }

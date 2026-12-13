@@ -24,10 +24,10 @@
     "ja": "<dark_gray>[<aqua>▸</aqua>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>がゲームに戻りました。"
   },
   "join.normal-5": {
-    "en": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>joined Open Creative++.",
-    "ru": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>присоединился к Open Creative++.",
-    "uk": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>приєднався до Open Creative++.",
-    "ja": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>がOpen Creative++に参加しました。"
+    "en": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>joined oci.",
+    "ru": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>присоединился к oci.",
+    "uk": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>приєднався до oci.",
+    "ja": "<dark_gray>[<green>✦</green>]</dark_gray> <gradient:#5eead4:#38bdf8>{player}</gradient> <gray>がociに参加しました。"
   },
   "join.odd": {
     "en": "<dark_gray>[<dark_red>?</dark_red>]</dark_gray> <white>{player}</white> <gray>joined. <dark_gray>The hum behind the door went quiet for a second.",
@@ -36,10 +36,10 @@
     "ja": "<dark_gray>[<dark_red>?</dark_red>]</dark_gray> <white>{player}</white> <gray>が参加しました。<dark_gray>扉の向こうの音が、一瞬だけ止まった。"
   },
   "board.title": {
-    "en": "<gradient:#5eead4:#38bdf8><bold>✦ Creative++ ✦</bold></gradient>",
-    "ru": "<gradient:#5eead4:#38bdf8><bold>✦ Creative++ ✦</bold></gradient>",
-    "uk": "<gradient:#5eead4:#38bdf8><bold>✦ Creative++ ✦</bold></gradient>",
-    "ja": "<gradient:#5eead4:#38bdf8><bold>✦ Creative++ ✦</bold></gradient>"
+    "en": "<gradient:#5eead4:#38bdf8><bold>✦ oci ✦</bold></gradient>",
+    "ru": "<gradient:#5eead4:#38bdf8><bold>✦ oci ✦</bold></gradient>",
+    "uk": "<gradient:#5eead4:#38bdf8><bold>✦ oci ✦</bold></gradient>",
+    "ja": "<gradient:#5eead4:#38bdf8><bold>✦ oci ✦</bold></gradient>"
   },
   "board.world-lobby": {
     "en": "<aqua>◈</aqua> <gray>World: </gray><white>Lobby</white>",
@@ -120,16 +120,16 @@
     "ja": "<dark_gray>▸ TPS <green>{tps}</green> · oci</dark_gray>"
   },
   "tab.header-lobby": {
-    "en": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>World: <white>Lobby</white></gray>\n",
-    "ru": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>Мир: <white>Лобби</white></gray>\n",
-    "uk": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>Світ: <white>Лобі</white></gray>\n",
-    "ja": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>ワールド: <white>ロビー</white></gray>\n"
+    "en": "\n<gradient:#5eead4:#38bdf8><bold>✦ oci ✦</bold></gradient>\n<gray>World: <white>Lobby</white></gray>\n",
+    "ru": "\n<gradient:#5eead4:#38bdf8><bold>✦ oci ✦</bold></gradient>\n<gray>Мир: <white>Лобби</white></gray>\n",
+    "uk": "\n<gradient:#5eead4:#38bdf8><bold>✦ oci ✦</bold></gradient>\n<gray>Світ: <white>Лобі</white></gray>\n",
+    "ja": "\n<gradient:#5eead4:#38bdf8><bold>✦ oci ✦</bold></gradient>\n<gray>ワールド: <white>ロビー</white></gray>\n"
   },
   "tab.header-realm": {
-    "en": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>World: </gray><gold>{world}</gold> <dark_gray>#</dark_gray><aqua>{id}</aqua> <dark_gray>·</dark_gray> {mode}\n",
-    "ru": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>Мир: </gray><gold>{world}</gold> <dark_gray>#</dark_gray><aqua>{id}</aqua> <dark_gray>·</dark_gray> {mode}\n",
-    "uk": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>Світ: </gray><gold>{world}</gold> <dark_gray>#</dark_gray><aqua>{id}</aqua> <dark_gray>·</dark_gray> {mode}\n",
-    "ja": "\n<gradient:#5eead4:#38bdf8><bold>✦ Open Creative++ ✦</bold></gradient>\n<gray>ワールド: </gray><gold>{world}</gold> <dark_gray>#</dark_gray><aqua>{id}</aqua> <dark_gray>·</dark_gray> {mode}\n"
+    "en": "\n<gradient:#5eead4:#38bdf8><bold>✦ oci ✦</bold></gradient>\n<gray>World: </gray><gold>{world}</gold> <dark_gray>#</dark_gray><aqua>{id}</aqua> <dark_gray>·</dark_gray> {mode}\n",
+    "ru": "\n<gradient:#5eead4:#38bdf8><bold>✦ oci ✦</bold></gradient>\n<gray>Мир: </gray><gold>{world}</gold> <dark_gray>#</dark_gray><aqua>{id}</aqua> <dark_gray>·</dark_gray> {mode}\n",
+    "uk": "\n<gradient:#5eead4:#38bdf8><bold>✦ oci ✦</bold></gradient>\n<gray>Світ: </gray><gold>{world}</gold> <dark_gray>#</dark_gray><aqua>{id}</aqua> <dark_gray>·</dark_gray> {mode}\n",
+    "ja": "\n<gradient:#5eead4:#38bdf8><bold>✦ oci ✦</bold></gradient>\n<gray>ワールド: </gray><gold>{world}</gold> <dark_gray>#</dark_gray><aqua>{id}</aqua> <dark_gray>·</dark_gray> {mode}\n"
   },
   "tab.footer": {
     "en": "\n<gray>Online: <aqua>{online}</aqua><dark_gray>/</dark_gray><gray>{max}</gray>  ·  Ping: {ping} ms  ·  TPS: {tps}</gray>\n<dark_gray>Menu: <aqua>/oci</aqua>  ·  Lobby: <aqua>/spawn</aqua></dark_gray>\n",

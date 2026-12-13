@@ -1,9 +1,9 @@
 {
   "cmd.desc-oci": {
-    "en": "Open Creative++ menu",
-    "ru": "Меню Open Creative++",
-    "uk": "Меню Open Creative++",
-    "ja": "Open Creative++ メニュー"
+    "en": "Open the oci menu",
+    "ru": "Открыть меню oci",
+    "uk": "Відкрити меню oci",
+    "ja": "oci メニューを開く"
   },
   "cmd.desc-color": {
     "en": "Color palette",
@@ -102,10 +102,10 @@
     "ja": "ワールド設定"
   },
   "cmd.desc-cc": {
-    "en": "Creative++ global chat",
-    "ru": "Общий чат Creative++",
-    "uk": "Загальний чат Creative++",
-    "ja": "Creative++ 全体チャット"
+    "en": "oci global chat",
+    "ru": "Общий чат oci",
+    "uk": "Загальний чат oci",
+    "ja": "oci 全体チャット"
   },
   "cmd.color-header": {
     "en": "Colors. Click to copy the code.",
