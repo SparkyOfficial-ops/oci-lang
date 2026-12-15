@@ -582,10 +582,10 @@
     "ja": "You can specify a phrase.空 - 任意のメッセージ。 %message% のテキスト。"
   },
   "code.act.chat.sample": {
-    "en": "Written \"Hello\" - text in %message%",
+    "en": "Написал «привет» — текст в %message%",
     "ru": "Написал «привет» — текст в %message%",
-    "uk": "Написав «привіт» — текст у %message%",
-    "ja": "「こんにちは」を書きました - %message% のテキスト"
+    "uk": "Написал «привет» — текст в %message%",
+    "ja": "Написал «привет» — текст в %message%"
   },
   "code.act.chat.title": {
     "en": "Player wrote to chat",
@@ -744,10 +744,10 @@
     "ja": "ブロックまたは空気を右クリックします。"
   },
   "code.act.click.sample": {
-    "en": "right-click by block or air",
+    "en": "ПКМ по блоку или воздуху",
     "ru": "ПКМ по блоку или воздуху",
-    "uk": "ПКМ за блоком або повітрям",
-    "ja": "ブロックまたはエアの PCM"
+    "uk": "ПКМ по блоку или воздуху",
+    "ja": "ПКМ по блоку или воздуху"
   },
   "code.act.click.title": {
     "en": "Right-Click",
@@ -786,10 +786,10 @@
     "ja": "最初の単語はスラッシュなしで指定できます。空 - 任意のコマンド。"
   },
   "code.act.command.sample": {
-    "en": "Enter /spawn - the text of the command in %message%",
+    "en": "Ввёл /spawn — текст команды в %message%",
     "ru": "Ввёл /spawn — текст команды в %message%",
-    "uk": "Ввів /spawn_ — текст команди у %message%",
-    "ja": "/spawn を入力しました - %message% のコマンド テキスト"
+    "uk": "Ввёл /spawn — текст команды в %message%",
+    "ja": "Ввёл /spawn — текст команды в %message%"
   },
   "code.act.command.title": {
     "en": "I got the team.",
@@ -912,10 +912,10 @@
     "ja": "理由と最小限の損害を指定できます。番号は %damage% にあり、理由は %cause% です。"
   },
   "code.act.damage.sample": {
-    "en": "Damaged. Who struck - %damager%",
+    "en": "Получил урон. Кто ударил — %damager%",
     "ru": "Получил урон. Кто ударил — %damager%",
-    "uk": "Отримав урон. хто вдарив - %damager%",
-    "ja": "ダメージを受けました。誰がヒットしたか - %damager%"
+    "uk": "Получил урон. Кто ударил — %damager%",
+    "ja": "Получил урон. Кто ударил — %damager%"
   },
   "code.act.damage.title": {
     "en": "Got the damage.",
@@ -966,10 +966,10 @@
     "ja": "理由を指定できます。空 - 任意。 %damage% の損傷、%cause% の原因。"
   },
   "code.act.death.sample": {
-    "en": "Dead. Murderer in %killer%",
+    "en": "Умер. Убийца в %killer%",
     "ru": "Умер. Убийца в %killer%",
-    "uk": "Вбивця у %killer%",
-    "ja": "死亡した。 %killer% のキラー"
+    "uk": "Умер. Убийца в %killer%",
+    "ja": "Умер. Убийца в %killer%"
   },
   "code.act.death.title": {
     "en": "The player died.",
@@ -1745,6 +1745,18 @@
     "uk": "Для кожного обраного",
     "ja": "選択したそれぞれについて"
   },
+  "code.act.frames.hint": {
+    "en": "Plays a flash of frames over the screen. Set the tempo and repeats.",
+    "ru": "Проигрывает вспышку из кадров поверх экрана. Настройте темп и повторы.",
+    "uk": "Програє спалах із кадрів поверх екрана. Налаштуйте темп і повтори.",
+    "ja": "画面上でフレームの閃光を再生します。テンポと繰り返しを設定します。"
+  },
+  "code.act.frames.title": {
+    "en": "Frame animation",
+    "ru": "Анимация кадров",
+    "uk": "Анімація кадрів",
+    "ja": "フレームアニメーション"
+  },
   "code.act.freeze.hint": {
     "en": "Cold ticks like powder snow.",
     "ru": "Тики замерзания, как в порошковом снеге.",
@@ -2508,10 +2520,10 @@
     "ja": "ニックネームを指定できます。空 - 任意のプレーヤー。"
   },
   "code.act.join.sample": {
-    "en": "The player entered the world number or from the menu",
+    "en": "Игрок зашёл по номеру мира или из меню",
     "ru": "Игрок зашёл по номеру мира или из меню",
-    "uk": "Гравець зайшов по номеру світу або з меню",
-    "ja": "ワールドナンバーまたはメニューから入力したプレーヤー"
+    "uk": "Игрок зашёл по номеру мира или из меню",
+    "ja": "Игрок зашёл по номеру мира или из меню"
   },
   "code.act.join.title": {
     "en": "The player entered the world",
@@ -3630,10 +3642,10 @@
     "ja": "素材のご指定も可能です。空 - 任意のブロック。"
   },
   "code.act.place.sample": {
-    "en": "I put the block. Block in %block%",
+    "en": "Поставил блок. Блок в %block%",
     "ru": "Поставил блок. Блок в %block%",
-    "uk": "Поставив блок. Блок у %block%",
-    "ja": "ブロックを置きました。 %block% でブロックする"
+    "uk": "Поставил блок. Блок в %block%",
+    "ja": "Поставил блок. Блок в %block%"
   },
   "code.act.place.title": {
     "en": "Block set.",
@@ -3804,10 +3816,10 @@
     "ja": "ニックネームを指定できます。空 - 任意の出口。"
   },
   "code.act.quit.sample": {
-    "en": "Left the server or left the lobby",
+    "en": "Вышел с сервера или ушёл в лобби",
     "ru": "Вышел с сервера или ушёл в лобби",
-    "uk": "Вийшов з сервера або пішов в лобі",
-    "ja": "サーバーから離れるかロビーに行った"
+    "uk": "Вышел с сервера или ушёл в лобби",
+    "ja": "Вышел с сервера или ушёл в лобби"
   },
   "code.act.quit.title": {
     "en": "Player out of the world",
@@ -4650,10 +4662,10 @@
     "ja": "ポイント、タイプ、名前、行動、装備、子供、ターゲットの選択。"
   },
   "code.act.spawn_mob.sample": {
-    "en": "ZOMBIE · Guardian · points, name, gravity, intelligence",
+    "en": "ZOMBIE · Страж · точки, имя, гравитация, интеллект",
     "ru": "ZOMBIE · Страж · точки, имя, гравитация, интеллект",
-    "uk": "ZOMBIE · Страг · Крапка, ім’я, гравітація, інтелект",
-    "ja": "ZOMBIE · ガーディアン · ドット、名前、重力、知性"
+    "uk": "ZOMBIE · Страж · точки, имя, гравитация, интеллект",
+    "ja": "ZOMBIE · Страж · точки, имя, гравитация, интеллект"
   },
   "code.act.spawn_mob.title": {
     "en": "Create a mob",
@@ -5148,10 +5160,10 @@
     "ja": "エンティティの種類を指定できます。空 - 任意のコード エンティティ。"
   },
   "code.act.use.sample": {
-    "en": "Click on the essence that the code put",
+    "en": "Клик по сущности, которую поставил код",
     "ru": "Клик по сущности, которую поставил код",
-    "uk": "Клік по суті, яку поставив код",
-    "ja": "コードが設定したエンティティをクリックします"
+    "uk": "Клик по сущности, которую поставил код",
+    "ja": "Клик по сущности, которую поставил код"
   },
   "code.act.use.title": {
     "en": "Pushed the essence.",
@@ -5466,10 +5478,10 @@
     "ja": "素材のご指定も可能です。空 - 任意のブロック。"
   },
   "code.act.world_event.break.sample": {
-    "en": "Broke the block. Block in %block%",
+    "en": "Сломал блок. Блок в %block%",
     "ru": "Сломал блок. Блок в %block%",
-    "uk": "Зламав блок. Блок у %block%",
-    "ja": "ブロックを壊した。 %block% でブロックする"
+    "uk": "Сломал блок. Блок в %block%",
+    "ja": "Сломал блок. Блок в %block%"
   },
   "code.act.world_event.break.title": {
     "en": "Block broken.",
@@ -5550,7 +5562,7 @@
     "ja": "経験の領域"
   },
   "code.arg.absorption.0.example": {
-    "en": "4.",
+    "en": "4",
     "ru": "4",
     "uk": "4",
     "ja": "4"
@@ -5568,10 +5580,10 @@
     "ja": "ハート"
   },
   "code.arg.actionbar.0.example": {
-    "en": "There's 3 left.",
+    "en": "Осталось 3",
     "ru": "Осталось 3",
-    "uk": "Залишилось 3",
-    "ja": "残り3個"
+    "uk": "Осталось 3",
+    "ja": "Осталось 3"
   },
   "code.arg.actionbar.0.hint": {
     "en": "Line over objects.",
@@ -5598,10 +5610,10 @@
     "ja": "もっと"
   },
   "code.arg.allow_flight.0.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.allow_flight.0.hint": {
     "en": "Left-click to toggle.",
@@ -5616,10 +5628,10 @@
     "ja": "フライト"
   },
   "code.arg.animate.0.example": {
-    "en": "hand",
+    "en": "рука",
     "ru": "рука",
     "uk": "рука",
-    "ja": "手"
+    "ja": "рука"
   },
   "code.arg.animate.0.hint": {
     "en": "Sleep, arm, punch or sneak.",
@@ -5634,10 +5646,10 @@
     "ja": "ビュー"
   },
   "code.arg.announce.0.example": {
-    "en": "<gold>Start",
+    "en": "<gold>Старт",
     "ru": "<gold>Старт",
     "uk": "<gold>Старт",
-    "ja": "<ゴールド>スタート"
+    "ja": "<gold>Старт"
   },
   "code.arg.announce.0.hint": {
     "en": "MiniMessage colors.",
@@ -5664,10 +5676,10 @@
     "ja": "もっと"
   },
   "code.arg.array_add.0.example": {
-    "en": "bag",
+    "en": "сумка",
     "ru": "сумка",
     "uk": "сумка",
-    "ja": "バッグ"
+    "ja": "сумка"
   },
   "code.arg.array_add.0.hint": {
     "en": "Array's name.",
@@ -5682,10 +5694,10 @@
     "ja": "配列"
   },
   "code.arg.array_add.1.example": {
-    "en": "diamond",
+    "en": "алмаз",
     "ru": "алмаз",
     "uk": "алмаз",
-    "ja": "ダイヤモンド"
+    "ja": "алмаз"
   },
   "code.arg.array_add.1.hint": {
     "en": "Add to the end.",
@@ -5700,10 +5712,10 @@
     "ja": "意味"
   },
   "code.arg.array_clear.0.example": {
-    "en": "bag",
+    "en": "сумка",
     "ru": "сумка",
     "uk": "сумка",
-    "ja": "バッグ"
+    "ja": "сумка"
   },
   "code.arg.array_clear.0.hint": {
     "en": "What an array to clean.",
@@ -5718,10 +5730,10 @@
     "ja": "配列"
   },
   "code.arg.array_create.0.example": {
-    "en": "bag",
+    "en": "сумка",
     "ru": "сумка",
     "uk": "сумка",
-    "ja": "バッグ"
+    "ja": "сумка"
   },
   "code.arg.array_create.0.hint": {
     "en": "Array's name. Element numbers with 1.",
@@ -5808,10 +5820,10 @@
     "ja": "要素 6"
   },
   "code.arg.array_get.0.example": {
-    "en": "bag",
+    "en": "сумка",
     "ru": "сумка",
     "uk": "сумка",
-    "ja": "バッグ"
+    "ja": "сумка"
   },
   "code.arg.array_get.0.hint": {
     "en": "Array's name.",
@@ -5826,7 +5838,7 @@
     "ja": "配列"
   },
   "code.arg.array_get.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -5844,10 +5856,10 @@
     "ja": "番号"
   },
   "code.arg.array_get.2.example": {
-    "en": "piece",
+    "en": "вещь",
     "ru": "вещь",
-    "uk": "річ",
-    "ja": "もの"
+    "uk": "вещь",
+    "ja": "вещь"
   },
   "code.arg.array_get.2.hint": {
     "en": "Where to write the element.",
@@ -5862,10 +5874,10 @@
     "ja": "どこ"
   },
   "code.arg.array_has.0.example": {
-    "en": "bag",
+    "en": "сумка",
     "ru": "сумка",
     "uk": "сумка",
-    "ja": "バッグ"
+    "ja": "сумка"
   },
   "code.arg.array_has.0.hint": {
     "en": "Array's name.",
@@ -5880,10 +5892,10 @@
     "ja": "配列"
   },
   "code.arg.array_has.1.example": {
-    "en": "key",
+    "en": "ключ",
     "ru": "ключ",
     "uk": "ключ",
-    "ja": "鍵"
+    "ja": "ключ"
   },
   "code.arg.array_has.1.hint": {
     "en": "What to look for.",
@@ -5898,10 +5910,10 @@
     "ja": "意味"
   },
   "code.arg.array_insert.0.example": {
-    "en": "bag",
+    "en": "сумка",
     "ru": "сумка",
     "uk": "сумка",
-    "ja": "バッグ"
+    "ja": "сумка"
   },
   "code.arg.array_insert.0.hint": {
     "en": "Array's name.",
@@ -5916,7 +5928,7 @@
     "ja": "配列"
   },
   "code.arg.array_insert.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -5934,10 +5946,10 @@
     "ja": "番号"
   },
   "code.arg.array_insert.2.example": {
-    "en": "key",
+    "en": "ключ",
     "ru": "ключ",
     "uk": "ключ",
-    "ja": "鍵"
+    "ja": "ключ"
   },
   "code.arg.array_insert.2.hint": {
     "en": "What to put in.",
@@ -5952,10 +5964,10 @@
     "ja": "意味"
   },
   "code.arg.array_remove.0.example": {
-    "en": "bag",
+    "en": "сумка",
     "ru": "сумка",
     "uk": "сумка",
-    "ja": "バッグ"
+    "ja": "сумка"
   },
   "code.arg.array_remove.0.hint": {
     "en": "Array's name.",
@@ -5970,7 +5982,7 @@
     "ja": "配列"
   },
   "code.arg.array_remove.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -5988,10 +6000,10 @@
     "ja": "番号"
   },
   "code.arg.array_size.0.example": {
-    "en": "bag",
+    "en": "сумка",
     "ru": "сумка",
     "uk": "сумка",
-    "ja": "バッグ"
+    "ja": "сумка"
   },
   "code.arg.array_size.0.hint": {
     "en": "Array's name.",
@@ -6006,10 +6018,10 @@
     "ja": "配列"
   },
   "code.arg.array_size.1.example": {
-    "en": "size",
+    "en": "размер",
     "ru": "размер",
-    "uk": "розмір",
-    "ja": "サイズ"
+    "uk": "размер",
+    "ja": "размер"
   },
   "code.arg.array_size.1.hint": {
     "en": "The length will be recorded here.",
@@ -6024,10 +6036,10 @@
     "ja": "どこ"
   },
   "code.arg.bar_color.0.example": {
-    "en": "boss",
+    "en": "босс",
     "ru": "босс",
-    "uk": "бос",
-    "ja": "ボス"
+    "uk": "босс",
+    "ja": "босс"
   },
   "code.arg.bar_color.0.hint": {
     "en": "What a bar.",
@@ -6042,10 +6054,10 @@
     "ja": "名前"
   },
   "code.arg.bar_color.1.example": {
-    "en": "red",
+    "en": "красный",
     "ru": "красный",
-    "uk": "червоний",
-    "ja": "赤"
+    "uk": "красный",
+    "ja": "красный"
   },
   "code.arg.bar_color.1.hint": {
     "en": "The name of the color.",
@@ -6060,10 +6072,10 @@
     "ja": "色"
   },
   "code.arg.bar_create.0.example": {
-    "en": "boss",
+    "en": "босс",
     "ru": "босс",
-    "uk": "бос",
-    "ja": "ボス"
+    "uk": "босс",
+    "ja": "босс"
   },
   "code.arg.bar_create.0.hint": {
     "en": "Strip name.",
@@ -6078,10 +6090,10 @@
     "ja": "名前"
   },
   "code.arg.bar_hide.0.example": {
-    "en": "boss",
+    "en": "босс",
     "ru": "босс",
-    "uk": "бос",
-    "ja": "ボス"
+    "uk": "босс",
+    "ja": "босс"
   },
   "code.arg.bar_hide.0.hint": {
     "en": "What a bar.",
@@ -6096,10 +6108,10 @@
     "ja": "名前"
   },
   "code.arg.bar_parts.0.example": {
-    "en": "boss",
+    "en": "босс",
     "ru": "босс",
-    "uk": "бос",
-    "ja": "ボス"
+    "uk": "босс",
+    "ja": "босс"
   },
   "code.arg.bar_parts.0.hint": {
     "en": "What a bar.",
@@ -6114,7 +6126,7 @@
     "ja": "名前"
   },
   "code.arg.bar_parts.1.example": {
-    "en": "10.",
+    "en": "10",
     "ru": "10",
     "uk": "10",
     "ja": "10"
@@ -6132,10 +6144,10 @@
     "ja": "部門"
   },
   "code.arg.bar_progress.0.example": {
-    "en": "boss",
+    "en": "босс",
     "ru": "босс",
-    "uk": "бос",
-    "ja": "ボス"
+    "uk": "босс",
+    "ja": "босс"
   },
   "code.arg.bar_progress.0.hint": {
     "en": "What a bar.",
@@ -6150,7 +6162,7 @@
     "ja": "名前"
   },
   "code.arg.bar_progress.1.example": {
-    "en": "50.",
+    "en": "50",
     "ru": "50",
     "uk": "50",
     "ja": "50"
@@ -6168,10 +6180,10 @@
     "ja": "意味"
   },
   "code.arg.bar_remove.0.example": {
-    "en": "boss",
+    "en": "босс",
     "ru": "босс",
-    "uk": "бос",
-    "ja": "ボス"
+    "uk": "босс",
+    "ja": "босс"
   },
   "code.arg.bar_remove.0.hint": {
     "en": "What a bar.",
@@ -6186,10 +6198,10 @@
     "ja": "名前"
   },
   "code.arg.bar_show.0.example": {
-    "en": "boss",
+    "en": "босс",
     "ru": "босс",
-    "uk": "бос",
-    "ja": "ボス"
+    "uk": "босс",
+    "ja": "босс"
   },
   "code.arg.bar_show.0.hint": {
     "en": "What a bar.",
@@ -6204,10 +6216,10 @@
     "ja": "名前"
   },
   "code.arg.bar_title.0.example": {
-    "en": "boss",
+    "en": "босс",
     "ru": "босс",
-    "uk": "бос",
-    "ja": "ボス"
+    "uk": "босс",
+    "ja": "босс"
   },
   "code.arg.bar_title.0.hint": {
     "en": "What a bar.",
@@ -6222,10 +6234,10 @@
     "ja": "名前"
   },
   "code.arg.bar_title.1.example": {
-    "en": "dragon",
+    "en": "Дракон",
     "ru": "Дракон",
     "uk": "Дракон",
-    "ja": "ドラゴン"
+    "ja": "Дракон"
   },
   "code.arg.bar_title.1.hint": {
     "en": "New name.",
@@ -6276,10 +6288,10 @@
     "ja": "ベッド"
   },
   "code.arg.bed_spawn.0.example": {
-    "en": "0.80.0",
+    "en": "0,80,0",
     "ru": "0,80,0",
     "uk": "0,80,0",
-    "ja": "0.80.0"
+    "ja": "0,80,0"
   },
   "code.arg.bed_spawn.0.hint": {
     "en": "x,y,z.",
@@ -6342,10 +6354,10 @@
     "ja": "ブロック"
   },
   "code.arg.block_face.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.block_face.0.hint": {
     "en": "x,y,z.",
@@ -6408,10 +6420,10 @@
     "ja": "ブロック"
   },
   "code.arg.board_create.0.example": {
-    "en": "score",
+    "en": "счёт",
     "ru": "счёт",
-    "uk": "рахунок",
-    "ja": "チェック"
+    "uk": "счёт",
+    "ja": "счёт"
   },
   "code.arg.board_create.0.hint": {
     "en": "Name of the scoreboard.",
@@ -6426,10 +6438,10 @@
     "ja": "名前"
   },
   "code.arg.board_del.0.example": {
-    "en": "score",
+    "en": "счёт",
     "ru": "счёт",
-    "uk": "рахунок",
-    "ja": "チェック"
+    "uk": "счёт",
+    "ja": "счёт"
   },
   "code.arg.board_del.0.hint": {
     "en": "What a scoreboard.",
@@ -6444,10 +6456,10 @@
     "ja": "名前"
   },
   "code.arg.board_del.1.example": {
-    "en": "Player.",
+    "en": "Игрок",
     "ru": "Игрок",
-    "uk": "Гравець",
-    "ja": "プレーヤー"
+    "uk": "Игрок",
+    "ja": "Игрок"
   },
   "code.arg.board_del.1.hint": {
     "en": "What text to remove.",
@@ -6462,10 +6474,10 @@
     "ja": "ライン"
   },
   "code.arg.board_line.0.example": {
-    "en": "score",
+    "en": "счёт",
     "ru": "счёт",
-    "uk": "рахунок",
-    "ja": "チェック"
+    "uk": "счёт",
+    "ja": "счёт"
   },
   "code.arg.board_line.0.hint": {
     "en": "What a scoreboard.",
@@ -6480,10 +6492,10 @@
     "ja": "名前"
   },
   "code.arg.board_line.1.example": {
-    "en": "Player.",
+    "en": "Игрок",
     "ru": "Игрок",
-    "uk": "Гравець",
-    "ja": "プレーヤー"
+    "uk": "Игрок",
+    "ja": "Игрок"
   },
   "code.arg.board_line.1.hint": {
     "en": "Line text.",
@@ -6498,7 +6510,7 @@
     "ja": "ライン"
   },
   "code.arg.board_line.2.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -6516,10 +6528,10 @@
     "ja": "番号"
   },
   "code.arg.board_remove.0.example": {
-    "en": "score",
+    "en": "счёт",
     "ru": "счёт",
-    "uk": "рахунок",
-    "ja": "チェック"
+    "uk": "счёт",
+    "ja": "счёт"
   },
   "code.arg.board_remove.0.hint": {
     "en": "What a scoreboard.",
@@ -6534,10 +6546,10 @@
     "ja": "名前"
   },
   "code.arg.board_show.0.example": {
-    "en": "score",
+    "en": "счёт",
     "ru": "счёт",
-    "uk": "рахунок",
-    "ja": "チェック"
+    "uk": "счёт",
+    "ja": "счёт"
   },
   "code.arg.board_show.0.hint": {
     "en": "What a scoreboard.",
@@ -6552,10 +6564,10 @@
     "ja": "名前"
   },
   "code.arg.board_title.0.example": {
-    "en": "score",
+    "en": "счёт",
     "ru": "счёт",
-    "uk": "рахунок",
-    "ja": "チェック"
+    "uk": "счёт",
+    "ja": "счёт"
   },
   "code.arg.board_title.0.hint": {
     "en": "What a scoreboard.",
@@ -6570,10 +6582,10 @@
     "ja": "名前"
   },
   "code.arg.board_title.1.example": {
-    "en": "Points.",
+    "en": "Очки",
     "ru": "Очки",
-    "uk": "Рахунок",
-    "ja": "眼鏡"
+    "uk": "Очки",
+    "ja": "Очки"
   },
   "code.arg.board_title.1.hint": {
     "en": "New text.",
@@ -6588,10 +6600,10 @@
     "ja": "見出し"
   },
   "code.arg.bossbar.0.example": {
-    "en": "Boss.",
+    "en": "Босс",
     "ru": "Босс",
     "uk": "Босс",
-    "ja": "ボス"
+    "ja": "Босс"
   },
   "code.arg.bossbar.0.hint": {
     "en": "It's on the strip.",
@@ -6624,7 +6636,7 @@
     "ja": "色"
   },
   "code.arg.bossbar.2.example": {
-    "en": "100.",
+    "en": "100",
     "ru": "100",
     "uk": "100",
     "ja": "100"
@@ -6642,7 +6654,7 @@
     "ja": "充填"
   },
   "code.arg.bossbar.3.example": {
-    "en": "4.",
+    "en": "4",
     "ru": "4",
     "uk": "4",
     "ja": "4"
@@ -6672,10 +6684,10 @@
     "ja": "生き物"
   },
   "code.arg.brew_set.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.brew_set.0.hint": {
     "en": "x,y,z.",
@@ -6690,7 +6702,7 @@
     "ja": "ドット"
   },
   "code.arg.brew_set.1.example": {
-    "en": "400.",
+    "en": "400",
     "ru": "400",
     "uk": "400",
     "ja": "400"
@@ -6708,7 +6720,7 @@
     "ja": "時間"
   },
   "code.arg.brew_set.2.example": {
-    "en": "20.",
+    "en": "20",
     "ru": "20",
     "uk": "20",
     "ja": "20"
@@ -6756,10 +6768,10 @@
     "ja": "ブロック"
   },
   "code.arg.call_async.0.example": {
-    "en": "fireworks",
+    "en": "фейерверк",
     "ru": "фейерверк",
-    "uk": "феєрверки",
-    "ja": "花火"
+    "uk": "фейерверк",
+    "ja": "фейерверк"
   },
   "code.arg.call_async.0.hint": {
     "en": "Function name. The line goes on straight away.",
@@ -6774,10 +6786,10 @@
     "ja": "関数"
   },
   "code.arg.call_method.0.example": {
-    "en": "launch",
+    "en": "старт",
     "ru": "старт",
-    "uk": "Почати",
-    "ja": "始める"
+    "uk": "старт",
+    "ja": "старт"
   },
   "code.arg.call_method.0.hint": {
     "en": "The name of the mossy method. The line is waiting for it to end.",
@@ -6792,10 +6804,10 @@
     "ja": "方法"
   },
   "code.arg.call_sync.0.example": {
-    "en": "launch",
+    "en": "старт",
     "ru": "старт",
-    "uk": "Почати",
-    "ja": "始める"
+    "uk": "старт",
+    "ja": "старт"
   },
   "code.arg.call_sync.0.hint": {
     "en": "The name of the lapis lapis function. The line is at its end.",
@@ -6810,10 +6822,10 @@
     "ja": "関数"
   },
   "code.arg.chat.0.example": {
-    "en": "launch",
+    "en": "старт",
     "ru": "старт",
-    "uk": "Почати",
-    "ja": "始める"
+    "uk": "старт",
+    "ja": "старт"
   },
   "code.arg.chat.0.hint": {
     "en": "Empty - any message. Otherwise, this phrase should be in the text.",
@@ -6828,10 +6840,10 @@
     "ja": "フレーズ"
   },
   "code.arg.chest_clear.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.chest_clear.0.hint": {
     "en": "x,y,z.",
@@ -6846,10 +6858,10 @@
     "ja": "ドット"
   },
   "code.arg.chest_lock.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.chest_lock.0.hint": {
     "en": "x,y,z.",
@@ -6864,10 +6876,10 @@
     "ja": "ドット"
   },
   "code.arg.chest_lock.1.example": {
-    "en": "Key",
+    "en": "Ключ",
     "ru": "Ключ",
     "uk": "Ключ",
-    "ja": "鍵"
+    "ja": "Ключ"
   },
   "code.arg.chest_lock.1.hint": {
     "en": "The key's name.",
@@ -6882,10 +6894,10 @@
     "ja": "鍵"
   },
   "code.arg.chest_loot.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.chest_loot.0.hint": {
     "en": "x,y,z.",
@@ -6902,7 +6914,7 @@
   "code.arg.chest_loot.1.example": {
     "en": "chests/simple_dungeon",
     "ru": "chests/simple_dungeon",
-    "uk": "chests/simple_dungeon__",
+    "uk": "chests/simple_dungeon",
     "ja": "chests/simple_dungeon"
   },
   "code.arg.chest_loot.1.hint": {
@@ -6918,10 +6930,10 @@
     "ja": "テーブル"
   },
   "code.arg.chest_put.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.chest_put.0.hint": {
     "en": "x,y,z.",
@@ -6966,10 +6978,10 @@
     "ja": "アイテム"
   },
   "code.arg.chest_read.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.chest_read.0.hint": {
     "en": "x,y,z.",
@@ -6984,10 +6996,10 @@
     "ja": "ドット"
   },
   "code.arg.chest_read.1.example": {
-    "en": "chest",
+    "en": "сундук",
     "ru": "сундук",
     "uk": "сундук",
-    "ja": "箱"
+    "ja": "сундук"
   },
   "code.arg.chest_read.1.hint": {
     "en": "List.",
@@ -7002,10 +7014,10 @@
     "ja": "どこ"
   },
   "code.arg.chest_replace.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.chest_replace.0.hint": {
     "en": "x,y,z.",
@@ -7050,10 +7062,10 @@
     "ja": "アイテム"
   },
   "code.arg.chest_take.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.chest_take.0.hint": {
     "en": "x,y,z.",
@@ -7146,10 +7158,10 @@
     "ja": "ブロック"
   },
   "code.arg.collision.0.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.collision.0.hint": {
     "en": "Left-click to toggle.",
@@ -7167,7 +7179,7 @@
     "en": "spawn",
     "ru": "spawn",
     "uk": "spawn",
-    "ja": "スポーン"
+    "ja": "spawn"
   },
   "code.arg.command.0.hint": {
     "en": "Empty, any. First word without slash.",
@@ -7182,10 +7194,10 @@
     "ja": "チーム"
   },
   "code.arg.compare.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.compare.0.hint": {
     "en": "What a comparison.",
@@ -7200,7 +7212,7 @@
     "ja": "変数"
   },
   "code.arg.compare.1.example": {
-    "en": ">>",
+    "en": ">=",
     "ru": ">=",
     "uk": ">=",
     "ja": ">="
@@ -7218,7 +7230,7 @@
     "ja": "サイン"
   },
   "code.arg.compare.2.example": {
-    "en": "10.",
+    "en": "10",
     "ru": "10",
     "uk": "10",
     "ja": "10"
@@ -7236,10 +7248,10 @@
     "ja": "意味"
   },
   "code.arg.compare_number.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.compare_number.0.hint": {
     "en": "Where to get the number.",
@@ -7254,7 +7266,7 @@
     "ja": "変数"
   },
   "code.arg.compare_number.1.example": {
-    "en": "10.",
+    "en": "10",
     "ru": "10",
     "uk": "10",
     "ja": "10"
@@ -7272,10 +7284,10 @@
     "ja": "番号"
   },
   "code.arg.compare_text.0.example": {
-    "en": "name",
+    "en": "имя",
     "ru": "имя",
-    "uk": "назва",
-    "ja": "名前"
+    "uk": "имя",
+    "ja": "имя"
   },
   "code.arg.compare_text.0.hint": {
     "en": "Where to get the text.",
@@ -7290,10 +7302,10 @@
     "ja": "変数"
   },
   "code.arg.compare_text.1.example": {
-    "en": "Steve Steve.",
+    "en": "Steve",
     "ru": "Steve",
     "uk": "Steve",
-    "ja": "スティーブ"
+    "ja": "Steve"
   },
   "code.arg.compare_text.1.hint": {
     "en": "Not counting the register.",
@@ -7308,10 +7320,10 @@
     "ja": "文章"
   },
   "code.arg.compass_target.0.example": {
-    "en": "0.80.0",
+    "en": "0,80,0",
     "ru": "0,80,0",
     "uk": "0,80,0",
-    "ja": "0.80.0"
+    "ja": "0,80,0"
   },
   "code.arg.compass_target.0.hint": {
     "en": "x,y,z.",
@@ -7416,10 +7428,10 @@
     "ja": "チャネル"
   },
   "code.arg.data_send.0.example": {
-    "en": "score",
+    "en": "счёт",
     "ru": "счёт",
-    "uk": "рахунок",
-    "ja": "チェック"
+    "uk": "счёт",
+    "ja": "счёт"
   },
   "code.arg.data_send.0.hint": {
     "en": "Channel name.",
@@ -7434,7 +7446,7 @@
     "ja": "チャネル"
   },
   "code.arg.data_send.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -7464,10 +7476,10 @@
     "ja": "原因"
   },
   "code.arg.death_drops.0.example": {
-    "en": "preserve",
+    "en": "сохранить",
     "ru": "сохранить",
-    "uk": "зберегти",
-    "ja": "保存"
+    "uk": "сохранить",
+    "ja": "сохранить"
   },
   "code.arg.death_drops.0.hint": {
     "en": "preserve or clean.",
@@ -7566,10 +7578,10 @@
     "ja": "フレーズ 7"
   },
   "code.arg.dict_copy.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.dict_copy.0.hint": {
     "en": "The original dictionary.",
@@ -7584,10 +7596,10 @@
     "ja": "どこ"
   },
   "code.arg.dict_copy.1.example": {
-    "en": "copy",
+    "en": "копия",
     "ru": "копия",
-    "uk": "копія",
-    "ja": "コピー"
+    "uk": "копия",
+    "ja": "копия"
   },
   "code.arg.dict_copy.1.hint": {
     "en": "New copy.",
@@ -7602,10 +7614,10 @@
     "ja": "どこ"
   },
   "code.arg.dict_get.0.example": {
-    "en": "profile",
+    "en": "профиль",
     "ru": "профиль",
-    "uk": "профіль",
-    "ja": "プロフィール"
+    "uk": "профиль",
+    "ja": "профиль"
   },
   "code.arg.dict_get.0.hint": {
     "en": "Dictionary name.",
@@ -7620,10 +7632,10 @@
     "ja": "辞書"
   },
   "code.arg.dict_get.1.example": {
-    "en": "class",
+    "en": "класс",
     "ru": "класс",
-    "uk": "клас",
-    "ja": "クラス"
+    "uk": "класс",
+    "ja": "класс"
   },
   "code.arg.dict_get.1.hint": {
     "en": "What a field to read.",
@@ -7638,10 +7650,10 @@
     "ja": "鍵"
   },
   "code.arg.dict_get.2.example": {
-    "en": "class",
+    "en": "класс",
     "ru": "класс",
-    "uk": "клас",
-    "ja": "クラス"
+    "uk": "класс",
+    "ja": "класс"
   },
   "code.arg.dict_get.2.hint": {
     "en": "Where to write the value.",
@@ -7656,10 +7668,10 @@
     "ja": "どこ"
   },
   "code.arg.dict_keys.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.dict_keys.0.hint": {
     "en": "Dictionary name.",
@@ -7674,10 +7686,10 @@
     "ja": "辞書"
   },
   "code.arg.dict_keys.1.example": {
-    "en": "names",
+    "en": "имена",
     "ru": "имена",
-    "uk": "імена",
-    "ja": "名前"
+    "uk": "имена",
+    "ja": "имена"
   },
   "code.arg.dict_keys.1.hint": {
     "en": "A list of keys or values.",
@@ -7692,10 +7704,10 @@
     "ja": "どこ"
   },
   "code.arg.dict_merge.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.dict_merge.0.hint": {
     "en": "A dictionary that will change.",
@@ -7710,10 +7722,10 @@
     "ja": "初め"
   },
   "code.arg.dict_merge.1.example": {
-    "en": "bonus",
+    "en": "бонус",
     "ru": "бонус",
     "uk": "бонус",
-    "ja": "ボーナス"
+    "ja": "бонус"
   },
   "code.arg.dict_merge.1.hint": {
     "en": "Where to write the pairs.",
@@ -7728,10 +7740,10 @@
     "ja": "2番"
   },
   "code.arg.dict_remove.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.dict_remove.0.hint": {
     "en": "Dictionary name.",
@@ -7746,10 +7758,10 @@
     "ja": "辞書"
   },
   "code.arg.dict_remove.1.example": {
-    "en": "Steve Steve.",
+    "en": "Steve",
     "ru": "Steve",
     "uk": "Steve",
-    "ja": "スティーブ"
+    "ja": "Steve"
   },
   "code.arg.dict_remove.1.hint": {
     "en": "What key to remove.",
@@ -7764,10 +7776,10 @@
     "ja": "鍵"
   },
   "code.arg.dict_set.0.example": {
-    "en": "profile",
+    "en": "профиль",
     "ru": "профиль",
-    "uk": "профіль",
-    "ja": "プロフィール"
+    "uk": "профиль",
+    "ja": "профиль"
   },
   "code.arg.dict_set.0.hint": {
     "en": "Dictionary name.",
@@ -7782,10 +7794,10 @@
     "ja": "辞書"
   },
   "code.arg.dict_set.1.example": {
-    "en": "class",
+    "en": "класс",
     "ru": "класс",
-    "uk": "клас",
-    "ja": "クラス"
+    "uk": "класс",
+    "ja": "класс"
   },
   "code.arg.dict_set.1.hint": {
     "en": "Field's name.",
@@ -7800,10 +7812,10 @@
     "ja": "鍵"
   },
   "code.arg.dict_set.2.example": {
-    "en": "warrior",
+    "en": "воин",
     "ru": "воин",
-    "uk": "Воїн",
-    "ja": "戦士"
+    "uk": "воин",
+    "ja": "воин"
   },
   "code.arg.dict_set.2.hint": {
     "en": "What to write down.",
@@ -7818,10 +7830,10 @@
     "ja": "意味"
   },
   "code.arg.dict_sort.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.dict_sort.0.hint": {
     "en": "What to sort.",
@@ -7836,10 +7848,10 @@
     "ja": "辞書"
   },
   "code.arg.dict_sort.1.example": {
-    "en": "top",
+    "en": "топ",
     "ru": "топ",
     "uk": "топ",
-    "ja": "トップ"
+    "ja": "топ"
   },
   "code.arg.dict_sort.1.hint": {
     "en": "List of keys in order.",
@@ -7854,28 +7866,28 @@
     "ja": "どこ"
   },
   "code.arg.dict_sort.2.example": {
-    "en": "value",
+    "en": "значение",
     "ru": "значение",
-    "uk": "значення",
-    "ja": "意味"
+    "uk": "значение",
+    "ja": "значение"
   },
   "code.arg.dict_sort.2.hint": {
-    "en": "Value or key. Empty means key.",
+    "en": "Value or key. Empty means value.",
     "ru": "значение или ключ. Пусто — по значению.",
     "uk": "значення або ключ. Порожня — за значенням.",
     "ja": "値またはキー。空 - 値による。"
   },
   "code.arg.dict_sort.2.title": {
-    "en": "Po Po",
+    "en": "By",
     "ru": "По",
     "uk": "По",
     "ja": "による"
   },
   "code.arg.dict_values.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.dict_values.0.hint": {
     "en": "Dictionary name.",
@@ -7890,10 +7902,10 @@
     "ja": "辞書"
   },
   "code.arg.dict_values.1.example": {
-    "en": "names",
+    "en": "имена",
     "ru": "имена",
-    "uk": "імена",
-    "ja": "名前"
+    "uk": "имена",
+    "ja": "имена"
   },
   "code.arg.dict_values.1.hint": {
     "en": "A list of keys or values.",
@@ -7908,10 +7920,10 @@
     "ja": "どこ"
   },
   "code.arg.disc_set.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.disc_set.0.hint": {
     "en": "x,y,z.",
@@ -7968,10 +7980,10 @@
     "ja": "アイテム"
   },
   "code.arg.display.0.example": {
-    "en": "Finish",
+    "en": "Финиш",
     "ru": "Финиш",
-    "uk": "Фініш",
-    "ja": "仕上げる"
+    "uk": "Финиш",
+    "ja": "Финиш"
   },
   "code.arg.display.0.hint": {
     "en": "Text displayed above the player.",
@@ -7986,7 +7998,7 @@
     "ja": "文章"
   },
   "code.arg.display.1.example": {
-    "en": "2.",
+    "en": "2",
     "ru": "2",
     "uk": "2",
     "ja": "2"
@@ -8058,7 +8070,7 @@
     "ja": "ドット"
   },
   "code.arg.display_tune.0.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -8094,7 +8106,7 @@
     "ja": "シフトX"
   },
   "code.arg.display_tune.10.example": {
-    "en": "15.",
+    "en": "15",
     "ru": "15",
     "uk": "15",
     "ja": "15"
@@ -8112,7 +8124,7 @@
     "ja": "光を遮断する"
   },
   "code.arg.display_tune.11.example": {
-    "en": "15.",
+    "en": "15",
     "ru": "15",
     "uk": "15",
     "ja": "15"
@@ -8130,9 +8142,9 @@
     "ja": "天窓"
   },
   "code.arg.display_tune.12.example": {
-    "en": "0. 5",
+    "en": "0.5",
     "ru": "0.5",
-    "uk": "0,5",
+    "uk": "0.5",
     "ja": "0.5"
   },
   "code.arg.display_tune.12.hint": {
@@ -8148,7 +8160,7 @@
     "ja": "影"
   },
   "code.arg.display_tune.13.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -8166,7 +8178,7 @@
     "ja": "影の力"
   },
   "code.arg.display_tune.14.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -8202,10 +8214,10 @@
     "ja": "グロー"
   },
   "code.arg.display_tune.16.example": {
-    "en": "no",
+    "en": "нет",
     "ru": "нет",
-    "uk": "немає",
-    "ja": "いいえ"
+    "uk": "нет",
+    "ja": "нет"
   },
   "code.arg.display_tune.16.hint": {
     "en": "Yes, the text is visible through blocks.",
@@ -8220,9 +8232,9 @@
     "ja": "壁を越えて"
   },
   "code.arg.display_tune.17.example": {
-    "en": "50,000",
+    "en": "50000000",
     "ru": "50000000",
-    "uk": "50000 000",
+    "uk": "50000000",
     "ja": "50000000"
   },
   "code.arg.display_tune.17.hint": {
@@ -8256,7 +8268,7 @@
     "ja": "透明性"
   },
   "code.arg.display_tune.19.example": {
-    "en": "200.",
+    "en": "200",
     "ru": "200",
     "uk": "200",
     "ja": "200"
@@ -8292,10 +8304,10 @@
     "ja": "Yシフト"
   },
   "code.arg.display_tune.20.example": {
-    "en": "centre",
+    "en": "центр",
     "ru": "центр",
     "uk": "центр",
-    "ja": "中心"
+    "ja": "центр"
   },
   "code.arg.display_tune.20.hint": {
     "en": "Left, center or right.",
@@ -8376,7 +8388,7 @@
     "ja": "遅れ"
   },
   "code.arg.display_tune.6.example": {
-    "en": "20.",
+    "en": "20",
     "ru": "20",
     "uk": "20",
     "ja": "20"
@@ -8394,10 +8406,10 @@
     "ja": "間隔"
   },
   "code.arg.display_tune.7.example": {
-    "en": "centre",
+    "en": "center",
     "ru": "center",
-    "uk": "Центр інформації",
-    "ja": "中心"
+    "uk": "center",
+    "ja": "center"
   },
   "code.arg.display_tune.7.hint": {
     "en": "fixed, center, horizontal, vertical.",
@@ -8496,10 +8508,10 @@
     "ja": "アイテム"
   },
   "code.arg.drop_at.1.example": {
-    "en": "0.80.0",
+    "en": "0,80,0",
     "ru": "0,80,0",
     "uk": "0,80,0",
-    "ja": "0.80.0"
+    "ja": "0,80,0"
   },
   "code.arg.drop_at.1.hint": {
     "en": "x,y,z.",
@@ -8514,7 +8526,7 @@
     "ja": "ドット"
   },
   "code.arg.drop_at.2.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -8532,10 +8544,10 @@
     "ja": "幾つか"
   },
   "code.arg.drop_item.0.example": {
-    "en": "diamond",
+    "en": "алмаз",
     "ru": "алмаз",
     "uk": "алмаз",
-    "ja": "ダイヤモンド"
+    "ja": "алмаз"
   },
   "code.arg.drop_item.0.hint": {
     "en": "He'll fall at the player's feet.",
@@ -8562,10 +8574,10 @@
     "ja": "幾つか"
   },
   "code.arg.entity_ai.0.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.entity_ai.0.hint": {
     "en": "Left-click to toggle.",
@@ -8598,7 +8610,7 @@
     "ja": "効果"
   },
   "code.arg.entity_effect.1.example": {
-    "en": "200.",
+    "en": "200",
     "ru": "200",
     "uk": "200",
     "ja": "200"
@@ -8634,10 +8646,10 @@
     "ja": "強さ"
   },
   "code.arg.entity_effect.3.example": {
-    "en": "no",
+    "en": "нет",
     "ru": "нет",
-    "uk": "немає",
-    "ja": "いいえ"
+    "uk": "нет",
+    "ja": "нет"
   },
   "code.arg.entity_effect.3.hint": {
     "en": "It removes the particles and the badge.",
@@ -8652,10 +8664,10 @@
     "ja": "隠れる"
   },
   "code.arg.entity_effect.4.example": {
-    "en": "no",
+    "en": "нет",
     "ru": "нет",
-    "uk": "немає",
-    "ja": "いいえ"
+    "uk": "нет",
+    "ja": "нет"
   },
   "code.arg.entity_effect.4.hint": {
     "en": "It keeps the effect from ending.",
@@ -8670,10 +8682,10 @@
     "ja": "際限なく"
   },
   "code.arg.entity_glow.0.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.entity_glow.0.hint": {
     "en": "Left-click to toggle.",
@@ -8712,7 +8724,7 @@
     "ja": "健康"
   },
   "code.arg.entity_hurt.0.example": {
-    "en": "4.",
+    "en": "4",
     "ru": "4",
     "uk": "4",
     "ja": "4"
@@ -8730,7 +8742,7 @@
     "ja": "ダメージ"
   },
   "code.arg.entity_ignite.0.example": {
-    "en": "40.",
+    "en": "40",
     "ru": "40",
     "uk": "40",
     "ja": "40"
@@ -8748,10 +8760,10 @@
     "ja": "ティキ"
   },
   "code.arg.entity_named.0.example": {
-    "en": "Guard.",
+    "en": "Страж",
     "ru": "Страж",
-    "uk": "Варта",
-    "ja": "ガーディアン"
+    "uk": "Страж",
+    "ja": "Страж"
   },
   "code.arg.entity_named.0.hint": {
     "en": "The name of the creature chosen.",
@@ -8784,7 +8796,7 @@
     "ja": "横向き"
   },
   "code.arg.entity_push.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -8820,10 +8832,10 @@
     "ja": "もっと深く"
   },
   "code.arg.entity_rename.0.example": {
-    "en": "Guard.",
+    "en": "Страж",
     "ru": "Страж",
-    "uk": "Варта",
-    "ja": "ガーディアン"
+    "uk": "Страж",
+    "ja": "Страж"
   },
   "code.arg.entity_rename.0.hint": {
     "en": "It's no use removing the name.",
@@ -8862,10 +8874,10 @@
     "ja": "生き物"
   },
   "code.arg.entity_tp.0.example": {
-    "en": "0.80.0",
+    "en": "0,80,0",
     "ru": "0,80,0",
     "uk": "0,80,0",
-    "ja": "0.80.0"
+    "ja": "0,80,0"
   },
   "code.arg.entity_tp.0.hint": {
     "en": "x,y,z or x,y,z,yaw,pitch.",
@@ -8922,7 +8934,7 @@
     "ja": "タイプ"
   },
   "code.arg.event_damage.0.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -8976,7 +8988,7 @@
     "ja": "ブロック"
   },
   "code.arg.feed.0.example": {
-    "en": "20.",
+    "en": "20",
     "ru": "20",
     "uk": "20",
     "ja": "20"
@@ -9047,6 +9059,30 @@
     "uk": "Перезаписати",
     "ja": "交換する"
   },
+  "code.arg.frames.0.hint": {
+    "en": "How many ticks one frame lasts. 2 is fast, 4 is smooth.",
+    "ru": "Сколько тиков держится один кадр. 2 — быстро, 4 — плавно.",
+    "uk": "Скільки тіків тримається один кадр. 2 — швидко, 4 — плавно.",
+    "ja": "1 フレームが保持されるティック数。2 は速く、4 は滑らかです。"
+  },
+  "code.arg.frames.0.title": {
+    "en": "Tempo",
+    "ru": "Темп",
+    "uk": "Темп",
+    "ja": "テンポ"
+  },
+  "code.arg.frames.1.hint": {
+    "en": "How many times to play the whole flash.",
+    "ru": "Сколько раз проиграть вспышку целиком.",
+    "uk": "Скільки разів програти спалах повністю.",
+    "ja": "閃光全体を再生する回数。"
+  },
+  "code.arg.frames.1.title": {
+    "en": "Repeats",
+    "ru": "Повтор",
+    "uk": "Повтор",
+    "ja": "繰り返し"
+  },
   "code.arg.firework.0.hint": {
     "en": "x,y,z. Empty is the player's point.",
     "ru": "x,y,z. Пусто — точка игрока.",
@@ -9078,7 +9114,7 @@
     "ja": "色"
   },
   "code.arg.firework.2.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -9096,10 +9132,10 @@
     "ja": "強さ"
   },
   "code.arg.firework.3.example": {
-    "en": "no",
+    "en": "нет",
     "ru": "нет",
-    "uk": "немає",
-    "ja": "いいえ"
+    "uk": "нет",
+    "ja": "нет"
   },
   "code.arg.firework.3.hint": {
     "en": "Yes or no.",
@@ -9114,10 +9150,10 @@
     "ja": "ちらつき"
   },
   "code.arg.firework.4.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.firework.4.hint": {
     "en": "Yes or no.",
@@ -9192,9 +9228,9 @@
     "ja": "ブロック"
   },
   "code.arg.fly_speed.0.example": {
-    "en": "0. 1st",
+    "en": "0.1",
     "ru": "0.1",
-    "uk": "0,1",
+    "uk": "0.1",
     "ja": "0.1"
   },
   "code.arg.fly_speed.0.hint": {
@@ -9294,10 +9330,10 @@
     "ja": "アイテム"
   },
   "code.arg.furnace_set.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.furnace_set.0.hint": {
     "en": "x,y,z.",
@@ -9312,7 +9348,7 @@
     "ja": "ドット"
   },
   "code.arg.furnace_set.1.example": {
-    "en": "200.",
+    "en": "200",
     "ru": "200",
     "uk": "200",
     "ja": "200"
@@ -9330,7 +9366,7 @@
     "ja": "燃焼"
   },
   "code.arg.furnace_set.2.example": {
-    "en": "100.",
+    "en": "100",
     "ru": "100",
     "uk": "100",
     "ja": "100"
@@ -9384,7 +9420,7 @@
     "ja": "効果"
   },
   "code.arg.give_effect.1.example": {
-    "en": "200.",
+    "en": "200",
     "ru": "200",
     "uk": "200",
     "ja": "200"
@@ -9420,10 +9456,10 @@
     "ja": "強さ"
   },
   "code.arg.give_effect.3.example": {
-    "en": "no",
+    "en": "нет",
     "ru": "нет",
-    "uk": "немає",
-    "ja": "いいえ"
+    "uk": "нет",
+    "ja": "нет"
   },
   "code.arg.give_effect.3.hint": {
     "en": "It hides particles and the effect icon.",
@@ -9438,10 +9474,10 @@
     "ja": "隠れる"
   },
   "code.arg.give_effect.4.example": {
-    "en": "no",
+    "en": "нет",
     "ru": "нет",
-    "uk": "немає",
-    "ja": "いいえ"
+    "uk": "нет",
+    "ja": "нет"
   },
   "code.arg.give_effect.4.hint": {
     "en": "It keeps the effect until it's removed.",
@@ -9456,10 +9492,10 @@
     "ja": "際限なく"
   },
   "code.arg.give_item.0.example": {
-    "en": "diamond",
+    "en": "алмаз",
     "ru": "алмаз",
     "uk": "алмаз",
-    "ja": "ダイヤモンド"
+    "ja": "алмаз"
   },
   "code.arg.give_item.0.hint": {
     "en": "This item will go into inventory.",
@@ -9474,7 +9510,7 @@
     "ja": "アイテム"
   },
   "code.arg.give_levels.0.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -9492,10 +9528,10 @@
     "ja": "レベル"
   },
   "code.arg.give_var.0.example": {
-    "en": "reward",
+    "en": "награда",
     "ru": "награда",
-    "uk": "нагорода",
-    "ja": "褒美"
+    "uk": "награда",
+    "ja": "награда"
   },
   "code.arg.give_var.0.hint": {
     "en": "Where to get the object.",
@@ -9510,7 +9546,7 @@
     "ja": "変数"
   },
   "code.arg.give_xp.0.example": {
-    "en": "10.",
+    "en": "10",
     "ru": "10",
     "uk": "10",
     "ja": "10"
@@ -9528,10 +9564,10 @@
     "ja": "眼鏡"
   },
   "code.arg.glowing.0.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.glowing.0.hint": {
     "en": "Left-click to toggle.",
@@ -9546,10 +9582,10 @@
     "ja": "ライト"
   },
   "code.arg.gravity.0.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.gravity.0.hint": {
     "en": "Left-click to toggle.",
@@ -9594,10 +9630,10 @@
     "ja": "効果"
   },
   "code.arg.has_item.0.example": {
-    "en": "diamond",
+    "en": "алмаз",
     "ru": "алмаз",
     "uk": "алмаз",
-    "ja": "ダイヤモンド"
+    "ja": "алмаз"
   },
   "code.arg.has_item.0.hint": {
     "en": "Is there one in the inventory?",
@@ -9624,7 +9660,7 @@
     "ja": "健康"
   },
   "code.arg.health_at_least.0.example": {
-    "en": "10.",
+    "en": "10",
     "ru": "10",
     "uk": "10",
     "ja": "10"
@@ -9642,7 +9678,7 @@
     "ja": "健康"
   },
   "code.arg.health_below.0.example": {
-    "en": "10.",
+    "en": "10",
     "ru": "10",
     "uk": "10",
     "ja": "10"
@@ -9690,10 +9726,10 @@
     "ja": "アイテム"
   },
   "code.arg.holo_create.0.example": {
-    "en": "signage",
+    "en": "вывеска",
     "ru": "вывеска",
-    "uk": "вивіска",
-    "ja": "看板"
+    "uk": "вывеска",
+    "ja": "вывеска"
   },
   "code.arg.holo_create.0.hint": {
     "en": "Short name.",
@@ -9708,10 +9744,10 @@
     "ja": "名前"
   },
   "code.arg.holo_create.1.example": {
-    "en": "Hey.",
+    "en": "Привет",
     "ru": "Привет",
-    "uk": "Привіт.",
-    "ja": "こんにちは"
+    "uk": "Привет",
+    "ja": "Привет"
   },
   "code.arg.holo_create.1.hint": {
     "en": "Lines through |.",
@@ -9738,10 +9774,10 @@
     "ja": "ドット"
   },
   "code.arg.holo_remove.0.example": {
-    "en": "signage",
+    "en": "вывеска",
     "ru": "вывеска",
-    "uk": "вивіска",
-    "ja": "看板"
+    "uk": "вывеска",
+    "ja": "вывеска"
   },
   "code.arg.holo_remove.0.hint": {
     "en": "Take it away.",
@@ -9756,10 +9792,10 @@
     "ja": "名前"
   },
   "code.arg.holo_text.0.example": {
-    "en": "signage",
+    "en": "вывеска",
     "ru": "вывеска",
-    "uk": "вивіска",
-    "ja": "看板"
+    "uk": "вывеска",
+    "ja": "вывеска"
   },
   "code.arg.holo_text.0.hint": {
     "en": "What a hologram.",
@@ -9774,10 +9810,10 @@
     "ja": "名前"
   },
   "code.arg.holo_text.1.example": {
-    "en": "Bye.",
+    "en": "Пока",
     "ru": "Пока",
-    "uk": "Бувай.",
-    "ja": "さよなら"
+    "uk": "Пока",
+    "ja": "Пока"
   },
   "code.arg.holo_text.1.hint": {
     "en": "New text. | is a new line.",
@@ -9834,7 +9870,7 @@
     "ja": "輸送"
   },
   "code.arg.interpolate.0.example": {
-    "en": "20.",
+    "en": "20",
     "ru": "20",
     "uk": "20",
     "ja": "20"
@@ -9876,10 +9912,10 @@
     "ja": "スロット"
   },
   "code.arg.inventory_load.0.example": {
-    "en": "bag",
+    "en": "сумка",
     "ru": "сумка",
     "uk": "сумка",
-    "ja": "バッグ"
+    "ja": "сумка"
   },
   "code.arg.inventory_load.0.hint": {
     "en": "List of items.",
@@ -9894,10 +9930,10 @@
     "ja": "どこ"
   },
   "code.arg.inventory_save.0.example": {
-    "en": "bag",
+    "en": "сумка",
     "ru": "сумка",
     "uk": "сумка",
-    "ja": "バッグ"
+    "ja": "сумка"
   },
   "code.arg.inventory_save.0.hint": {
     "en": "List of items.",
@@ -9912,10 +9948,10 @@
     "ja": "どこ"
   },
   "code.arg.invulnerable.0.example": {
-    "en": "no",
+    "en": "нет",
     "ru": "нет",
-    "uk": "немає",
-    "ja": "いいえ"
+    "uk": "нет",
+    "ja": "нет"
   },
   "code.arg.invulnerable.0.hint": {
     "en": "Left-click to toggle.",
@@ -9930,10 +9966,10 @@
     "ja": "保護"
   },
   "code.arg.item_amount.0.example": {
-    "en": "reward",
+    "en": "награда",
     "ru": "награда",
-    "uk": "нагорода",
-    "ja": "褒美"
+    "uk": "награда",
+    "ja": "награда"
   },
   "code.arg.item_amount.0.hint": {
     "en": "A variable with an object.",
@@ -9948,10 +9984,10 @@
     "ja": "アイテム"
   },
   "code.arg.item_amount.1.example": {
-    "en": "how much",
+    "en": "сколько",
     "ru": "сколько",
-    "uk": "кількість",
-    "ja": "幾つか"
+    "uk": "сколько",
+    "ja": "сколько"
   },
   "code.arg.item_amount.1.hint": {
     "en": "There'll be a number here.",
@@ -9984,10 +10020,10 @@
     "ja": "アイテム"
   },
   "code.arg.item_color.0.example": {
-    "en": "jacket",
+    "en": "куртка",
     "ru": "куртка",
     "uk": "куртка",
-    "ja": "ジャケット"
+    "ja": "куртка"
   },
   "code.arg.item_color.0.hint": {
     "en": "Subject variable.",
@@ -10002,10 +10038,10 @@
     "ja": "アイテム"
   },
   "code.arg.item_color.1.example": {
-    "en": "255.0.0",
+    "en": "255,0,0",
     "ru": "255,0,0",
     "uk": "255,0,0",
-    "ja": "255.0.0"
+    "ja": "255,0,0"
   },
   "code.arg.item_color.1.hint": {
     "en": "#RRGGBB or r,g,b.",
@@ -10038,7 +10074,7 @@
     "ja": "アイテム"
   },
   "code.arg.item_cooldown.1.example": {
-    "en": "20.",
+    "en": "20",
     "ru": "20",
     "uk": "20",
     "ja": "20"
@@ -10056,10 +10092,10 @@
     "ja": "ティキ"
   },
   "code.arg.item_cooldown.2.example": {
-    "en": "wait",
+    "en": "ждать",
     "ru": "ждать",
-    "uk": "чекати",
-    "ja": "待って"
+    "uk": "ждать",
+    "ja": "ждать"
   },
   "code.arg.item_cooldown.2.hint": {
     "en": "Where to put the rest.",
@@ -10086,10 +10122,10 @@
     "ja": "アイテム"
   },
   "code.arg.item_disenchant.0.example": {
-    "en": "sword",
+    "en": "меч",
     "ru": "меч",
     "uk": "меч",
-    "ja": "剣"
+    "ja": "меч"
   },
   "code.arg.item_disenchant.0.hint": {
     "en": "Subject variable.",
@@ -10107,7 +10143,7 @@
     "en": "sharpness",
     "ru": "sharpness",
     "uk": "sharpness",
-    "ja": "鋭さ"
+    "ja": "sharpness"
   },
   "code.arg.item_disenchant.1.hint": {
     "en": "Name or blank.",
@@ -10122,10 +10158,10 @@
     "ja": "エンチャント"
   },
   "code.arg.item_enchant.0.example": {
-    "en": "sword",
+    "en": "меч",
     "ru": "меч",
     "uk": "меч",
-    "ja": "剣"
+    "ja": "меч"
   },
   "code.arg.item_enchant.0.hint": {
     "en": "A variable with an object.",
@@ -10140,10 +10176,10 @@
     "ja": "アイテム"
   },
   "code.arg.item_enchant.1.example": {
-    "en": "charm",
+    "en": "чары",
     "ru": "чары",
-    "uk": "чари",
-    "ja": "魅力"
+    "uk": "чары",
+    "ja": "чары"
   },
   "code.arg.item_enchant.1.hint": {
     "en": "A list of charms will be recorded here.",
@@ -10158,10 +10194,10 @@
     "ja": "どこ"
   },
   "code.arg.item_flags.0.example": {
-    "en": "sword",
+    "en": "меч",
     "ru": "меч",
     "uk": "меч",
-    "ja": "剣"
+    "ja": "меч"
   },
   "code.arg.item_flags.0.hint": {
     "en": "Subject variable.",
@@ -10188,10 +10224,10 @@
     "ja": "フラグ"
   },
   "code.arg.item_head.0.example": {
-    "en": "head",
+    "en": "голова",
     "ru": "голова",
     "uk": "голова",
-    "ja": "頭"
+    "ja": "голова"
   },
   "code.arg.item_head.0.hint": {
     "en": "Subject variable.",
@@ -10206,10 +10242,10 @@
     "ja": "アイテム"
   },
   "code.arg.item_head.1.example": {
-    "en": "Steve Steve.",
+    "en": "Steve",
     "ru": "Steve",
     "uk": "Steve",
-    "ja": "スティーブ"
+    "ja": "Steve"
   },
   "code.arg.item_head.1.hint": {
     "en": "Whose skin.",
@@ -10242,10 +10278,10 @@
     "ja": "スロット"
   },
   "code.arg.item_in_slot.1.example": {
-    "en": "diamond",
+    "en": "алмаз",
     "ru": "алмаз",
     "uk": "алмаз",
-    "ja": "ダイヤモンド"
+    "ja": "алмаз"
   },
   "code.arg.item_in_slot.1.hint": {
     "en": "What an object to wait for.",
@@ -10260,10 +10296,10 @@
     "ja": "アイテム"
   },
   "code.arg.item_lore.0.example": {
-    "en": "scroll",
+    "en": "свиток",
     "ru": "свиток",
-    "uk": "сувій",
-    "ja": "スクロール"
+    "uk": "свиток",
+    "ja": "свиток"
   },
   "code.arg.item_lore.0.hint": {
     "en": "Results variable.",
@@ -10278,10 +10314,10 @@
     "ja": "どこ"
   },
   "code.arg.item_lore.1.example": {
-    "en": "reward",
+    "en": "награда",
     "ru": "награда",
-    "uk": "нагорода",
-    "ja": "褒美"
+    "uk": "награда",
+    "ja": "награда"
   },
   "code.arg.item_lore.1.hint": {
     "en": "A variable with an object.",
@@ -10296,10 +10332,10 @@
     "ja": "どこ"
   },
   "code.arg.item_lore.2.example": {
-    "en": "Rare | Not for sale",
+    "en": "Редкий|Не продаётся",
     "ru": "Редкий|Не продаётся",
-    "uk": "Рідкісний > НЕ продається",
-    "ja": "レア|非売品"
+    "uk": "Редкий|Не продаётся",
+    "ja": "Редкий|Не продаётся"
   },
   "code.arg.item_lore.2.hint": {
     "en": "Description lines via |.",
@@ -10314,10 +10350,10 @@
     "ja": "文字列"
   },
   "code.arg.item_lore_del.0.example": {
-    "en": "sword",
+    "en": "меч",
     "ru": "меч",
     "uk": "меч",
-    "ja": "剣"
+    "ja": "меч"
   },
   "code.arg.item_lore_del.0.hint": {
     "en": "Subject variable.",
@@ -10332,7 +10368,7 @@
     "ja": "アイテム"
   },
   "code.arg.item_lore_del.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -10350,10 +10386,10 @@
     "ja": "ライン"
   },
   "code.arg.item_name.0.example": {
-    "en": "sword",
+    "en": "меч",
     "ru": "меч",
     "uk": "меч",
-    "ja": "剣"
+    "ja": "меч"
   },
   "code.arg.item_name.0.hint": {
     "en": "Results variable.",
@@ -10368,10 +10404,10 @@
     "ja": "どこ"
   },
   "code.arg.item_name.1.example": {
-    "en": "reward",
+    "en": "награда",
     "ru": "награда",
-    "uk": "нагорода",
-    "ja": "褒美"
+    "uk": "награда",
+    "ja": "награда"
   },
   "code.arg.item_name.1.hint": {
     "en": "A variable with an object.",
@@ -10386,10 +10422,10 @@
     "ja": "どこ"
   },
   "code.arg.item_name.2.example": {
-    "en": "Blade",
+    "en": "Клинок",
     "ru": "Клинок",
-    "uk": "Клібок",
-    "ja": "ブレード"
+    "uk": "Клинок",
+    "ja": "Клинок"
   },
   "code.arg.item_name.2.hint": {
     "en": "The new name of the item.",
@@ -10404,10 +10440,10 @@
     "ja": "名前"
   },
   "code.arg.item_pages.0.example": {
-    "en": "book",
+    "en": "книга",
     "ru": "книга",
     "uk": "книга",
-    "ja": "本"
+    "ja": "книга"
   },
   "code.arg.item_pages.0.hint": {
     "en": "The book.",
@@ -10422,10 +10458,10 @@
     "ja": "アイテム"
   },
   "code.arg.item_pages.1.example": {
-    "en": "One |Two",
+    "en": "Раз|Два",
     "ru": "Раз|Два",
-    "uk": "Раз >Два",
-    "ja": "1 | 2"
+    "uk": "Раз|Два",
+    "ja": "Раз|Два"
   },
   "code.arg.item_pages.1.hint": {
     "en": "Page | again.",
@@ -10464,10 +10500,10 @@
     "ja": "2番"
   },
   "code.arg.item_same.2.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.item_same.2.hint": {
     "en": "No, to compare wear.",
@@ -10482,10 +10518,10 @@
     "ja": "強さ"
   },
   "code.arg.item_same.3.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.item_same.3.hint": {
     "en": "No, compare the number.",
@@ -10500,10 +10536,10 @@
     "ja": "量"
   },
   "code.arg.item_same.4.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.item_same.4.hint": {
     "en": "No, compare the name.",
@@ -10518,10 +10554,10 @@
     "ja": "名前"
   },
   "code.arg.item_set.0.example": {
-    "en": "reward",
+    "en": "награда",
     "ru": "награда",
-    "uk": "нагорода",
-    "ja": "褒美"
+    "uk": "награда",
+    "ja": "награда"
   },
   "code.arg.item_set.0.hint": {
     "en": "Where to put the object.",
@@ -10536,10 +10572,10 @@
     "ja": "変数"
   },
   "code.arg.item_set.1.example": {
-    "en": "diamond",
+    "en": "алмаз",
     "ru": "алмаз",
     "uk": "алмаз",
-    "ja": "ダイヤモンド"
+    "ja": "алмаз"
   },
   "code.arg.item_set.1.hint": {
     "en": "The object itself.",
@@ -10554,10 +10590,10 @@
     "ja": "アイテム"
   },
   "code.arg.item_tag_del.0.example": {
-    "en": "sword",
+    "en": "меч",
     "ru": "меч",
     "uk": "меч",
-    "ja": "剣"
+    "ja": "меч"
   },
   "code.arg.item_tag_del.0.hint": {
     "en": "A variable with an object.",
@@ -10572,10 +10608,10 @@
     "ja": "アイテム"
   },
   "code.arg.item_tag_del.1.example": {
-    "en": "price",
+    "en": "цена",
     "ru": "цена",
-    "uk": "ціна",
-    "ja": "価格"
+    "uk": "цена",
+    "ja": "цена"
   },
   "code.arg.item_tag_del.1.hint": {
     "en": "Label name.",
@@ -10590,10 +10626,10 @@
     "ja": "鍵"
   },
   "code.arg.item_tag_get.0.example": {
-    "en": "sword",
+    "en": "меч",
     "ru": "меч",
     "uk": "меч",
-    "ja": "剣"
+    "ja": "меч"
   },
   "code.arg.item_tag_get.0.hint": {
     "en": "A variable with an object.",
@@ -10608,10 +10644,10 @@
     "ja": "アイテム"
   },
   "code.arg.item_tag_get.1.example": {
-    "en": "price",
+    "en": "цена",
     "ru": "цена",
-    "uk": "ціна",
-    "ja": "価格"
+    "uk": "цена",
+    "ja": "цена"
   },
   "code.arg.item_tag_get.1.hint": {
     "en": "Label name.",
@@ -10626,10 +10662,10 @@
     "ja": "鍵"
   },
   "code.arg.item_tag_get.2.example": {
-    "en": "price",
+    "en": "цена",
     "ru": "цена",
-    "uk": "ціна",
-    "ja": "価格"
+    "uk": "цена",
+    "ja": "цена"
   },
   "code.arg.item_tag_get.2.hint": {
     "en": "Where's the text?",
@@ -10644,10 +10680,10 @@
     "ja": "どこ"
   },
   "code.arg.item_tag_has.0.example": {
-    "en": "sword",
+    "en": "меч",
     "ru": "меч",
     "uk": "меч",
-    "ja": "剣"
+    "ja": "меч"
   },
   "code.arg.item_tag_has.0.hint": {
     "en": "A variable with an object.",
@@ -10662,10 +10698,10 @@
     "ja": "アイテム"
   },
   "code.arg.item_tag_has.1.example": {
-    "en": "price",
+    "en": "цена",
     "ru": "цена",
-    "uk": "ціна",
-    "ja": "価格"
+    "uk": "цена",
+    "ja": "цена"
   },
   "code.arg.item_tag_has.1.hint": {
     "en": "Label name.",
@@ -10692,10 +10728,10 @@
     "ja": "意味"
   },
   "code.arg.item_tag_set.0.example": {
-    "en": "sword",
+    "en": "меч",
     "ru": "меч",
     "uk": "меч",
-    "ja": "剣"
+    "ja": "меч"
   },
   "code.arg.item_tag_set.0.hint": {
     "en": "A variable with an object.",
@@ -10710,10 +10746,10 @@
     "ja": "アイテム"
   },
   "code.arg.item_tag_set.1.example": {
-    "en": "price",
+    "en": "цена",
     "ru": "цена",
-    "uk": "ціна",
-    "ja": "価格"
+    "uk": "цена",
+    "ja": "цена"
   },
   "code.arg.item_tag_set.1.hint": {
     "en": "Label name.",
@@ -10728,7 +10764,7 @@
     "ja": "鍵"
   },
   "code.arg.item_tag_set.2.example": {
-    "en": "10.",
+    "en": "10",
     "ru": "10",
     "uk": "10",
     "ja": "10"
@@ -10746,10 +10782,10 @@
     "ja": "意味"
   },
   "code.arg.item_type.0.example": {
-    "en": "piece",
+    "en": "вещь",
     "ru": "вещь",
-    "uk": "річ",
-    "ja": "もの"
+    "uk": "вещь",
+    "ja": "вещь"
   },
   "code.arg.item_type.0.hint": {
     "en": "Subject variable.",
@@ -10782,10 +10818,10 @@
     "ja": "材料"
   },
   "code.arg.item_unbreak.0.example": {
-    "en": "sword",
+    "en": "меч",
     "ru": "меч",
     "uk": "меч",
-    "ja": "剣"
+    "ja": "меч"
   },
   "code.arg.item_unbreak.0.hint": {
     "en": "Subject variable.",
@@ -10800,10 +10836,10 @@
     "ja": "アイテム"
   },
   "code.arg.item_unbreak.1.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.item_unbreak.1.hint": {
     "en": "Yes or no.",
@@ -10830,10 +10866,10 @@
     "ja": "ニック"
   },
   "code.arg.json_tell.0.example": {
-    "en": "Press.",
+    "en": "Нажми",
     "ru": "Нажми",
-    "uk": "Нажми.",
-    "ja": "クリック"
+    "uk": "Нажми",
+    "ja": "Нажми"
   },
   "code.arg.json_tell.0.hint": {
     "en": "Line in the chat.",
@@ -10848,10 +10884,10 @@
     "ja": "文章"
   },
   "code.arg.json_tell.1.example": {
-    "en": "Hint",
+    "en": "Подсказка",
     "ru": "Подсказка",
-    "uk": "Підказка",
-    "ja": "手がかり"
+    "uk": "Подсказка",
+    "ja": "Подсказка"
   },
   "code.arg.json_tell.1.hint": {
     "en": "Text on hovering.",
@@ -10902,10 +10938,10 @@
     "ja": "チーム"
   },
   "code.arg.kick.0.example": {
-    "en": "Round over.",
+    "en": "Раунд окончен",
     "ru": "Раунд окончен",
-    "uk": "Раунд завершено",
-    "ja": "ラウンドが終わりました"
+    "uk": "Раунд окончен",
+    "ja": "Раунд окончен"
   },
   "code.arg.kick.0.hint": {
     "en": "This text will be seen by the player.",
@@ -10944,7 +10980,7 @@
     "ja": "生き物"
   },
   "code.arg.launch.0.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -11016,10 +11052,10 @@
     "ja": "レベル"
   },
   "code.arg.lightning.0.example": {
-    "en": "no",
+    "en": "нет",
     "ru": "нет",
-    "uk": "немає",
-    "ja": "いいえ"
+    "uk": "нет",
+    "ja": "нет"
   },
   "code.arg.lightning.0.hint": {
     "en": "He's hitting hard. No, just a flash.",
@@ -11064,10 +11100,10 @@
     "ja": "バケツ"
   },
   "code.arg.list_distinct.0.example": {
-    "en": "names",
+    "en": "имена",
     "ru": "имена",
-    "uk": "імена",
-    "ja": "名前"
+    "uk": "имена",
+    "ja": "имена"
   },
   "code.arg.list_distinct.0.hint": {
     "en": "Name of the list. Changes in place.",
@@ -11082,10 +11118,10 @@
     "ja": "リスト"
   },
   "code.arg.list_index.0.example": {
-    "en": "names",
+    "en": "имена",
     "ru": "имена",
-    "uk": "імена",
-    "ja": "名前"
+    "uk": "имена",
+    "ja": "имена"
   },
   "code.arg.list_index.0.hint": {
     "en": "Where to look.",
@@ -11100,10 +11136,10 @@
     "ja": "リスト"
   },
   "code.arg.list_index.1.example": {
-    "en": "Steve Steve.",
+    "en": "Steve",
     "ru": "Steve",
     "uk": "Steve",
-    "ja": "スティーブ"
+    "ja": "Steve"
   },
   "code.arg.list_index.1.hint": {
     "en": "What to find. Number 1 is written as a result.",
@@ -11118,10 +11154,10 @@
     "ja": "意味"
   },
   "code.arg.list_index.2.example": {
-    "en": "number",
+    "en": "номер",
     "ru": "номер",
     "uk": "номер",
-    "ja": "番号"
+    "ja": "номер"
   },
   "code.arg.list_index.2.hint": {
     "en": "Where to put the number. 0 is no such thing.",
@@ -11136,10 +11172,10 @@
     "ja": "どこ"
   },
   "code.arg.list_join.0.example": {
-    "en": "names",
+    "en": "имена",
     "ru": "имена",
-    "uk": "імена",
-    "ja": "名前"
+    "uk": "имена",
+    "ja": "имена"
   },
   "code.arg.list_join.0.hint": {
     "en": "Start.",
@@ -11154,10 +11190,10 @@
     "ja": "初め"
   },
   "code.arg.list_join.1.example": {
-    "en": "still",
+    "en": "ещё",
     "ru": "ещё",
-    "uk": "ще",
-    "ja": "もっと"
+    "uk": "ещё",
+    "ja": "ещё"
   },
   "code.arg.list_join.1.hint": {
     "en": "Tail.",
@@ -11172,10 +11208,10 @@
     "ja": "2番"
   },
   "code.arg.list_join.2.example": {
-    "en": "everything",
+    "en": "все",
     "ru": "все",
-    "uk": "всі",
-    "ja": "全て"
+    "uk": "все",
+    "ja": "все"
   },
   "code.arg.list_join.2.hint": {
     "en": "A glued list.",
@@ -11190,10 +11226,10 @@
     "ja": "どこ"
   },
   "code.arg.list_random.0.example": {
-    "en": "names",
+    "en": "имена",
     "ru": "имена",
-    "uk": "імена",
-    "ja": "名前"
+    "uk": "имена",
+    "ja": "имена"
   },
   "code.arg.list_random.0.hint": {
     "en": "Where to get it.",
@@ -11208,10 +11244,10 @@
     "ja": "リスト"
   },
   "code.arg.list_random.1.example": {
-    "en": "choice",
+    "en": "выбор",
     "ru": "выбор",
-    "uk": "вибір",
-    "ja": "選択"
+    "uk": "выбор",
+    "ja": "выбор"
   },
   "code.arg.list_random.1.hint": {
     "en": "Where to write the element.",
@@ -11226,10 +11262,10 @@
     "ja": "どこ"
   },
   "code.arg.list_reverse.0.example": {
-    "en": "names",
+    "en": "имена",
     "ru": "имена",
-    "uk": "імена",
-    "ja": "名前"
+    "uk": "имена",
+    "ja": "имена"
   },
   "code.arg.list_reverse.0.hint": {
     "en": "Name of the list. Changes in place.",
@@ -11244,10 +11280,10 @@
     "ja": "リスト"
   },
   "code.arg.list_shuffle.0.example": {
-    "en": "names",
+    "en": "имена",
     "ru": "имена",
-    "uk": "імена",
-    "ja": "名前"
+    "uk": "имена",
+    "ja": "имена"
   },
   "code.arg.list_shuffle.0.hint": {
     "en": "Name of the list. Changes in place.",
@@ -11262,10 +11298,10 @@
     "ja": "リスト"
   },
   "code.arg.list_sort.0.example": {
-    "en": "names",
+    "en": "имена",
     "ru": "имена",
-    "uk": "імена",
-    "ja": "名前"
+    "uk": "имена",
+    "ja": "имена"
   },
   "code.arg.list_sort.0.hint": {
     "en": "Name of the list. Changes in place.",
@@ -11280,10 +11316,10 @@
     "ja": "リスト"
   },
   "code.arg.list_sub.0.example": {
-    "en": "names",
+    "en": "имена",
     "ru": "имена",
-    "uk": "імена",
-    "ja": "名前"
+    "uk": "имена",
+    "ja": "имена"
   },
   "code.arg.list_sub.0.hint": {
     "en": "Where to get the cut.",
@@ -11298,7 +11334,7 @@
     "ja": "リスト"
   },
   "code.arg.list_sub.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -11334,10 +11370,10 @@
     "ja": "に"
   },
   "code.arg.list_sub.3.example": {
-    "en": "portion",
+    "en": "часть",
     "ru": "часть",
-    "uk": "частина",
-    "ja": "一部"
+    "uk": "часть",
+    "ja": "часть"
   },
   "code.arg.list_sub.3.hint": {
     "en": "New list.",
@@ -11352,10 +11388,10 @@
     "ja": "どこ"
   },
   "code.arg.loc_block.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.loc_block.0.hint": {
     "en": "x,y,z.",
@@ -11370,10 +11406,10 @@
     "ja": "ドット"
   },
   "code.arg.loc_block.1.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.loc_block.1.hint": {
     "en": "Results variable.",
@@ -11388,10 +11424,10 @@
     "ja": "どこ"
   },
   "code.arg.loc_dist.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.loc_dist.0.hint": {
     "en": "x,y,z.",
@@ -11406,10 +11442,10 @@
     "ja": "どこ"
   },
   "code.arg.loc_dist.1.example": {
-    "en": "3.64.4",
+    "en": "3,64,4",
     "ru": "3,64,4",
     "uk": "3,64,4",
-    "ja": "3.64.4"
+    "ja": "3,64,4"
   },
   "code.arg.loc_dist.1.hint": {
     "en": "x,y,z.",
@@ -11424,10 +11460,10 @@
     "ja": "どこ"
   },
   "code.arg.loc_dist.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.loc_dist.2.hint": {
     "en": "Results variable.",
@@ -11442,10 +11478,10 @@
     "ja": "どこ"
   },
   "code.arg.loc_look.0.example": {
-    "en": "0.64.0.90.0",
+    "en": "0,64,0,90,0",
     "ru": "0,64,0,90,0",
     "uk": "0,64,0,90,0",
-    "ja": "0.64.0.90.0"
+    "ja": "0,64,0,90,0"
   },
   "code.arg.loc_look.0.hint": {
     "en": "x,y,z,yaw,pitch.",
@@ -11460,10 +11496,10 @@
     "ja": "ドット"
   },
   "code.arg.loc_look.1.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.loc_look.1.hint": {
     "en": "Results variable.",
@@ -11478,10 +11514,10 @@
     "ja": "どこ"
   },
   "code.arg.loc_mid.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.loc_mid.0.hint": {
     "en": "First corner.",
@@ -11496,7 +11532,7 @@
     "ja": "から"
   },
   "code.arg.loc_mid.1.example": {
-    "en": "8.70.8",
+    "en": "8,70,8",
     "ru": "8,70,8",
     "uk": "8,70,8",
     "ja": "8,70,8"
@@ -11514,10 +11550,10 @@
     "ja": "に"
   },
   "code.arg.loc_mid.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.loc_mid.2.hint": {
     "en": "Results variable.",
@@ -11532,10 +11568,10 @@
     "ja": "どこ"
   },
   "code.arg.loc_part.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.loc_part.0.hint": {
     "en": "x,y,z or with a turn.",
@@ -11550,10 +11586,10 @@
     "ja": "ドット"
   },
   "code.arg.loc_part.1.example": {
-    "en": "xx",
+    "en": "x",
     "ru": "x",
     "uk": "x",
-    "ja": "×"
+    "ja": "x"
   },
   "code.arg.loc_part.1.hint": {
     "en": "x, y, z, yaw or pitch.",
@@ -11568,7 +11604,7 @@
     "ja": "一部"
   },
   "code.arg.loc_part.2.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -11604,10 +11640,10 @@
     "ja": "モード"
   },
   "code.arg.loc_part.4.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.loc_part.4.hint": {
     "en": "Results variable.",
@@ -11622,10 +11658,10 @@
     "ja": "どこ"
   },
   "code.arg.loc_random.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.loc_random.0.hint": {
     "en": "First corner.",
@@ -11640,7 +11676,7 @@
     "ja": "から"
   },
   "code.arg.loc_random.1.example": {
-    "en": "8.70.8",
+    "en": "8,70,8",
     "ru": "8,70,8",
     "uk": "8,70,8",
     "ja": "8,70,8"
@@ -11658,10 +11694,10 @@
     "ja": "に"
   },
   "code.arg.loc_random.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.loc_random.2.hint": {
     "en": "Results variable.",
@@ -11676,10 +11712,10 @@
     "ja": "どこ"
   },
   "code.arg.loc_set.0.example": {
-    "en": "house",
+    "en": "дом",
     "ru": "дом",
-    "uk": "дім",
-    "ja": "家"
+    "uk": "дом",
+    "ja": "дом"
   },
   "code.arg.loc_set.0.hint": {
     "en": "The player's point will be recorded here: x, y, z.",
@@ -11694,10 +11730,10 @@
     "ja": "変数"
   },
   "code.arg.loc_snap.0.example": {
-    "en": "1.2.64.8.3. 4.",
+    "en": "1.2,64.8,3.4",
     "ru": "1.2,64.8,3.4",
-    "uk": "1,2,64,8,3,4",
-    "ja": "1.2、64.8、3.4"
+    "uk": "1.2,64.8,3.4",
+    "ja": "1.2,64.8,3.4"
   },
   "code.arg.loc_snap.0.hint": {
     "en": "x,y,z.",
@@ -11712,10 +11748,10 @@
     "ja": "ドット"
   },
   "code.arg.loc_snap.1.example": {
-    "en": "centre",
+    "en": "центр",
     "ru": "центр",
     "uk": "центр",
-    "ja": "中心"
+    "ja": "центр"
   },
   "code.arg.loc_snap.1.hint": {
     "en": "center or corner.",
@@ -11730,10 +11766,10 @@
     "ja": "モード"
   },
   "code.arg.loc_snap.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.loc_snap.2.hint": {
     "en": "Results variable.",
@@ -11748,10 +11784,10 @@
     "ja": "どこ"
   },
   "code.arg.loc_turn.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.loc_turn.0.hint": {
     "en": "Where we stand.",
@@ -11766,10 +11802,10 @@
     "ja": "どこ"
   },
   "code.arg.loc_turn.1.example": {
-    "en": "3.65.4",
+    "en": "3,65,4",
     "ru": "3,65,4",
     "uk": "3,65,4",
-    "ja": "3.65.4"
+    "ja": "3,65,4"
   },
   "code.arg.loc_turn.1.hint": {
     "en": "Where to look.",
@@ -11784,10 +11820,10 @@
     "ja": "どこ"
   },
   "code.arg.loc_turn.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.loc_turn.2.hint": {
     "en": "Results variable.",
@@ -11802,10 +11838,10 @@
     "ja": "どこ"
   },
   "code.arg.look_at.0.example": {
-    "en": "0.80.0",
+    "en": "0,80,0",
     "ru": "0,80,0",
     "uk": "0,80,0",
-    "ja": "0.80.0"
+    "ja": "0,80,0"
   },
   "code.arg.look_at.0.hint": {
     "en": "x,y,z.",
@@ -11822,8 +11858,8 @@
   "code.arg.mark.0.example": {
     "en": "a",
     "ru": "a",
-    "uk": "а",
-    "ja": "ある"
+    "uk": "a",
+    "ja": "a"
   },
   "code.arg.mark.0.hint": {
     "en": "Player's seat mark. A and b are convenient for filling.",
@@ -11862,10 +11898,10 @@
     "ja": "見出し"
   },
   "code.arg.menu_open.0.example": {
-    "en": "Shop",
+    "en": "Лавка",
     "ru": "Лавка",
     "uk": "Лавка",
-    "ja": "店"
+    "ja": "Лавка"
   },
   "code.arg.menu_open.0.hint": {
     "en": "Text over the window.",
@@ -11880,10 +11916,10 @@
     "ja": "見出し"
   },
   "code.arg.menu_open.1.example": {
-    "en": "chest 3",
+    "en": "сундук 3",
     "ru": "сундук 3",
     "uk": "сундук 3",
-    "ja": "胸3"
+    "ja": "сундук 3"
   },
   "code.arg.menu_open.1.hint": {
     "en": "Chest, hopper, dispenser, furnace, or anvil.",
@@ -12024,10 +12060,10 @@
     "ja": "スロット"
   },
   "code.arg.menu_read.1.example": {
-    "en": "button",
+    "en": "кнопка",
     "ru": "кнопка",
-    "uk": "Кнопка",
-    "ja": "ボタン"
+    "uk": "кнопка",
+    "ja": "кнопка"
   },
   "code.arg.menu_read.1.hint": {
     "en": "Variable.",
@@ -12072,10 +12108,10 @@
     "ja": "アイテム"
   },
   "code.arg.menu_title.0.example": {
-    "en": "Shop",
+    "en": "Лавка",
     "ru": "Лавка",
     "uk": "Лавка",
-    "ja": "店"
+    "ja": "Лавка"
   },
   "code.arg.menu_title.0.hint": {
     "en": "New headline.",
@@ -12090,10 +12126,10 @@
     "ja": "文章"
   },
   "code.arg.menu_world.0.example": {
-    "en": "0.80.0",
+    "en": "0,80,0",
     "ru": "0,80,0",
     "uk": "0,80,0",
-    "ja": "0.80.0"
+    "ja": "0,80,0"
   },
   "code.arg.menu_world.0.hint": {
     "en": "x,y,z.",
@@ -12108,10 +12144,10 @@
     "ja": "ドット"
   },
   "code.arg.message.0.example": {
-    "en": "Hey, %player%!",
+    "en": "Привет, %player%!",
     "ru": "Привет, %player%!",
-    "uk": "Привіт, %player%!",
-    "ja": "こんにちは、%player%!"
+    "uk": "Привет, %player%!",
+    "ja": "Привет, %player%!"
   },
   "code.arg.message.0.hint": {
     "en": "First line in the chat. Empty lines are skipped.",
@@ -12162,7 +12198,7 @@
     "ja": "4行目"
   },
   "code.arg.mob_damage.0.example": {
-    "en": "4.",
+    "en": "4",
     "ru": "4",
     "uk": "4",
     "ja": "4"
@@ -12210,10 +12246,10 @@
     "ja": "殺人者"
   },
   "code.arg.mob_drop.0.example": {
-    "en": "helmet",
+    "en": "шлем",
     "ru": "шлем",
-    "uk": "шолом",
-    "ja": "ヘルメット"
+    "uk": "шлем",
+    "ja": "шлем"
   },
   "code.arg.mob_drop.0.hint": {
     "en": "helmet, breastplate, knife, shoe or hand.",
@@ -12228,7 +12264,7 @@
     "ja": "一部"
   },
   "code.arg.mob_drop.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -12246,7 +12282,7 @@
     "ja": "チャンス"
   },
   "code.arg.mob_health.0.example": {
-    "en": "20.",
+    "en": "20",
     "ru": "20",
     "uk": "20",
     "ja": "20"
@@ -12276,10 +12312,10 @@
     "ja": "生き物"
   },
   "code.arg.mob_move.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.mob_move.0.hint": {
     "en": "Where to go: x,y,z.",
@@ -12294,7 +12330,7 @@
     "ja": "ドット"
   },
   "code.arg.mob_move.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -12312,10 +12348,10 @@
     "ja": "スピード"
   },
   "code.arg.mob_quiet.0.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.mob_quiet.0.hint": {
     "en": "Yes or no.",
@@ -12342,7 +12378,7 @@
     "ja": "発射体"
   },
   "code.arg.mob_size.0.example": {
-    "en": "2.",
+    "en": "2",
     "ru": "2",
     "uk": "2",
     "ja": "2"
@@ -12402,10 +12438,10 @@
     "ja": "ブロック"
   },
   "code.arg.named.0.example": {
-    "en": "Steve Steve.",
+    "en": "Steve",
     "ru": "Steve",
     "uk": "Steve",
-    "ja": "スティーブ"
+    "ja": "Steve"
   },
   "code.arg.named.0.hint": {
     "en": "Player's exact name.",
@@ -12420,9 +12456,9 @@
     "ja": "ニック"
   },
   "code.arg.noise_perlin.0.example": {
-    "en": "0. 2.",
+    "en": "0.2",
     "ru": "0.2",
-    "uk": "0,2",
+    "uk": "0.2",
     "ja": "0.2"
   },
   "code.arg.noise_perlin.0.hint": {
@@ -12438,9 +12474,9 @@
     "ja": "×"
   },
   "code.arg.noise_perlin.1.example": {
-    "en": "0. 4.",
+    "en": "0.4",
     "ru": "0.4",
-    "uk": "0,4",
+    "uk": "0.4",
     "ja": "0.4"
   },
   "code.arg.noise_perlin.1.hint": {
@@ -12456,9 +12492,9 @@
     "ja": "Y"
   },
   "code.arg.noise_perlin.2.example": {
-    "en": "0. 6",
+    "en": "0.6",
     "ru": "0.6",
-    "uk": "0,6",
+    "uk": "0.6",
     "ja": "0.6"
   },
   "code.arg.noise_perlin.2.hint": {
@@ -12474,10 +12510,10 @@
     "ja": "Z"
   },
   "code.arg.noise_perlin.3.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.noise_perlin.3.hint": {
     "en": "Results variable.",
@@ -12492,9 +12528,9 @@
     "ja": "どこ"
   },
   "code.arg.noise_simplex.0.example": {
-    "en": "0. 2.",
+    "en": "0.2",
     "ru": "0.2",
-    "uk": "0,2",
+    "uk": "0.2",
     "ja": "0.2"
   },
   "code.arg.noise_simplex.0.hint": {
@@ -12510,9 +12546,9 @@
     "ja": "×"
   },
   "code.arg.noise_simplex.1.example": {
-    "en": "0. 4.",
+    "en": "0.4",
     "ru": "0.4",
-    "uk": "0,4",
+    "uk": "0.4",
     "ja": "0.4"
   },
   "code.arg.noise_simplex.1.hint": {
@@ -12528,9 +12564,9 @@
     "ja": "Y"
   },
   "code.arg.noise_simplex.2.example": {
-    "en": "0. 6",
+    "en": "0.6",
     "ru": "0.6",
-    "uk": "0,6",
+    "uk": "0.6",
     "ja": "0.6"
   },
   "code.arg.noise_simplex.2.hint": {
@@ -12546,10 +12582,10 @@
     "ja": "Z"
   },
   "code.arg.noise_simplex.3.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.noise_simplex.3.hint": {
     "en": "Results variable.",
@@ -12564,9 +12600,9 @@
     "ja": "どこ"
   },
   "code.arg.noise_voronoi.0.example": {
-    "en": "0. 2.",
+    "en": "0.2",
     "ru": "0.2",
-    "uk": "0,2",
+    "uk": "0.2",
     "ja": "0.2"
   },
   "code.arg.noise_voronoi.0.hint": {
@@ -12582,9 +12618,9 @@
     "ja": "×"
   },
   "code.arg.noise_voronoi.1.example": {
-    "en": "0. 4.",
+    "en": "0.4",
     "ru": "0.4",
-    "uk": "0,4",
+    "uk": "0.4",
     "ja": "0.4"
   },
   "code.arg.noise_voronoi.1.hint": {
@@ -12600,9 +12636,9 @@
     "ja": "Y"
   },
   "code.arg.noise_voronoi.2.example": {
-    "en": "0. 6",
+    "en": "0.6",
     "ru": "0.6",
-    "uk": "0,6",
+    "uk": "0.6",
     "ja": "0.6"
   },
   "code.arg.noise_voronoi.2.hint": {
@@ -12618,10 +12654,10 @@
     "ja": "Z"
   },
   "code.arg.noise_voronoi.3.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.noise_voronoi.3.hint": {
     "en": "Results variable.",
@@ -12636,10 +12672,10 @@
     "ja": "どこ"
   },
   "code.arg.note_set.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.note_set.0.hint": {
     "en": "x,y,z.",
@@ -12672,7 +12708,7 @@
     "ja": "道具"
   },
   "code.arg.note_set.2.example": {
-    "en": "12.",
+    "en": "12",
     "ru": "12",
     "uk": "12",
     "ja": "12"
@@ -12690,10 +12726,10 @@
     "ja": "注記"
   },
   "code.arg.num_abs.0.example": {
-    "en": "module",
+    "en": "модуль",
     "ru": "модуль",
-    "uk": "додаток",
-    "ja": "モジュール"
+    "uk": "модуль",
+    "ja": "модуль"
   },
   "code.arg.num_abs.0.hint": {
     "en": "Results variable.",
@@ -12710,7 +12746,7 @@
   "code.arg.num_abs.1.example": {
     "en": "-4",
     "ru": "-4",
-    "uk": "- 4",
+    "uk": "-4",
     "ja": "-4"
   },
   "code.arg.num_abs.1.hint": {
@@ -12726,10 +12762,10 @@
     "ja": "番号"
   },
   "code.arg.num_add.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.num_add.0.hint": {
     "en": "Where to go.",
@@ -12744,7 +12780,7 @@
     "ja": "変数"
   },
   "code.arg.num_add.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -12762,7 +12798,7 @@
     "ja": "番号"
   },
   "code.arg.num_cos.0.example": {
-    "en": "4.",
+    "en": "4",
     "ru": "4",
     "uk": "4",
     "ja": "4"
@@ -12780,10 +12816,10 @@
     "ja": "番号"
   },
   "code.arg.num_cos.1.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.num_cos.1.hint": {
     "en": "Results variable.",
@@ -12798,10 +12834,10 @@
     "ja": "どこ"
   },
   "code.arg.num_div.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.num_div.0.hint": {
     "en": "What to divide.",
@@ -12816,7 +12852,7 @@
     "ja": "変数"
   },
   "code.arg.num_div.1.example": {
-    "en": "2.",
+    "en": "2",
     "ru": "2",
     "uk": "2",
     "ja": "2"
@@ -12834,7 +12870,7 @@
     "ja": "番号"
   },
   "code.arg.num_exp.0.example": {
-    "en": "4.",
+    "en": "4",
     "ru": "4",
     "uk": "4",
     "ja": "4"
@@ -12852,10 +12888,10 @@
     "ja": "番号"
   },
   "code.arg.num_exp.1.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.num_exp.1.hint": {
     "en": "Results variable.",
@@ -12870,7 +12906,7 @@
     "ja": "どこ"
   },
   "code.arg.num_log.0.example": {
-    "en": "4.",
+    "en": "4",
     "ru": "4",
     "uk": "4",
     "ja": "4"
@@ -12888,10 +12924,10 @@
     "ja": "番号"
   },
   "code.arg.num_log.1.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.num_log.1.hint": {
     "en": "Results variable.",
@@ -12906,7 +12942,7 @@
     "ja": "どこ"
   },
   "code.arg.num_max.0.example": {
-    "en": "2.",
+    "en": "2",
     "ru": "2",
     "uk": "2",
     "ja": "2"
@@ -12942,10 +12978,10 @@
     "ja": "2番"
   },
   "code.arg.num_max.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.num_max.2.hint": {
     "en": "Results variable.",
@@ -12960,7 +12996,7 @@
     "ja": "どこ"
   },
   "code.arg.num_min.0.example": {
-    "en": "2.",
+    "en": "2",
     "ru": "2",
     "uk": "2",
     "ja": "2"
@@ -12996,10 +13032,10 @@
     "ja": "2番"
   },
   "code.arg.num_min.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.num_min.2.hint": {
     "en": "Results variable.",
@@ -13014,10 +13050,10 @@
     "ja": "どこ"
   },
   "code.arg.num_mod.0.example": {
-    "en": "remainder",
+    "en": "остаток",
     "ru": "остаток",
-    "uk": "Залишок",
-    "ja": "残り"
+    "uk": "остаток",
+    "ja": "остаток"
   },
   "code.arg.num_mod.0.hint": {
     "en": "Results variable.",
@@ -13032,7 +13068,7 @@
     "ja": "どこ"
   },
   "code.arg.num_mod.1.example": {
-    "en": "10.",
+    "en": "10",
     "ru": "10",
     "uk": "10",
     "ja": "10"
@@ -13068,10 +13104,10 @@
     "ja": "ディバイダー"
   },
   "code.arg.num_mul.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.num_mul.0.hint": {
     "en": "What to multiply.",
@@ -13086,7 +13122,7 @@
     "ja": "変数"
   },
   "code.arg.num_mul.1.example": {
-    "en": "2.",
+    "en": "2",
     "ru": "2",
     "uk": "2",
     "ja": "2"
@@ -13104,7 +13140,7 @@
     "ja": "番号"
   },
   "code.arg.num_pow.0.example": {
-    "en": "2.",
+    "en": "2",
     "ru": "2",
     "uk": "2",
     "ja": "2"
@@ -13140,10 +13176,10 @@
     "ja": "2番"
   },
   "code.arg.num_pow.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.num_pow.2.hint": {
     "en": "Results variable.",
@@ -13158,10 +13194,10 @@
     "ja": "どこ"
   },
   "code.arg.num_random.0.example": {
-    "en": "cube",
+    "en": "кубик",
     "ru": "кубик",
     "uk": "кубик",
-    "ja": "立方体"
+    "ja": "кубик"
   },
   "code.arg.num_random.0.hint": {
     "en": "Variable for outcome.",
@@ -13176,7 +13212,7 @@
     "ja": "どこ"
   },
   "code.arg.num_random.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -13212,10 +13248,10 @@
     "ja": "に"
   },
   "code.arg.num_round.0.example": {
-    "en": "whole",
+    "en": "целое",
     "ru": "целое",
-    "uk": "ціле",
-    "ja": "全体"
+    "uk": "целое",
+    "ja": "целое"
   },
   "code.arg.num_round.0.hint": {
     "en": "Results variable.",
@@ -13230,7 +13266,7 @@
     "ja": "どこ"
   },
   "code.arg.num_round.1.example": {
-    "en": "1. 6",
+    "en": "1.6",
     "ru": "1.6",
     "uk": "1.6",
     "ja": "1.6"
@@ -13248,7 +13284,7 @@
     "ja": "番号"
   },
   "code.arg.num_round_to.0.example": {
-    "en": "1. 26.",
+    "en": "1.26",
     "ru": "1.26",
     "uk": "1.26",
     "ja": "1.26"
@@ -13266,7 +13302,7 @@
     "ja": "番号"
   },
   "code.arg.num_round_to.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -13284,10 +13320,10 @@
     "ja": "標識"
   },
   "code.arg.num_round_to.2.example": {
-    "en": "round-round",
+    "en": "round",
     "ru": "round",
     "uk": "round",
-    "ja": "ラウンド"
+    "ja": "round"
   },
   "code.arg.num_round_to.2.hint": {
     "en": "round, floor or ceil.",
@@ -13302,10 +13338,10 @@
     "ja": "モード"
   },
   "code.arg.num_round_to.3.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.num_round_to.3.hint": {
     "en": "Results variable.",
@@ -13320,10 +13356,10 @@
     "ja": "どこ"
   },
   "code.arg.num_set.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.num_set.0.hint": {
     "en": "Where to put it.",
@@ -13356,7 +13392,7 @@
     "ja": "番号"
   },
   "code.arg.num_sin.0.example": {
-    "en": "4.",
+    "en": "4",
     "ru": "4",
     "uk": "4",
     "ja": "4"
@@ -13374,10 +13410,10 @@
     "ja": "番号"
   },
   "code.arg.num_sin.1.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.num_sin.1.hint": {
     "en": "Results variable.",
@@ -13392,7 +13428,7 @@
     "ja": "どこ"
   },
   "code.arg.num_sqrt.0.example": {
-    "en": "4.",
+    "en": "4",
     "ru": "4",
     "uk": "4",
     "ja": "4"
@@ -13410,10 +13446,10 @@
     "ja": "番号"
   },
   "code.arg.num_sqrt.1.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.num_sqrt.1.hint": {
     "en": "Results variable.",
@@ -13428,10 +13464,10 @@
     "ja": "どこ"
   },
   "code.arg.num_sub.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.num_sub.0.hint": {
     "en": "Where to subtract.",
@@ -13446,7 +13482,7 @@
     "ja": "変数"
   },
   "code.arg.num_sub.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -13464,7 +13500,7 @@
     "ja": "番号"
   },
   "code.arg.num_tan.0.example": {
-    "en": "4.",
+    "en": "4",
     "ru": "4",
     "uk": "4",
     "ja": "4"
@@ -13482,10 +13518,10 @@
     "ja": "番号"
   },
   "code.arg.num_tan.1.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.num_tan.1.hint": {
     "en": "Results variable.",
@@ -13500,7 +13536,7 @@
     "ja": "どこ"
   },
   "code.arg.online_at_least.0.example": {
-    "en": "2.",
+    "en": "2",
     "ru": "2",
     "uk": "2",
     "ja": "2"
@@ -13518,10 +13554,10 @@
     "ja": "選手"
   },
   "code.arg.open_book.0.example": {
-    "en": "Note",
+    "en": "Записка",
     "ru": "Записка",
     "uk": "Записка",
-    "ja": "注記"
+    "ja": "Записка"
   },
   "code.arg.open_book.0.hint": {
     "en": "Headline.",
@@ -13536,10 +13572,10 @@
     "ja": "名前"
   },
   "code.arg.open_book.1.example": {
-    "en": "First |Second",
+    "en": "Первая|Вторая",
     "ru": "Первая|Вторая",
-    "uk": "Перша ◆Вторна",
-    "ja": "最初|二番目"
+    "uk": "Первая|Вторая",
+    "ja": "Первая|Вторая"
   },
   "code.arg.open_book.1.hint": {
     "en": "Text, | is a new page.",
@@ -13566,7 +13602,7 @@
     "ja": "リンク"
   },
   "code.arg.oxygen.0.example": {
-    "en": "300.",
+    "en": "300",
     "ru": "300",
     "uk": "300",
     "ja": "300"
@@ -13614,10 +13650,10 @@
     "ja": "ハッシュ"
   },
   "code.arg.pack_set.2.example": {
-    "en": "Puck of the world",
+    "en": "Пак этого мира",
     "ru": "Пак этого мира",
-    "uk": "Пак цього світу",
-    "ja": "この世界のパック"
+    "uk": "Пак этого мира",
+    "ja": "Пак этого мира"
   },
   "code.arg.pack_set.2.hint": {
     "en": "What the player will see. Up to 256 characters.",
@@ -13632,10 +13668,10 @@
     "ja": "文章"
   },
   "code.arg.pack_set.3.example": {
-    "en": "no",
+    "en": "нет",
     "ru": "нет",
-    "uk": "немає",
-    "ja": "いいえ"
+    "uk": "нет",
+    "ja": "нет"
   },
   "code.arg.pack_set.3.hint": {
     "en": "Yes, the refusal will throw from the server.",
@@ -13650,10 +13686,10 @@
     "ja": "必然的に"
   },
   "code.arg.pack_set.4.example": {
-    "en": "replace",
+    "en": "заменить",
     "ru": "заменить",
-    "uk": "Замінити",
-    "ja": "交換する"
+    "uk": "заменить",
+    "ja": "заменить"
   },
   "code.arg.pack_set.4.hint": {
     "en": "Replace, add or remove.",
@@ -13668,10 +13704,10 @@
     "ja": "モード"
   },
   "code.arg.pack_set.5.example": {
-    "en": "world",
+    "en": "мир",
     "ru": "мир",
-    "uk": "світ",
-    "ja": "世界"
+    "uk": "мир",
+    "ja": "мир"
   },
   "code.arg.pack_set.5.hint": {
     "en": "A word to remove this particular pack later.",
@@ -13716,7 +13752,7 @@
     "ja": "効果"
   },
   "code.arg.particle.1.example": {
-    "en": "20.",
+    "en": "20",
     "ru": "20",
     "uk": "20",
     "ja": "20"
@@ -13734,9 +13770,9 @@
     "ja": "幾つか"
   },
   "code.arg.particle.2.example": {
-    "en": "0. 3",
+    "en": "0.3",
     "ru": "0.3",
-    "uk": "0,3",
+    "uk": "0.3",
     "ja": "0.3"
   },
   "code.arg.particle.2.hint": {
@@ -13788,10 +13824,10 @@
     "ja": "粒子"
   },
   "code.arg.particle_circle.1.example": {
-    "en": "0.80.0",
+    "en": "0,80,0",
     "ru": "0,80,0",
     "uk": "0,80,0",
-    "ja": "0.80.0"
+    "ja": "0,80,0"
   },
   "code.arg.particle_circle.1.hint": {
     "en": "Center x,y,z.",
@@ -13842,10 +13878,10 @@
     "ja": "粒子"
   },
   "code.arg.particle_cube.1.example": {
-    "en": "0.80.0",
+    "en": "0,80,0",
     "ru": "0,80,0",
     "uk": "0,80,0",
-    "ja": "0.80.0"
+    "ja": "0,80,0"
   },
   "code.arg.particle_cube.1.hint": {
     "en": "Corner x,y,z.",
@@ -13878,10 +13914,10 @@
     "ja": "サイズ"
   },
   "code.arg.particle_cube.3.example": {
-    "en": "frame",
+    "en": "каркас",
     "ru": "каркас",
-    "uk": "рамка",
-    "ja": "フレーム"
+    "uk": "каркас",
+    "ja": "каркас"
   },
   "code.arg.particle_cube.3.hint": {
     "en": "Flooded, hollow or framed.",
@@ -13914,10 +13950,10 @@
     "ja": "粒子"
   },
   "code.arg.particle_line.1.example": {
-    "en": "0.80.0",
+    "en": "0,80,0",
     "ru": "0,80,0",
     "uk": "0,80,0",
-    "ja": "0.80.0"
+    "ja": "0,80,0"
   },
   "code.arg.particle_line.1.hint": {
     "en": "Beginning x,y,z.",
@@ -13932,10 +13968,10 @@
     "ja": "から"
   },
   "code.arg.particle_line.2.example": {
-    "en": "5.80.0",
+    "en": "5,80,0",
     "ru": "5,80,0",
     "uk": "5,80,0",
-    "ja": "5.80.0"
+    "ja": "5,80,0"
   },
   "code.arg.particle_line.2.hint": {
     "en": "End x,y,z.",
@@ -13968,10 +14004,10 @@
     "ja": "粒子"
   },
   "code.arg.particle_ray.1.example": {
-    "en": "0.80.0",
+    "en": "0,80,0",
     "ru": "0,80,0",
     "uk": "0,80,0",
-    "ja": "0.80.0"
+    "ja": "0,80,0"
   },
   "code.arg.particle_ray.1.hint": {
     "en": "Beginning x,y,z.",
@@ -14004,7 +14040,7 @@
     "ja": "dX"
   },
   "code.arg.particle_ray.3.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -14076,10 +14112,10 @@
     "ja": "粒子"
   },
   "code.arg.particle_sphere.1.example": {
-    "en": "0.80.0",
+    "en": "0,80,0",
     "ru": "0,80,0",
     "uk": "0,80,0",
-    "ja": "0.80.0"
+    "ja": "0,80,0"
   },
   "code.arg.particle_sphere.1.hint": {
     "en": "Center x,y,z.",
@@ -14190,7 +14226,7 @@
     "ja": "音"
   },
   "code.arg.play_sound.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -14208,7 +14244,7 @@
     "ja": "音量"
   },
   "code.arg.play_sound.2.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -14226,7 +14262,7 @@
     "ja": "トーン"
   },
   "code.arg.player_action.ignite.0.example": {
-    "en": "40.",
+    "en": "40",
     "ru": "40",
     "uk": "40",
     "ja": "40"
@@ -14262,7 +14298,7 @@
     "ja": "横向き"
   },
   "code.arg.player_action.velocity.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -14370,7 +14406,7 @@
     "ja": "落とす"
   },
   "code.arg.pvp_tune.1.example": {
-    "en": "20.",
+    "en": "20",
     "ru": "20",
     "uk": "20",
     "ja": "20"
@@ -14388,10 +14424,10 @@
     "ja": "遅れ"
   },
   "code.arg.pvp_tune.2.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.pvp_tune.2.hint": {
     "en": "No. Remove the Crete in the Fall.",
@@ -14504,7 +14540,7 @@
   "code.arg.random_item.0.example": {
     "en": "DIAMOND|APPLE",
     "ru": "DIAMOND|APPLE",
-    "uk": "DIAMOND__APPLE",
+    "uk": "DIAMOND|APPLE",
     "ja": "DIAMOND|APPLE"
   },
   "code.arg.random_item.0.hint": {
@@ -14520,7 +14556,7 @@
     "ja": "リスト"
   },
   "code.arg.raycast.0.example": {
-    "en": "32.",
+    "en": "32",
     "ru": "32",
     "uk": "32",
     "ja": "32"
@@ -14616,10 +14652,10 @@
     "ja": "一度"
   },
   "code.arg.repeat_while.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.repeat_while.0.hint": {
     "en": "To check every lap.",
@@ -14634,9 +14670,9 @@
     "ja": "変数"
   },
   "code.arg.repeat_while.1.example": {
-    "en": "<<",
+    "en": "<",
     "ru": "<",
-    "uk": "& <",
+    "uk": "<",
     "ja": "<"
   },
   "code.arg.repeat_while.1.hint": {
@@ -14652,7 +14688,7 @@
     "ja": "サイン"
   },
   "code.arg.repeat_while.2.example": {
-    "en": "10.",
+    "en": "10",
     "ru": "10",
     "uk": "10",
     "ja": "10"
@@ -14682,7 +14718,7 @@
     "ja": "原因"
   },
   "code.arg.return.0.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -14718,10 +14754,10 @@
     "ja": "アイテム"
   },
   "code.arg.rule_set.0.example": {
-    "en": "fire",
+    "en": "огонь",
     "ru": "огонь",
-    "uk": "вогонь",
-    "ja": "火"
+    "uk": "огонь",
+    "ja": "огонь"
   },
   "code.arg.rule_set.0.hint": {
     "en": "Name's the rule.",
@@ -14736,10 +14772,10 @@
     "ja": "ルール"
   },
   "code.arg.rule_set.1.example": {
-    "en": "no",
+    "en": "нет",
     "ru": "нет",
-    "uk": "немає",
-    "ja": "いいえ"
+    "uk": "нет",
+    "ja": "нет"
   },
   "code.arg.rule_set.1.hint": {
     "en": "Yeah, no, or a number for ticks.",
@@ -14754,7 +14790,7 @@
     "ja": "意味"
   },
   "code.arg.safe_blast.0.example": {
-    "en": "2.",
+    "en": "2",
     "ru": "2",
     "uk": "2",
     "ja": "2"
@@ -14784,7 +14820,7 @@
     "ja": "ドット"
   },
   "code.arg.saturation.0.example": {
-    "en": "20.",
+    "en": "20",
     "ru": "20",
     "uk": "20",
     "ja": "20"
@@ -14802,10 +14838,10 @@
     "ja": "満腹感"
   },
   "code.arg.scoreboard.0.example": {
-    "en": "Points.",
+    "en": "Очки",
     "ru": "Очки",
-    "uk": "Рахунок",
-    "ja": "眼鏡"
+    "uk": "Очки",
+    "ja": "Очки"
   },
   "code.arg.scoreboard.0.hint": {
     "en": "Text on the left.",
@@ -14820,7 +14856,7 @@
     "ja": "ライン"
   },
   "code.arg.scoreboard.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -14838,10 +14874,10 @@
     "ja": "番号"
   },
   "code.arg.scoreboard.2.example": {
-    "en": "Account.",
+    "en": "Счёт",
     "ru": "Счёт",
-    "uk": "Рахунок",
-    "ja": "チェック"
+    "uk": "Счёт",
+    "ja": "Счёт"
   },
   "code.arg.scoreboard.2.hint": {
     "en": "Board header on the right. Empty is \"Account.\"",
@@ -14856,10 +14892,10 @@
     "ja": "名前"
   },
   "code.arg.select_add_if.0.example": {
-    "en": "health below",
+    "en": "health_below",
     "ru": "health_below",
     "uk": "health_below",
-    "ja": "健康_下"
+    "ja": "health_below"
   },
   "code.arg.select_add_if.0.hint": {
     "en": "Name of check. !health below means \"not.\"",
@@ -14874,7 +14910,7 @@
     "ja": "状態"
   },
   "code.arg.select_add_if.1.example": {
-    "en": "10.",
+    "en": "10",
     "ru": "10",
     "uk": "10",
     "ja": "10"
@@ -14892,10 +14928,10 @@
     "ja": "口論"
   },
   "code.arg.select_entities_if.0.example": {
-    "en": "health below",
+    "en": "health_below",
     "ru": "health_below",
     "uk": "health_below",
-    "ja": "健康_下"
+    "ja": "health_below"
   },
   "code.arg.select_entities_if.0.hint": {
     "en": "Name of check. !health below means \"not.\"",
@@ -14910,7 +14946,7 @@
     "ja": "状態"
   },
   "code.arg.select_entities_if.1.example": {
-    "en": "10.",
+    "en": "10",
     "ru": "10",
     "uk": "10",
     "ja": "10"
@@ -14928,10 +14964,10 @@
     "ja": "口論"
   },
   "code.arg.select_filter.0.example": {
-    "en": "health below",
+    "en": "health_below",
     "ru": "health_below",
     "uk": "health_below",
-    "ja": "健康_下"
+    "ja": "health_below"
   },
   "code.arg.select_filter.0.hint": {
     "en": "Name of check. !health below means \"not.\"",
@@ -14946,7 +14982,7 @@
     "ja": "状態"
   },
   "code.arg.select_filter.1.example": {
-    "en": "10.",
+    "en": "10",
     "ru": "10",
     "uk": "10",
     "ja": "10"
@@ -14964,7 +15000,7 @@
     "ja": "口論"
   },
   "code.arg.select_look.0.example": {
-    "en": "8.",
+    "en": "8",
     "ru": "8",
     "uk": "8",
     "ja": "8"
@@ -14982,10 +15018,10 @@
     "ja": "範囲"
   },
   "code.arg.select_name.0.example": {
-    "en": "Steve Steve.",
+    "en": "Steve",
     "ru": "Steve",
     "uk": "Steve",
-    "ja": "スティーブ"
+    "ja": "Steve"
   },
   "code.arg.select_name.0.hint": {
     "en": "The exact name of the player or creature.",
@@ -15012,7 +15048,7 @@
     "ja": "ドット"
   },
   "code.arg.select_near.1.example": {
-    "en": "8.",
+    "en": "8",
     "ru": "8",
     "uk": "8",
     "ja": "8"
@@ -15030,10 +15066,10 @@
     "ja": "半径"
   },
   "code.arg.select_near.2.example": {
-    "en": "no",
+    "en": "нет",
     "ru": "нет",
-    "uk": "немає",
-    "ja": "いいえ"
+    "uk": "нет",
+    "ja": "нет"
   },
   "code.arg.select_near.2.hint": {
     "en": "Only X and Z.",
@@ -15048,10 +15084,10 @@
     "ja": "高さなし"
   },
   "code.arg.select_near.3.example": {
-    "en": "near",
+    "en": "ближние",
     "ru": "ближние",
-    "uk": "ближній",
-    "ja": "隣人"
+    "uk": "ближние",
+    "ja": "ближние"
   },
   "code.arg.select_near.3.hint": {
     "en": "Near or far.",
@@ -15078,10 +15114,10 @@
     "ja": "限界"
   },
   "code.arg.select_players_if.0.example": {
-    "en": "health below",
+    "en": "health_below",
     "ru": "health_below",
     "uk": "health_below",
-    "ja": "健康_下"
+    "ja": "health_below"
   },
   "code.arg.select_players_if.0.hint": {
     "en": "Name of check. !health below means \"not.\"",
@@ -15096,7 +15132,7 @@
     "ja": "状態"
   },
   "code.arg.select_players_if.1.example": {
-    "en": "10.",
+    "en": "10",
     "ru": "10",
     "uk": "10",
     "ja": "10"
@@ -15114,7 +15150,7 @@
     "ja": "口論"
   },
   "code.arg.select_radius.0.example": {
-    "en": "8.",
+    "en": "8",
     "ru": "8",
     "uk": "8",
     "ja": "8"
@@ -15132,7 +15168,7 @@
     "ja": "半径"
   },
   "code.arg.select_some.0.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -15162,10 +15198,10 @@
     "ja": "UUID"
   },
   "code.arg.set_add.0.example": {
-    "en": "guest",
+    "en": "гости",
     "ru": "гости",
-    "uk": "гості",
-    "ja": "ゲスト"
+    "uk": "гости",
+    "ja": "гости"
   },
   "code.arg.set_add.0.hint": {
     "en": "Name.",
@@ -15180,10 +15216,10 @@
     "ja": "多くの"
   },
   "code.arg.set_add.1.example": {
-    "en": "Steve Steve.",
+    "en": "Steve",
     "ru": "Steve",
     "uk": "Steve",
-    "ja": "スティーブ"
+    "ja": "Steve"
   },
   "code.arg.set_add.1.hint": {
     "en": "Meaning.",
@@ -15198,10 +15234,10 @@
     "ja": "要素"
   },
   "code.arg.set_baby.0.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.set_baby.0.hint": {
     "en": "Left-click to toggle.",
@@ -15234,10 +15270,10 @@
     "ja": "ブロック"
   },
   "code.arg.set_block.1.example": {
-    "en": "%loc_x%, %loc_y%, %loc_z%",
+    "en": "%loc_x%,%loc_y%,%loc_z%",
     "ru": "%loc_x%,%loc_y%,%loc_z%",
     "uk": "%loc_x%,%loc_y%,%loc_z%",
-    "ja": "%loc_x%、%loc_y%、%loc_z%"
+    "ja": "%loc_x%,%loc_y%,%loc_z%"
   },
   "code.arg.set_block.1.hint": {
     "en": "x,y,z.",
@@ -15282,10 +15318,10 @@
     "ja": "側"
   },
   "code.arg.set_create.0.example": {
-    "en": "guest",
+    "en": "гости",
     "ru": "гости",
-    "uk": "гості",
-    "ja": "ゲスト"
+    "uk": "гости",
+    "ja": "гости"
   },
   "code.arg.set_create.0.hint": {
     "en": "Where to put it.",
@@ -15302,7 +15338,7 @@
   "code.arg.set_create.1.example": {
     "en": "a|b",
     "ru": "a|b",
-    "uk": "a >b",
+    "uk": "a|b",
     "ja": "a|b"
   },
   "code.arg.set_create.1.hint": {
@@ -15320,8 +15356,8 @@
   "code.arg.set_diff.0.example": {
     "en": "a",
     "ru": "a",
-    "uk": "а",
-    "ja": "ある"
+    "uk": "a",
+    "ja": "a"
   },
   "code.arg.set_diff.0.hint": {
     "en": "Lots.",
@@ -15336,7 +15372,7 @@
     "ja": "初め"
   },
   "code.arg.set_diff.1.example": {
-    "en": "b.",
+    "en": "b",
     "ru": "b",
     "uk": "b",
     "ja": "b"
@@ -15354,10 +15390,10 @@
     "ja": "2番"
   },
   "code.arg.set_diff.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.set_diff.2.hint": {
     "en": "Where to put it.",
@@ -15408,10 +15444,10 @@
     "ja": "モード"
   },
   "code.arg.set_has.0.example": {
-    "en": "guest",
+    "en": "гости",
     "ru": "гости",
-    "uk": "гості",
-    "ja": "ゲスト"
+    "uk": "гости",
+    "ja": "гости"
   },
   "code.arg.set_has.0.hint": {
     "en": "Name.",
@@ -15426,10 +15462,10 @@
     "ja": "多くの"
   },
   "code.arg.set_has.1.example": {
-    "en": "Steve Steve.",
+    "en": "Steve",
     "ru": "Steve",
     "uk": "Steve",
-    "ja": "スティーブ"
+    "ja": "Steve"
   },
   "code.arg.set_has.1.hint": {
     "en": "Meaning.",
@@ -15446,8 +15482,8 @@
   "code.arg.set_intersect.0.example": {
     "en": "a",
     "ru": "a",
-    "uk": "а",
-    "ja": "ある"
+    "uk": "a",
+    "ja": "a"
   },
   "code.arg.set_intersect.0.hint": {
     "en": "Lots.",
@@ -15462,7 +15498,7 @@
     "ja": "初め"
   },
   "code.arg.set_intersect.1.example": {
-    "en": "b.",
+    "en": "b",
     "ru": "b",
     "uk": "b",
     "ja": "b"
@@ -15480,10 +15516,10 @@
     "ja": "2番"
   },
   "code.arg.set_intersect.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.set_intersect.2.hint": {
     "en": "Where to put it.",
@@ -15498,7 +15534,7 @@
     "ja": "どこ"
   },
   "code.arg.set_level.0.example": {
-    "en": "10.",
+    "en": "10",
     "ru": "10",
     "uk": "10",
     "ja": "10"
@@ -15516,10 +15552,10 @@
     "ja": "レベル"
   },
   "code.arg.set_list.0.example": {
-    "en": "guest",
+    "en": "гости",
     "ru": "гости",
-    "uk": "гості",
-    "ja": "ゲスト"
+    "uk": "гости",
+    "ja": "гости"
   },
   "code.arg.set_list.0.hint": {
     "en": "From where.",
@@ -15534,10 +15570,10 @@
     "ja": "多くの"
   },
   "code.arg.set_list.1.example": {
-    "en": "names",
+    "en": "имена",
     "ru": "имена",
-    "uk": "імена",
-    "ja": "名前"
+    "uk": "имена",
+    "ja": "имена"
   },
   "code.arg.set_list.1.hint": {
     "en": "List.",
@@ -15552,10 +15588,10 @@
     "ja": "どこ"
   },
   "code.arg.set_remove.0.example": {
-    "en": "guest",
+    "en": "гости",
     "ru": "гости",
-    "uk": "гості",
-    "ja": "ゲスト"
+    "uk": "гости",
+    "ja": "гости"
   },
   "code.arg.set_remove.0.hint": {
     "en": "Name.",
@@ -15570,10 +15606,10 @@
     "ja": "多くの"
   },
   "code.arg.set_remove.1.example": {
-    "en": "Steve Steve.",
+    "en": "Steve",
     "ru": "Steve",
     "uk": "Steve",
-    "ja": "スティーブ"
+    "ja": "Steve"
   },
   "code.arg.set_remove.1.hint": {
     "en": "Meaning.",
@@ -15588,10 +15624,10 @@
     "ja": "要素"
   },
   "code.arg.set_size.0.example": {
-    "en": "guest",
+    "en": "гости",
     "ru": "гости",
-    "uk": "гості",
-    "ja": "ゲスト"
+    "uk": "гости",
+    "ja": "гости"
   },
   "code.arg.set_size.0.hint": {
     "en": "From where.",
@@ -15606,10 +15642,10 @@
     "ja": "多くの"
   },
   "code.arg.set_size.1.example": {
-    "en": "how much",
+    "en": "сколько",
     "ru": "сколько",
-    "uk": "кількість",
-    "ja": "幾つか"
+    "uk": "сколько",
+    "ja": "сколько"
   },
   "code.arg.set_size.1.hint": {
     "en": "Where's the number?",
@@ -15642,10 +15678,10 @@
     "ja": "スロット"
   },
   "code.arg.set_slot.1.example": {
-    "en": "diamond",
+    "en": "алмаз",
     "ru": "алмаз",
     "uk": "алмаз",
-    "ja": "ダイヤモンド"
+    "ja": "алмаз"
   },
   "code.arg.set_slot.1.hint": {
     "en": "What to put.",
@@ -15674,8 +15710,8 @@
   "code.arg.set_union.0.example": {
     "en": "a",
     "ru": "a",
-    "uk": "а",
-    "ja": "ある"
+    "uk": "a",
+    "ja": "a"
   },
   "code.arg.set_union.0.hint": {
     "en": "Lots.",
@@ -15690,7 +15726,7 @@
     "ja": "初め"
   },
   "code.arg.set_union.1.example": {
-    "en": "b.",
+    "en": "b",
     "ru": "b",
     "uk": "b",
     "ja": "b"
@@ -15708,10 +15744,10 @@
     "ja": "2番"
   },
   "code.arg.set_union.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.set_union.2.hint": {
     "en": "Where to put it.",
@@ -15744,7 +15780,7 @@
     "ja": "タイプ"
   },
   "code.arg.shift.0.example": {
-    "en": "2.",
+    "en": "2",
     "ru": "2",
     "uk": "2",
     "ja": "2"
@@ -15780,10 +15816,10 @@
     "ja": "武器"
   },
   "code.arg.sign_set.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.sign_set.0.hint": {
     "en": "x,y,z.",
@@ -15798,10 +15834,10 @@
     "ja": "ドット"
   },
   "code.arg.sign_set.1.example": {
-    "en": "Hello?",
+    "en": "Привет|мир",
     "ru": "Привет|мир",
-    "uk": "Привіт!\"",
-    "ja": "こんにちは|世界"
+    "uk": "Привет|мир",
+    "ja": "Привет|мир"
   },
   "code.arg.sign_set.1.hint": {
     "en": "Line |more",
@@ -15834,10 +15870,10 @@
     "ja": "スロット"
   },
   "code.arg.slot_read.1.example": {
-    "en": "hand",
+    "en": "рука",
     "ru": "рука",
     "uk": "рука",
-    "ja": "手"
+    "ja": "рука"
   },
   "code.arg.slot_read.1.hint": {
     "en": "Subject variable.",
@@ -15852,7 +15888,7 @@
     "ja": "どこ"
   },
   "code.arg.slot_write.0.example": {
-    "en": "40.",
+    "en": "40",
     "ru": "40",
     "uk": "40",
     "ja": "40"
@@ -15972,10 +16008,10 @@
     "ja": "選択"
   },
   "code.arg.spawn_dressed.13.example": {
-    "en": "Steve Steve.",
+    "en": "Steve",
     "ru": "Steve",
     "uk": "Steve",
-    "ja": "スティーブ"
+    "ja": "Steve"
   },
   "code.arg.spawn_dressed.13.hint": {
     "en": "Nick for the dummy.",
@@ -16110,10 +16146,10 @@
     "ja": "タイプ"
   },
   "code.arg.spawn_mob.1.example": {
-    "en": "Guard.",
+    "en": "Страж",
     "ru": "Страж",
-    "uk": "Варта",
-    "ja": "ガーディアン"
+    "uk": "Страж",
+    "ja": "Страж"
   },
   "code.arg.spawn_mob.1.hint": {
     "en": "Text overhead. It could be empty.",
@@ -16128,10 +16164,10 @@
     "ja": "名前"
   },
   "code.arg.spawner_set.0.example": {
-    "en": "0.64.0",
+    "en": "0,64,0",
     "ru": "0,64,0",
     "uk": "0,64,0",
-    "ja": "0.64.0"
+    "ja": "0,64,0"
   },
   "code.arg.spawner_set.0.hint": {
     "en": "x,y,z.",
@@ -16164,7 +16200,7 @@
     "ja": "生き物"
   },
   "code.arg.spawner_set.2.example": {
-    "en": "200.",
+    "en": "200",
     "ru": "200",
     "uk": "200",
     "ja": "200"
@@ -16236,10 +16272,10 @@
     "ja": "ブロック"
   },
   "code.arg.start_cycle.0.example": {
-    "en": "mob",
+    "en": "мобы",
     "ru": "мобы",
-    "uk": "моби",
-    "ja": "暴徒"
+    "uk": "мобы",
+    "ja": "мобы"
   },
   "code.arg.start_cycle.0.hint": {
     "en": "What the emerald block is called.",
@@ -16254,10 +16290,10 @@
     "ja": "ループ名"
   },
   "code.arg.stop_cycle.0.example": {
-    "en": "mob",
+    "en": "мобы",
     "ru": "мобы",
-    "uk": "моби",
-    "ja": "暴徒"
+    "uk": "мобы",
+    "ja": "мобы"
   },
   "code.arg.stop_cycle.0.hint": {
     "en": "What a cycle to stop.",
@@ -16284,10 +16320,10 @@
     "ja": "音"
   },
   "code.arg.subtitle.0.example": {
-    "en": "Round 2",
+    "en": "Раунд 2",
     "ru": "Раунд 2",
     "uk": "Раунд 2",
-    "ja": "ラウンド2"
+    "ja": "Раунд 2"
   },
   "code.arg.subtitle.0.hint": {
     "en": "The line under the big titer.",
@@ -16302,7 +16338,7 @@
     "ja": "文章"
   },
   "code.arg.subtitle.1.example": {
-    "en": "4.",
+    "en": "4",
     "ru": "4",
     "uk": "4",
     "ja": "4"
@@ -16320,7 +16356,7 @@
     "ja": "外観"
   },
   "code.arg.subtitle.2.example": {
-    "en": "40.",
+    "en": "40",
     "ru": "40",
     "uk": "40",
     "ja": "40"
@@ -16338,7 +16374,7 @@
     "ja": "所有"
   },
   "code.arg.subtitle.3.example": {
-    "en": "8.",
+    "en": "8",
     "ru": "8",
     "uk": "8",
     "ja": "8"
@@ -16410,7 +16446,7 @@
     "ja": "アイテム"
   },
   "code.arg.take_item.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -16428,10 +16464,10 @@
     "ja": "幾つか"
   },
   "code.arg.teleport.0.example": {
-    "en": "0.80.0",
+    "en": "0,80,0",
     "ru": "0,80,0",
     "uk": "0,80,0",
-    "ja": "0.80.0"
+    "ja": "0,80,0"
   },
   "code.arg.teleport.0.hint": {
     "en": "x,y,z or x,y,z,yaw,pitch.",
@@ -16470,10 +16506,10 @@
     "ja": "インクライン"
   },
   "code.arg.text_contains.0.example": {
-    "en": "message",
+    "en": "сообщение",
     "ru": "сообщение",
-    "uk": "повідомлення",
-    "ja": "メッセージ"
+    "uk": "сообщение",
+    "ja": "сообщение"
   },
   "code.arg.text_contains.0.hint": {
     "en": "Where to look.",
@@ -16488,10 +16524,10 @@
     "ja": "変数"
   },
   "code.arg.text_contains.1.example": {
-    "en": "hello.",
+    "en": "привет",
     "ru": "привет",
-    "uk": "привіт.",
-    "ja": "こんにちは"
+    "uk": "привет",
+    "ja": "привет"
   },
   "code.arg.text_contains.1.hint": {
     "en": "That we should meet.",
@@ -16506,10 +16542,10 @@
     "ja": "ピース"
   },
   "code.arg.text_cut.0.example": {
-    "en": "Hey.",
+    "en": "Привет",
     "ru": "Привет",
-    "uk": "Привіт.",
-    "ja": "こんにちは"
+    "uk": "Привет",
+    "ja": "Привет"
   },
   "code.arg.text_cut.0.hint": {
     "en": "Line.",
@@ -16524,7 +16560,7 @@
     "ja": "文章"
   },
   "code.arg.text_cut.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -16560,10 +16596,10 @@
     "ja": "に"
   },
   "code.arg.text_cut.3.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.text_cut.3.hint": {
     "en": "Results variable.",
@@ -16578,10 +16614,10 @@
     "ja": "どこ"
   },
   "code.arg.text_ends.0.example": {
-    "en": "Hey.",
+    "en": "Привет",
     "ru": "Привет",
-    "uk": "Привіт.",
-    "ja": "こんにちは"
+    "uk": "Привет",
+    "ja": "Привет"
   },
   "code.arg.text_ends.0.hint": {
     "en": "Where to look.",
@@ -16596,10 +16632,10 @@
     "ja": "文章"
   },
   "code.arg.text_ends.1.example": {
-    "en": "wind",
+    "en": "вет",
     "ru": "вет",
-    "uk": "гіт",
-    "ja": "獣医"
+    "uk": "вет",
+    "ja": "вет"
   },
   "code.arg.text_ends.1.hint": {
     "en": "The end.",
@@ -16614,10 +16650,10 @@
     "ja": "ピース"
   },
   "code.arg.text_find.0.example": {
-    "en": "Hey.",
+    "en": "Привет",
     "ru": "Привет",
-    "uk": "Привіт.",
-    "ja": "こんにちは"
+    "uk": "Привет",
+    "ja": "Привет"
   },
   "code.arg.text_find.0.hint": {
     "en": "Where to look.",
@@ -16632,10 +16668,10 @@
     "ja": "文章"
   },
   "code.arg.text_find.1.example": {
-    "en": "wind",
+    "en": "вет",
     "ru": "вет",
-    "uk": "гіт",
-    "ja": "獣医"
+    "uk": "вет",
+    "ja": "вет"
   },
   "code.arg.text_find.1.hint": {
     "en": "What to find.",
@@ -16650,10 +16686,10 @@
     "ja": "ピース"
   },
   "code.arg.text_find.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.text_find.2.hint": {
     "en": "Results variable.",
@@ -16722,10 +16758,10 @@
     "ja": "青"
   },
   "code.arg.text_hex.3.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.text_hex.3.hint": {
     "en": "Results variable.",
@@ -16740,10 +16776,10 @@
     "ja": "どこ"
   },
   "code.arg.text_join.0.example": {
-    "en": "phrase",
+    "en": "фраза",
     "ru": "фраза",
-    "uk": "Фраза",
-    "ja": "フレーズ"
+    "uk": "фраза",
+    "ja": "фраза"
   },
   "code.arg.text_join.0.hint": {
     "en": "Results variable.",
@@ -16758,10 +16794,10 @@
     "ja": "どこ"
   },
   "code.arg.text_join.1.example": {
-    "en": "Hey,",
+    "en": "Привет, ",
     "ru": "Привет, ",
-    "uk": "Привіт,",
-    "ja": "こんにちは、"
+    "uk": "Привет, ",
+    "ja": "Привет, "
   },
   "code.arg.text_join.1.hint": {
     "en": "Start.",
@@ -16794,10 +16830,10 @@
     "ja": "右"
   },
   "code.arg.text_length.0.example": {
-    "en": "hello.",
+    "en": "привет",
     "ru": "привет",
-    "uk": "привіт.",
-    "ja": "こんにちは"
+    "uk": "привет",
+    "ja": "привет"
   },
   "code.arg.text_length.0.hint": {
     "en": "Whose length is it? A variable.",
@@ -16812,10 +16848,10 @@
     "ja": "文章"
   },
   "code.arg.text_length.1.example": {
-    "en": "length",
+    "en": "длина",
     "ru": "длина",
-    "uk": "довжина",
-    "ja": "長さ"
+    "uk": "длина",
+    "ja": "длина"
   },
   "code.arg.text_length.1.hint": {
     "en": "There'll be a number here.",
@@ -16830,10 +16866,10 @@
     "ja": "どこ"
   },
   "code.arg.text_lower.0.example": {
-    "en": "quiet on",
+    "en": "тихо",
     "ru": "тихо",
     "uk": "тихо",
-    "ja": "静かな"
+    "ja": "тихо"
   },
   "code.arg.text_lower.0.hint": {
     "en": "Results variable.",
@@ -16848,10 +16884,10 @@
     "ja": "どこ"
   },
   "code.arg.text_lower.1.example": {
-    "en": "Hello.",
+    "en": "ПРИВЕТ",
     "ru": "ПРИВЕТ",
-    "uk": "ПРИВІТ",
-    "ja": "こんにちは"
+    "uk": "ПРИВЕТ",
+    "ja": "ПРИВЕТ"
   },
   "code.arg.text_lower.1.hint": {
     "en": "The starting line.",
@@ -16866,10 +16902,10 @@
     "ja": "文章"
   },
   "code.arg.text_matches.0.example": {
-    "en": "12",
+    "en": "игрок 12",
     "ru": "игрок 12",
-    "uk": "Гравець 12",
-    "ja": "プレイヤー12"
+    "uk": "игрок 12",
+    "ja": "игрок 12"
   },
   "code.arg.text_matches.0.hint": {
     "en": "Line.",
@@ -16884,7 +16920,7 @@
     "ja": "文章"
   },
   "code.arg.text_matches.1.example": {
-    "en": "\\d +",
+    "en": "\\d+",
     "ru": "\\d+",
     "uk": "\\d+",
     "ja": "\\d+"
@@ -16902,10 +16938,10 @@
     "ja": "サンプル"
   },
   "code.arg.text_regex.0.example": {
-    "en": "12",
+    "en": "игрок 12",
     "ru": "игрок 12",
-    "uk": "Гравець 12",
-    "ja": "プレイヤー12"
+    "uk": "игрок 12",
+    "ja": "игрок 12"
   },
   "code.arg.text_regex.0.hint": {
     "en": "Line.",
@@ -16920,7 +16956,7 @@
     "ja": "文章"
   },
   "code.arg.text_regex.1.example": {
-    "en": "\\d +",
+    "en": "\\d+",
     "ru": "\\d+",
     "uk": "\\d+",
     "ja": "\\d+"
@@ -16938,10 +16974,10 @@
     "ja": "サンプル"
   },
   "code.arg.text_regex.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.text_regex.2.hint": {
     "en": "Results variable.",
@@ -16956,10 +16992,10 @@
     "ja": "どこ"
   },
   "code.arg.text_replace.0.example": {
-    "en": "phrase",
+    "en": "фраза",
     "ru": "фраза",
-    "uk": "Фраза",
-    "ja": "フレーズ"
+    "uk": "фраза",
+    "ja": "фраза"
   },
   "code.arg.text_replace.0.hint": {
     "en": "Results variable.",
@@ -16974,10 +17010,10 @@
     "ja": "どこ"
   },
   "code.arg.text_replace.1.example": {
-    "en": "hello",
+    "en": "привет мир",
     "ru": "привет мир",
-    "uk": "Привіт світ",
-    "ja": "こんにちは世界"
+    "uk": "привет мир",
+    "ja": "привет мир"
   },
   "code.arg.text_replace.1.hint": {
     "en": "The starting line.",
@@ -16992,10 +17028,10 @@
     "ja": "文章"
   },
   "code.arg.text_replace.2.example": {
-    "en": "world",
+    "en": "мир",
     "ru": "мир",
-    "uk": "світ",
-    "ja": "世界"
+    "uk": "мир",
+    "ja": "мир"
   },
   "code.arg.text_replace.2.hint": {
     "en": "What to replace.",
@@ -17010,10 +17046,10 @@
     "ja": "探す"
   },
   "code.arg.text_replace.3.example": {
-    "en": "friend",
+    "en": "друг",
     "ru": "друг",
     "uk": "друг",
-    "ja": "友達"
+    "ja": "друг"
   },
   "code.arg.text_replace.3.hint": {
     "en": "What to replace.",
@@ -17028,10 +17064,10 @@
     "ja": "何のために？"
   },
   "code.arg.text_set.0.example": {
-    "en": "name",
+    "en": "имя",
     "ru": "имя",
-    "uk": "назва",
-    "ja": "名前"
+    "uk": "имя",
+    "ja": "имя"
   },
   "code.arg.text_set.0.hint": {
     "en": "Where to put it.",
@@ -17046,10 +17082,10 @@
     "ja": "変数"
   },
   "code.arg.text_set.1.example": {
-    "en": "%player% player",
+    "en": "Игрок %player%",
     "ru": "Игрок %player%",
-    "uk": "Гравець %player%",
-    "ja": "プレーヤー %player%"
+    "uk": "Игрок %player%",
+    "ja": "Игрок %player%"
   },
   "code.arg.text_set.1.hint": {
     "en": "New text.",
@@ -17066,7 +17102,7 @@
   "code.arg.text_split.0.example": {
     "en": "a|b|c",
     "ru": "a|b|c",
-    "uk": "asignebı́c",
+    "uk": "a|b|c",
     "ja": "a|b|c"
   },
   "code.arg.text_split.0.hint": {
@@ -17084,7 +17120,7 @@
   "code.arg.text_split.1.example": {
     "en": "|",
     "ru": "|",
-    "uk": "✔",
+    "uk": "|",
     "ja": "|"
   },
   "code.arg.text_split.1.hint": {
@@ -17100,10 +17136,10 @@
     "ja": "セパレータ"
   },
   "code.arg.text_split.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.text_split.2.hint": {
     "en": "Results variable.",
@@ -17118,10 +17154,10 @@
     "ja": "どこ"
   },
   "code.arg.text_starts.0.example": {
-    "en": "Hey.",
+    "en": "Привет",
     "ru": "Привет",
-    "uk": "Привіт.",
-    "ja": "こんにちは"
+    "uk": "Привет",
+    "ja": "Привет"
   },
   "code.arg.text_starts.0.hint": {
     "en": "Where to look.",
@@ -17136,10 +17172,10 @@
     "ja": "文章"
   },
   "code.arg.text_starts.1.example": {
-    "en": "Prix",
+    "en": "При",
     "ru": "При",
     "uk": "При",
-    "ja": "で"
+    "ja": "При"
   },
   "code.arg.text_starts.1.hint": {
     "en": "Start.",
@@ -17172,7 +17208,7 @@
     "ja": "ミリ秒"
   },
   "code.arg.text_time.1.example": {
-    "en": "yyyy-MM-- dd",
+    "en": "yyyy-MM-dd",
     "ru": "yyyy-MM-dd",
     "uk": "yyyy-MM-dd",
     "ja": "yyyy-MM-dd"
@@ -17190,10 +17226,10 @@
     "ja": "形式"
   },
   "code.arg.text_time.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.text_time.2.hint": {
     "en": "Results variable.",
@@ -17208,10 +17244,10 @@
     "ja": "どこ"
   },
   "code.arg.text_trim.0.example": {
-    "en": "hello.",
+    "en": "  привет  ",
     "ru": "  привет  ",
-    "uk": "привіт.",
-    "ja": "こんにちは"
+    "uk": "  привет  ",
+    "ja": "  привет  "
   },
   "code.arg.text_trim.0.hint": {
     "en": "Line.",
@@ -17226,10 +17262,10 @@
     "ja": "文章"
   },
   "code.arg.text_trim.1.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.text_trim.1.hint": {
     "en": "Results variable.",
@@ -17244,10 +17280,10 @@
     "ja": "どこ"
   },
   "code.arg.text_upper.0.example": {
-    "en": "scream",
+    "en": "крик",
     "ru": "крик",
-    "uk": "Крик",
-    "ja": "悲鳴"
+    "uk": "крик",
+    "ja": "крик"
   },
   "code.arg.text_upper.0.hint": {
     "en": "Results variable.",
@@ -17262,10 +17298,10 @@
     "ja": "どこ"
   },
   "code.arg.text_upper.1.example": {
-    "en": "hello.",
+    "en": "привет",
     "ru": "привет",
-    "uk": "привіт.",
-    "ja": "こんにちは"
+    "uk": "привет",
+    "ja": "привет"
   },
   "code.arg.text_upper.1.hint": {
     "en": "The starting line.",
@@ -17280,10 +17316,10 @@
     "ja": "文章"
   },
   "code.arg.thunder.0.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.thunder.0.hint": {
     "en": "Left-click to toggle.",
@@ -17298,7 +17334,7 @@
     "ja": "嵐"
   },
   "code.arg.time_add.0.example": {
-    "en": "1,000",
+    "en": "1000",
     "ru": "1000",
     "uk": "1000",
     "ja": "1000"
@@ -17316,7 +17352,7 @@
     "ja": "ティキ"
   },
   "code.arg.time_set.0.example": {
-    "en": "6,000",
+    "en": "6000",
     "ru": "6000",
     "uk": "6000",
     "ja": "6000"
@@ -17334,10 +17370,10 @@
     "ja": "ティキ"
   },
   "code.arg.title.0.example": {
-    "en": "Start",
+    "en": "Старт",
     "ru": "Старт",
-    "uk": "Почати",
-    "ja": "始める"
+    "uk": "Старт",
+    "ja": "Старт"
   },
   "code.arg.title.0.hint": {
     "en": "Large text in the center of the screen.",
@@ -17364,7 +17400,7 @@
     "ja": "字幕"
   },
   "code.arg.title.2.example": {
-    "en": "4.",
+    "en": "4",
     "ru": "4",
     "uk": "4",
     "ja": "4"
@@ -17382,7 +17418,7 @@
     "ja": "外観"
   },
   "code.arg.title.3.example": {
-    "en": "40.",
+    "en": "40",
     "ru": "40",
     "uk": "40",
     "ja": "40"
@@ -17400,7 +17436,7 @@
     "ja": "所有"
   },
   "code.arg.title.4.example": {
-    "en": "8.",
+    "en": "8",
     "ru": "8",
     "uk": "8",
     "ja": "8"
@@ -17418,10 +17454,10 @@
     "ja": "ケア"
   },
   "code.arg.title_all.0.example": {
-    "en": "Start",
+    "en": "Старт",
     "ru": "Старт",
-    "uk": "Почати",
-    "ja": "始める"
+    "uk": "Старт",
+    "ja": "Старт"
   },
   "code.arg.title_all.0.hint": {
     "en": "Text in the middle of the screen.",
@@ -17448,7 +17484,7 @@
     "ja": "字幕"
   },
   "code.arg.title_all.2.example": {
-    "en": "4.",
+    "en": "4",
     "ru": "4",
     "uk": "4",
     "ja": "4"
@@ -17466,7 +17502,7 @@
     "ja": "外観"
   },
   "code.arg.title_all.3.example": {
-    "en": "40.",
+    "en": "40",
     "ru": "40",
     "uk": "40",
     "ja": "40"
@@ -17484,7 +17520,7 @@
     "ja": "所有"
   },
   "code.arg.title_all.4.example": {
-    "en": "8.",
+    "en": "8",
     "ru": "8",
     "uk": "8",
     "ja": "8"
@@ -17514,7 +17550,7 @@
     "ja": "ドット"
   },
   "code.arg.tnt_spawn.1.example": {
-    "en": "80.",
+    "en": "80",
     "ru": "80",
     "uk": "80",
     "ja": "80"
@@ -17532,7 +17568,7 @@
     "ja": "ヒューズ"
   },
   "code.arg.tnt_spawn.2.example": {
-    "en": "4.",
+    "en": "4",
     "ru": "4",
     "uk": "4",
     "ja": "4"
@@ -17550,10 +17586,10 @@
     "ja": "強さ"
   },
   "code.arg.toggle_pvp.0.example": {
-    "en": "yes",
+    "en": "да",
     "ru": "да",
-    "uk": "Да.",
-    "ja": "はい"
+    "uk": "да",
+    "ja": "да"
   },
   "code.arg.toggle_pvp.0.hint": {
     "en": "Left-click to toggle.",
@@ -17610,10 +17646,10 @@
     "ja": "タイプ"
   },
   "code.arg.var_copy.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.var_copy.0.hint": {
     "en": "What variable to read.",
@@ -17628,10 +17664,10 @@
     "ja": "どこ"
   },
   "code.arg.var_copy.1.example": {
-    "en": "stockpile",
+    "en": "запас",
     "ru": "запас",
     "uk": "запас",
-    "ja": "ストック"
+    "ja": "запас"
   },
   "code.arg.var_copy.1.hint": {
     "en": "Where to write a copy.",
@@ -17646,10 +17682,10 @@
     "ja": "どこ"
   },
   "code.arg.var_delete.0.example": {
-    "en": "glasses",
+    "en": "очки",
     "ru": "очки",
-    "uk": "окуляри",
-    "ja": "眼鏡"
+    "uk": "очки",
+    "ja": "очки"
   },
   "code.arg.var_delete.0.hint": {
     "en": "What a name to erase.",
@@ -17664,7 +17700,7 @@
     "ja": "変数"
   },
   "code.arg.vec_add.0.example": {
-    "en": "1.0.0.",
+    "en": "1,0,0",
     "ru": "1,0,0",
     "uk": "1,0,0",
     "ja": "1,0,0"
@@ -17682,10 +17718,10 @@
     "ja": "初め"
   },
   "code.arg.vec_add.1.example": {
-    "en": "0.1.0",
+    "en": "0,1,0",
     "ru": "0,1,0",
     "uk": "0,1,0",
-    "ja": "0、1、0"
+    "ja": "0,1,0"
   },
   "code.arg.vec_add.1.hint": {
     "en": "Vector x,y,z.",
@@ -17700,10 +17736,10 @@
     "ja": "2番"
   },
   "code.arg.vec_add.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.vec_add.2.hint": {
     "en": "Where to put it.",
@@ -17718,7 +17754,7 @@
     "ja": "和"
   },
   "code.arg.vec_angle.0.example": {
-    "en": "1.0.0.",
+    "en": "1,0,0",
     "ru": "1,0,0",
     "uk": "1,0,0",
     "ja": "1,0,0"
@@ -17736,10 +17772,10 @@
     "ja": "初め"
   },
   "code.arg.vec_angle.1.example": {
-    "en": "0.1.0",
+    "en": "0,1,0",
     "ru": "0,1,0",
     "uk": "0,1,0",
-    "ja": "0、1、0"
+    "ja": "0,1,0"
   },
   "code.arg.vec_angle.1.hint": {
     "en": "Vector x,y,z.",
@@ -17754,10 +17790,10 @@
     "ja": "2番"
   },
   "code.arg.vec_angle.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.vec_angle.2.hint": {
     "en": "Where to put it.",
@@ -17772,10 +17808,10 @@
     "ja": "学位"
   },
   "code.arg.vec_between.0.example": {
-    "en": "0.80.0",
+    "en": "0,80,0",
     "ru": "0,80,0",
     "uk": "0,80,0",
-    "ja": "0.80.0"
+    "ja": "0,80,0"
   },
   "code.arg.vec_between.0.hint": {
     "en": "x,y,z.",
@@ -17790,10 +17826,10 @@
     "ja": "どこ"
   },
   "code.arg.vec_between.1.example": {
-    "en": "3.80.0",
+    "en": "3,80,0",
     "ru": "3,80,0",
     "uk": "3,80,0",
-    "ja": "3.80.0"
+    "ja": "3,80,0"
   },
   "code.arg.vec_between.1.hint": {
     "en": "x,y,z.",
@@ -17808,10 +17844,10 @@
     "ja": "どこ"
   },
   "code.arg.vec_between.2.example": {
-    "en": "step",
+    "en": "шаг",
     "ru": "шаг",
-    "uk": "крок",
-    "ja": "ステップ"
+    "uk": "шаг",
+    "ja": "шаг"
   },
   "code.arg.vec_between.2.hint": {
     "en": "Where to write the vector.",
@@ -17826,7 +17862,7 @@
     "ja": "名前"
   },
   "code.arg.vec_cross.0.example": {
-    "en": "1.0.0.",
+    "en": "1,0,0",
     "ru": "1,0,0",
     "uk": "1,0,0",
     "ja": "1,0,0"
@@ -17844,10 +17880,10 @@
     "ja": "初め"
   },
   "code.arg.vec_cross.1.example": {
-    "en": "0.1.0",
+    "en": "0,1,0",
     "ru": "0,1,0",
     "uk": "0,1,0",
-    "ja": "0、1、0"
+    "ja": "0,1,0"
   },
   "code.arg.vec_cross.1.hint": {
     "en": "Vector x,y,z.",
@@ -17862,10 +17898,10 @@
     "ja": "2番"
   },
   "code.arg.vec_cross.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.vec_cross.2.hint": {
     "en": "Where to put it.",
@@ -17880,7 +17916,7 @@
     "ja": "ベクター"
   },
   "code.arg.vec_dot.0.example": {
-    "en": "1.0.0.",
+    "en": "1,0,0",
     "ru": "1,0,0",
     "uk": "1,0,0",
     "ja": "1,0,0"
@@ -17898,10 +17934,10 @@
     "ja": "初め"
   },
   "code.arg.vec_dot.1.example": {
-    "en": "0.1.0",
+    "en": "0,1,0",
     "ru": "0,1,0",
     "uk": "0,1,0",
-    "ja": "0、1、0"
+    "ja": "0,1,0"
   },
   "code.arg.vec_dot.1.hint": {
     "en": "Vector x,y,z.",
@@ -17916,10 +17952,10 @@
     "ja": "2番"
   },
   "code.arg.vec_dot.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.vec_dot.2.hint": {
     "en": "Where to put it.",
@@ -17934,10 +17970,10 @@
     "ja": "番号"
   },
   "code.arg.vec_face.0.example": {
-    "en": "north",
+    "en": "север",
     "ru": "север",
-    "uk": "північ",
-    "ja": "北"
+    "uk": "север",
+    "ja": "север"
   },
   "code.arg.vec_face.0.hint": {
     "en": "NORTH or north.",
@@ -17952,10 +17988,10 @@
     "ja": "側"
   },
   "code.arg.vec_face.1.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.vec_face.1.hint": {
     "en": "Results variable.",
@@ -17970,10 +18006,10 @@
     "ja": "どこ"
   },
   "code.arg.vec_length.0.example": {
-    "en": "0.1.0",
+    "en": "0,1,0",
     "ru": "0,1,0",
     "uk": "0,1,0",
-    "ja": "0、1、0"
+    "ja": "0,1,0"
   },
   "code.arg.vec_length.0.hint": {
     "en": "x,y,z or name.",
@@ -17988,10 +18024,10 @@
     "ja": "ベクター"
   },
   "code.arg.vec_length.1.example": {
-    "en": "length",
+    "en": "длина",
     "ru": "длина",
-    "uk": "довжина",
-    "ja": "長さ"
+    "uk": "длина",
+    "ja": "длина"
   },
   "code.arg.vec_length.1.hint": {
     "en": "Number.",
@@ -18006,7 +18042,7 @@
     "ja": "どこ"
   },
   "code.arg.vec_mul.0.example": {
-    "en": "1.0.0.",
+    "en": "1,0,0",
     "ru": "1,0,0",
     "uk": "1,0,0",
     "ja": "1,0,0"
@@ -18024,10 +18060,10 @@
     "ja": "初め"
   },
   "code.arg.vec_mul.1.example": {
-    "en": "0.1.0",
+    "en": "0,1,0",
     "ru": "0,1,0",
     "uk": "0,1,0",
-    "ja": "0、1、0"
+    "ja": "0,1,0"
   },
   "code.arg.vec_mul.1.hint": {
     "en": "Vector x,y,z.",
@@ -18042,10 +18078,10 @@
     "ja": "2番"
   },
   "code.arg.vec_mul.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.vec_mul.2.hint": {
     "en": "Where to put it.",
@@ -18060,7 +18096,7 @@
     "ja": "ベクター"
   },
   "code.arg.vec_norm.0.example": {
-    "en": "3.0.4",
+    "en": "3,0,4",
     "ru": "3,0,4",
     "uk": "3,0,4",
     "ja": "3,0,4"
@@ -18078,7 +18114,7 @@
     "ja": "ベクター"
   },
   "code.arg.vec_norm.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -18096,10 +18132,10 @@
     "ja": "長さ"
   },
   "code.arg.vec_norm.2.example": {
-    "en": "flat",
+    "en": "ровный",
     "ru": "ровный",
-    "uk": "рівний",
-    "ja": "スムーズ"
+    "uk": "ровный",
+    "ja": "ровный"
   },
   "code.arg.vec_norm.2.hint": {
     "en": "New vector.",
@@ -18114,7 +18150,7 @@
     "ja": "どこ"
   },
   "code.arg.vec_orbit.0.example": {
-    "en": "1.0.0.",
+    "en": "1,0,0",
     "ru": "1,0,0",
     "uk": "1,0,0",
     "ja": "1,0,0"
@@ -18132,10 +18168,10 @@
     "ja": "ベクター"
   },
   "code.arg.vec_orbit.1.example": {
-    "en": "0.1.0",
+    "en": "0,1,0",
     "ru": "0,1,0",
     "uk": "0,1,0",
-    "ja": "0、1、0"
+    "ja": "0,1,0"
   },
   "code.arg.vec_orbit.1.hint": {
     "en": "x,y,z.",
@@ -18150,7 +18186,7 @@
     "ja": "軸"
   },
   "code.arg.vec_orbit.2.example": {
-    "en": "90.",
+    "en": "90",
     "ru": "90",
     "uk": "90",
     "ja": "90"
@@ -18168,10 +18204,10 @@
     "ja": "学位"
   },
   "code.arg.vec_orbit.3.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.vec_orbit.3.hint": {
     "en": "Results variable.",
@@ -18186,7 +18222,7 @@
     "ja": "どこ"
   },
   "code.arg.vec_reflect.0.example": {
-    "en": "1.0.0.",
+    "en": "1,0,0",
     "ru": "1,0,0",
     "uk": "1,0,0",
     "ja": "1,0,0"
@@ -18204,10 +18240,10 @@
     "ja": "初め"
   },
   "code.arg.vec_reflect.1.example": {
-    "en": "0.1.0",
+    "en": "0,1,0",
     "ru": "0,1,0",
     "uk": "0,1,0",
-    "ja": "0、1、0"
+    "ja": "0,1,0"
   },
   "code.arg.vec_reflect.1.hint": {
     "en": "Vector x,y,z.",
@@ -18222,10 +18258,10 @@
     "ja": "2番"
   },
   "code.arg.vec_reflect.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.vec_reflect.2.hint": {
     "en": "Where to put it.",
@@ -18240,7 +18276,7 @@
     "ja": "反射"
   },
   "code.arg.vec_rot.0.example": {
-    "en": "1.0.0.",
+    "en": "1,0,0",
     "ru": "1,0,0",
     "uk": "1,0,0",
     "ja": "1,0,0"
@@ -18276,7 +18312,7 @@
     "ja": "軸"
   },
   "code.arg.vec_rot.2.example": {
-    "en": "90.",
+    "en": "90",
     "ru": "90",
     "uk": "90",
     "ja": "90"
@@ -18294,10 +18330,10 @@
     "ja": "学位"
   },
   "code.arg.vec_rot.3.example": {
-    "en": "turned",
+    "en": "повёрнут",
     "ru": "повёрнут",
-    "uk": "повернуто",
-    "ja": "回転した"
+    "uk": "повёрнут",
+    "ja": "повёрнут"
   },
   "code.arg.vec_rot.3.hint": {
     "en": "Result.",
@@ -18312,7 +18348,7 @@
     "ja": "どこ"
   },
   "code.arg.vec_scale.0.example": {
-    "en": "1.0.0.",
+    "en": "1,0,0",
     "ru": "1,0,0",
     "uk": "1,0,0",
     "ja": "1,0,0"
@@ -18330,7 +18366,7 @@
     "ja": "ベクター"
   },
   "code.arg.vec_scale.1.example": {
-    "en": "2.",
+    "en": "2",
     "ru": "2",
     "uk": "2",
     "ja": "2"
@@ -18348,10 +18384,10 @@
     "ja": "番号"
   },
   "code.arg.vec_scale.2.example": {
-    "en": "lengthy",
+    "en": "длинный",
     "ru": "длинный",
-    "uk": "довгий",
-    "ja": "長さ"
+    "uk": "длинный",
+    "ja": "длинный"
   },
   "code.arg.vec_scale.2.hint": {
     "en": "Result.",
@@ -18366,10 +18402,10 @@
     "ja": "どこ"
   },
   "code.arg.vec_set.0.example": {
-    "en": "spurt",
+    "en": "рывок",
     "ru": "рывок",
-    "uk": "ривок",
-    "ja": "ジャーク"
+    "uk": "рывок",
+    "ja": "рывок"
   },
   "code.arg.vec_set.0.hint": {
     "en": "Where to write three numbers.",
@@ -18402,7 +18438,7 @@
     "ja": "×"
   },
   "code.arg.vec_set.2.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -18438,10 +18474,10 @@
     "ja": "Z"
   },
   "code.arg.vec_split.0.example": {
-    "en": "1.2.3",
+    "en": "1,2,3",
     "ru": "1,2,3",
     "uk": "1,2,3",
-    "ja": "1、2、3"
+    "ja": "1,2,3"
   },
   "code.arg.vec_split.0.hint": {
     "en": "x,y,z.",
@@ -18477,7 +18513,7 @@
     "en": "vy",
     "ru": "vy",
     "uk": "vy",
-    "ja": "ヴァイ"
+    "ja": "vy"
   },
   "code.arg.vec_split.2.hint": {
     "en": "Where's Y?",
@@ -18495,7 +18531,7 @@
     "en": "vz",
     "ru": "vz",
     "uk": "vz",
-    "ja": "ヴズ"
+    "ja": "vz"
   },
   "code.arg.vec_split.3.hint": {
     "en": "Where's Z?",
@@ -18510,7 +18546,7 @@
     "ja": "Z"
   },
   "code.arg.vec_sub.0.example": {
-    "en": "1.0.0.",
+    "en": "1,0,0",
     "ru": "1,0,0",
     "uk": "1,0,0",
     "ja": "1,0,0"
@@ -18528,10 +18564,10 @@
     "ja": "初め"
   },
   "code.arg.vec_sub.1.example": {
-    "en": "0.1.0",
+    "en": "0,1,0",
     "ru": "0,1,0",
     "uk": "0,1,0",
-    "ja": "0、1、0"
+    "ja": "0,1,0"
   },
   "code.arg.vec_sub.1.hint": {
     "en": "Vector x,y,z.",
@@ -18546,10 +18582,10 @@
     "ja": "2番"
   },
   "code.arg.vec_sub.2.example": {
-    "en": "result",
+    "en": "итог",
     "ru": "итог",
-    "uk": "Загальна сума",
-    "ja": "結果"
+    "uk": "итог",
+    "ja": "итог"
   },
   "code.arg.vec_sub.2.hint": {
     "en": "Where to put it.",
@@ -18594,7 +18630,7 @@
     "ja": "ドット"
   },
   "code.arg.wait.0.example": {
-    "en": "20.",
+    "en": "20",
     "ru": "20",
     "uk": "20",
     "ja": "20"
@@ -18612,10 +18648,10 @@
     "ja": "時間"
   },
   "code.arg.wait.1.example": {
-    "en": "tic",
+    "en": "тики",
     "ru": "тики",
-    "uk": "Штамп",
-    "ja": "チック"
+    "uk": "тики",
+    "ja": "тики"
   },
   "code.arg.wait.1.hint": {
     "en": "Ticks, seconds or minutes. Empty, ticks.",
@@ -18630,7 +18666,7 @@
     "ja": "ユニット"
   },
   "code.arg.wait_local.0.example": {
-    "en": "20.",
+    "en": "20",
     "ru": "20",
     "uk": "20",
     "ja": "20"
@@ -18648,10 +18684,10 @@
     "ja": "時間"
   },
   "code.arg.wait_local.1.example": {
-    "en": "tic",
+    "en": "тики",
     "ru": "тики",
-    "uk": "Штамп",
-    "ja": "チック"
+    "uk": "тики",
+    "ja": "тики"
   },
   "code.arg.wait_local.1.hint": {
     "en": "Ticks, seconds or minutes. Empty, ticks.",
@@ -18666,9 +18702,9 @@
     "ja": "ユニット"
   },
   "code.arg.walk_speed.0.example": {
-    "en": "0. 2.",
+    "en": "0.2",
     "ru": "0.2",
-    "uk": "0,2",
+    "uk": "0.2",
     "ja": "0.2"
   },
   "code.arg.walk_speed.0.hint": {
@@ -18762,7 +18798,7 @@
     "ja": "音"
   },
   "code.arg.world_sound.1.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -18780,7 +18816,7 @@
     "ja": "音量"
   },
   "code.arg.world_sound.2.example": {
-    "en": "1st",
+    "en": "1",
     "ru": "1",
     "uk": "1",
     "ja": "1"
@@ -18798,7 +18834,7 @@
     "ja": "トーン"
   },
   "code.arg.xp_at_least.0.example": {
-    "en": "100.",
+    "en": "100",
     "ru": "100",
     "uk": "100",
     "ja": "100"
