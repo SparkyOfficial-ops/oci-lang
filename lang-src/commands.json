@@ -12,10 +12,10 @@
     "ja": "カラーパレット"
   },
   "cmd.desc-edit": {
-    "en": "Edit the held item's name, lore, enchantments, glow, and durability",
-    "ru": "Изменить название, описание, чары, свечение и прочность предмета в руке",
-    "uk": "Змінити назву, опис, чари, сяйво та міцність предмета в руці",
-    "ja": "手に持ったアイテムの名前、説明、エンチャント、光沢、耐久値を編集"
+    "en": "Edit the held item: name, lore, enchants, glow; durability (/edit durability or /edit wear <amount>)",
+    "ru": "Предмет в руке: имя, описание, чары, свечение; прочность — /edit durability или /edit wear <число>",
+    "uk": "Предмет у руці: назва, опис, чари, сяйво; міцність — /edit durability або /edit wear <число>",
+    "ja": "手に持ったアイテムの名前・説明・エンチャント・光沢；耐久は /edit durability または /edit wear <数>"
   },
   "cmd.desc-join": {
     "en": "Join a world by number",

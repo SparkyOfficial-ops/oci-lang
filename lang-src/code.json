@@ -180,10 +180,10 @@
     "ja": "ストライプカラー"
   },
   "code.act.bar_create.hint": {
-    "en": "Named bar.",
-    "ru": "Именованная полоса.",
-    "uk": "Іменована смуга.",
-    "ja": "名前付きストリップ。"
+    "en": "Shared named bar. Not the same as the one-off Boss bar action.",
+    "ru": "Общая именованная полоса. Не путать с разовым «Боссбаром».",
+    "uk": "Спільна іменована смуга. Не плутати з разовим «Босбаром».",
+    "ja": "共有の名前付きバー。一回限りの「ボスバー」とは別です。"
   },
   "code.act.bar_create.title": {
     "en": "Boss bar.",
@@ -384,10 +384,10 @@
     "ja": "盾で身を覆った"
   },
   "code.act.board_create.hint": {
-    "en": "Named scoreboard on the side.",
-    "ru": "Именованное табло сбоку.",
-    "uk": "Іменований табло збоку.",
-    "ja": "側面にはネームボード。"
+    "en": "Shared named scoreboard. Not the same as the Counting line action.",
+    "ru": "Общее именованное табло. Не путать с разовой «Строкой счёта».",
+    "uk": "Спільне іменоване табло. Не плутати з разовою «Строкою рахунку».",
+    "ja": "共有の名前付きスコアボード。「カウント行」とは別です。"
   },
   "code.act.board_create.title": {
     "en": "Board",
@@ -468,10 +468,10 @@
     "ja": "取締役会のタイトル"
   },
   "code.act.bossbar.hint": {
-    "en": "Text, color, filling and how many seconds hang. 0 - don't clean.",
-    "ru": "Текст, цвет, заполнение и сколько секунд висит. 0 — не убирать.",
-    "uk": "Текст, колір, заповнення і скільки секунд висить. 0 — не прибирати.",
-    "ja": "テキスト、色、パディング、およびハングする秒数。 0 - 削除しません。"
+    "en": "One-off bar for a while. For a named bar shared by players, use Boss bar blocks.",
+    "ru": "Разовая полоса на время. Для именованной у нескольких игроков — блоки «Полоса босса».",
+    "uk": "Разова смуга на час. Для іменованої у кількох гравців — блоки «Полоса боса».",
+    "ja": "一時的なバー。共有の名前付きバーは「ボスバー」ブロックを使います。"
   },
   "code.act.bossbar.title": {
     "en": "bosbar",
@@ -3348,10 +3348,10 @@
     "ja": "程度"
   },
   "code.act.num_random.hint": {
-    "en": "Where to write, from what and to what.",
-    "ru": "Куда записать, от какого и до какого.",
-    "uk": "Куди записати, від якого і до якого.",
-    "ja": "どこからどこまでを書き留めるか。"
+    "en": "Where to write, from and to inclusive. Whole bounds give a whole number.",
+    "ru": "Куда записать, от и до включительно. Целые границы дают целое число.",
+    "uk": "Куди записати, від і до включно. Цілі межі дають ціле число.",
+    "ja": "どこに書くか、下限と上限（両端含む）。整数の境界なら整数になります。"
   },
   "code.act.num_random.title": {
     "en": "Random number.",
@@ -4032,10 +4032,10 @@
     "ja": "飽和"
   },
   "code.act.score_clear.hint": {
-    "en": "Takes down this player's scoreboard.",
-    "ru": "Снимает доску счёта этого игрока.",
-    "uk": "Знімає дошку рахунка цього гравця.",
-    "ja": "そのプレイヤーのスコアボードを削除します。"
+    "en": "Hides the board for this player without breaking a named board for others.",
+    "ru": "Прячет табло у игрока, не трогая именованное табло у других.",
+    "uk": "Ховає табло у гравця, не чіпаючи іменоване табло в інших.",
+    "ja": "このプレイヤーからだけ隠し、他の共有ボードは壊しません。"
   },
   "code.act.score_clear.title": {
     "en": "Clear the bill.",
@@ -4044,10 +4044,10 @@
     "ja": "アカウントを削除する"
   },
   "code.act.scoreboard.hint": {
-    "en": "Line, number and title of the board.",
-    "ru": "Строка, число и заголовок доски.",
-    "uk": "Рядок, цифра і заголовок дошки.",
-    "ja": "ボードの行、番号、タイトル。"
+    "en": "One line on this player. For a shared board, use Board and Show board.",
+    "ru": "Одна строка на игрока. Для общего табло — «Табло» и «Показать табло».",
+    "uk": "Один рядок для гравця. Для спільного табло — «Табло» і «Показати табло».",
+    "ja": "このプレイヤー用の1行。共有なら「ボード」と「ボードを表示」。"
   },
   "code.act.scoreboard.title": {
     "en": "Counting line",
