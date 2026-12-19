@@ -371,6 +371,54 @@
     "uk": "Блок у погляді",
     "ja": "目の中のブロック"
   },
+  "code.act.block_powered.hint": {
+    "en": "Turns on a lever, lamp, or other powered block.",
+    "ru": "Включает рычаг, лампу или другой запитываемый блок.",
+    "uk": "Вмикає важіль, лампу або інший блок, що живиться.",
+    "ja": "レバー、ランプ、その他の電源付きブロックをオンにします。"
+  },
+  "code.act.block_powered.title": {
+    "en": "Power block",
+    "ru": "Запитать блок",
+    "uk": "Заживити блок",
+    "ja": "ブロックに通電"
+  },
+  "code.act.block_state_get.hint": {
+    "en": "Full block string, for example oak_stairs[facing=east].",
+    "ru": "Полная строка блока, например oak_stairs[facing=east].",
+    "uk": "Повний рядок блока, наприклад oak_stairs[facing=east].",
+    "ja": "ブロックの完全な文字列。例: oak_stairs[facing=east]。"
+  },
+  "code.act.block_state_get.title": {
+    "en": "Read state",
+    "ru": "Прочитать состояние",
+    "uk": "Прочитати стан",
+    "ja": "状態を読む"
+  },
+  "code.act.block_state_set.hint": {
+    "en": "Places a block with properties from a state string.",
+    "ru": "Ставит блок вместе со свойствами из строки состояния.",
+    "uk": "Ставить блок разом із властивостями з рядка стану.",
+    "ja": "状態文字列のプロパティ付きでブロックを設置します。"
+  },
+  "code.act.block_state_set.title": {
+    "en": "Write state",
+    "ru": "Записать состояние",
+    "uk": "Записати стан",
+    "ja": "状態を書く"
+  },
+  "code.act.block_waterlogged.hint": {
+    "en": "Waterlogged for slabs, stairs, and similar blocks.",
+    "ru": "Waterlogged для плит, ступеней и похожих блоков.",
+    "uk": "Waterlogged для плит, сходів і подібних блоків.",
+    "ja": "ハーフブロック、階段などの水没設定です。"
+  },
+  "code.act.block_waterlogged.title": {
+    "en": "Waterlog block",
+    "ru": "Залить блок водой",
+    "uk": "Затопити блок",
+    "ja": "ブロックを水没"
+  },
   "code.act.blocking.hint": {
     "en": "True, if the shield is up.",
     "ru": "Правда, если щит поднят.",
@@ -562,6 +610,18 @@
     "ru": "Вызвать и ждать",
     "uk": "Назвати і чекати",
     "ja": "電話して待っててね"
+  },
+  "code.act.camera_spectate.hint": {
+    "en": "The player's view attaches to the selected entity. An empty target restores the normal view.",
+    "ru": "Вид игрока садится на выбранную сущность. Пустая цель возвращает обычный вид.",
+    "uk": "Вид гравця сідає на вибрану сутність. Порожня ціль повертає звичайний вид.",
+    "ja": "プレイヤーの視点を選択したエンティティに合わせます。対象が空なら通常の視点に戻します。"
+  },
+  "code.act.camera_spectate.title": {
+    "en": "Attach camera",
+    "ru": "Привязать камеру",
+    "uk": "Прив’язати камеру",
+    "ja": "カメラを固定"
   },
   "code.act.cancel.hint": {
     "en": "It only works until the first wait.",
@@ -989,6 +1049,18 @@
     "uk": "Дроби смерті",
     "ja": "死の雫"
   },
+  "code.act.destroy_block.hint": {
+    "en": "Breaks a block like a player: with particles and drops.",
+    "ru": "Ломает блок как игрок: с частицами и дропом.",
+    "uk": "Ламає блок як гравець: з частинками та дропом.",
+    "ja": "プレイヤーと同じようにブロックを壊します。パーティクルとドロップあり。"
+  },
+  "code.act.destroy_block.title": {
+    "en": "Break block",
+    "ru": "Сломать блок",
+    "uk": "Зламати блок",
+    "ja": "ブロックを壊す"
+  },
   "code.act.dialogue.hint": {
     "en": "Slot lines. Click writes the number in choice, timeout returns -1.",
     "ru": "Строки в слотах. Клик пишет номер в choice, таймаут даёт -1.",
@@ -1169,6 +1241,18 @@
     "uk": "Піднімається в повітрі",
     "ja": "空中のアイテム"
   },
+  "code.act.display_matrix.hint": {
+    "en": "Sixteen numbers of a 4×4 matrix for the selected display.",
+    "ru": "Шестнадцать чисел матрицы 4×4 для выбранного дисплея.",
+    "uk": "Шістнадцять чисел матриці 4×4 для вибраного дисплея.",
+    "ja": "選択したディスプレイ用の 4×4 行列の 16 個の数値です。"
+  },
+  "code.act.display_matrix.title": {
+    "en": "Display matrix",
+    "ru": "Матрица дисплея",
+    "uk": "Матриця дисплея",
+    "ja": "ディスプレイ行列"
+  },
   "code.act.display_tune.hint": {
     "en": "Scale, shift, turn, delay and duration. The empty field doesn't touch.",
     "ru": "Масштаб, сдвиг, поворот, задержка и длительность. Пустое поле не трогает.",
@@ -1289,6 +1373,18 @@
     "uk": "Кмітливі створіння",
     "ja": "生き物の知性"
   },
+  "code.act.entity_armor.hint": {
+    "en": "Helmet, chestplate, leggings, and boots of a mob.",
+    "ru": "Шлем, нагрудник, поножи и ботинки моба.",
+    "uk": "Шолом, нагрудник, штани та черевики моба.",
+    "ja": "モブのヘルメット、チェストプレート、レギンス、ブーツ。"
+  },
+  "code.act.entity_armor.title": {
+    "en": "Entity armor",
+    "ru": "Броня существа",
+    "uk": "Броня істоти",
+    "ja": "エンティティの防具"
+  },
   "code.act.entity_baby.hint": {
     "en": "This is true if the chosen creature is small.",
     "ru": "Правда, если выбранное существо маленькое.",
@@ -1312,6 +1408,30 @@
     "ru": "Существо горит",
     "uk": "Іскри горить",
     "ja": "生き物が燃えている"
+  },
+  "code.act.entity_creeper_ignite.hint": {
+    "en": "A creeper started exploding.",
+    "ru": "Крипер начал взрываться.",
+    "uk": "Кріпер почав вибухати.",
+    "ja": "クリーパーが爆発を始めました。"
+  },
+  "code.act.entity_creeper_ignite.title": {
+    "en": "Creeper ignited",
+    "ru": "Крипер зажжён",
+    "uk": "Кріпер запалений",
+    "ja": "クリーパー着火"
+  },
+  "code.act.entity_creeper_power.hint": {
+    "en": "Lightning struck a creeper.",
+    "ru": "В крипера ударила молния.",
+    "uk": "У кріпера вдарила блискавка.",
+    "ja": "クリーパーに雷が落ちました。"
+  },
+  "code.act.entity_creeper_power.title": {
+    "en": "Creeper charged",
+    "ru": "Крипер заряжен",
+    "uk": "Кріпер заряджений",
+    "ja": "帯電クリーパー"
   },
   "code.act.entity_effect.hint": {
     "en": "Potion for the target. To hide and infinity can not be touched.",
@@ -1373,6 +1493,18 @@
     "uk": "Сутність зникла",
     "ja": "実体は消えてしまった"
   },
+  "code.act.entity_hand.hint": {
+    "en": "Main hand and off-hand of a mob.",
+    "ru": "Основная и вторая рука моба.",
+    "uk": "Основна і друга рука моба.",
+    "ja": "モブのメインハンドとオフハンド。"
+  },
+  "code.act.entity_hand.title": {
+    "en": "Entity hands",
+    "ru": "Руки существа",
+    "uk": "Руки істоти",
+    "ja": "エンティティの手"
+  },
   "code.act.entity_heal.hint": {
     "en": "Health of the target chosen. Empty, full.",
     "ru": "Здоровье выбранной цели. Пусто — полное.",
@@ -1409,6 +1541,30 @@
     "uk": "Підпалити створіння",
     "ja": "生き物に火をつける"
   },
+  "code.act.entity_leash.hint": {
+    "en": "Leashes to the selected target. Empty unhooks the leash.",
+    "ru": "Привязывает выбранную цель. Пусто — отвязать.",
+    "uk": "Прив’язує до вибраної цілі. Порожньо — відв’язати.",
+    "ja": "選択した対象にリードでつなぎます。空なら外します。"
+  },
+  "code.act.entity_leash.title": {
+    "en": "Leash",
+    "ru": "Поводок",
+    "uk": "Повідець",
+    "ja": "リード"
+  },
+  "code.act.entity_max_health.hint": {
+    "en": "Health bar of the selected target.",
+    "ru": "Полоска жизней выбранной цели.",
+    "uk": "Смужка життів вибраної цілі.",
+    "ja": "選択した対象の体力バーです。"
+  },
+  "code.act.entity_max_health.title": {
+    "en": "Entity max health",
+    "ru": "Максимум здоровья существа",
+    "uk": "Максимум здоров’я істоти",
+    "ja": "エンティティの最大体力"
+  },
   "code.act.entity_named.hint": {
     "en": "It matches the text.",
     "ru": "Совпадает с текстом.",
@@ -1420,6 +1576,42 @@
     "ru": "Имя существа",
     "uk": "Ім’я істоти",
     "ja": "生き物の名前"
+  },
+  "code.act.entity_passenger.hint": {
+    "en": "Seats the target or player on the selected entity. Empty dismounts everyone.",
+    "ru": "Сажает цель или игрока на выбранную сущность. Пусто — ссадить всех.",
+    "uk": "Садить ціль або гравця на вибрану сутність. Порожньо — зсадити всіх.",
+    "ja": "対象またはプレイヤーを選択したエンティティに乗せます。空なら全員降ろします。"
+  },
+  "code.act.entity_passenger.title": {
+    "en": "Passenger",
+    "ru": "Пассажир",
+    "uk": "Пасажир",
+    "ja": "乗客"
+  },
+  "code.act.entity_pose.hint": {
+    "en": "STANDING, SNEAKING, SLEEPING, SWIMMING, SITTING, and others.",
+    "ru": "STANDING, SNEAKING, SLEEPING, SWIMMING, SITTING и другие.",
+    "uk": "STANDING, SNEAKING, SLEEPING, SWIMMING, SITTING та інші.",
+    "ja": "STANDING、SNEAKING、SLEEPING、SWIMMING、SITTING など。"
+  },
+  "code.act.entity_pose.title": {
+    "en": "Entity pose",
+    "ru": "Поза существа",
+    "uk": "Поза істоти",
+    "ja": "エンティティのポーズ"
+  },
+  "code.act.entity_pose_change.hint": {
+    "en": "Lay down, stood up, started swimming, sneaking, or gliding. Pose is in %message%.",
+    "ru": "Лёг, встал, поплыл, крадётся или скользит. Поза в %message%.",
+    "uk": "Ліг, встав, поплив, крадеться або ковзає. Поза в %message%.",
+    "ja": "横になった、立ち上がった、泳ぎ始めた、しゃがんだ、滑空したとき。ポーズは %message% に入ります。"
+  },
+  "code.act.entity_pose_change.title": {
+    "en": "Pose change",
+    "ru": "Смена позы",
+    "uk": "Зміна пози",
+    "ja": "ポーズ変更"
   },
   "code.act.entity_push.hint": {
     "en": "Speed of target selected.",
@@ -1456,6 +1648,18 @@
     "ru": "Имя существа",
     "uk": "Ім’я істоти",
     "ja": "生き物の名前"
+  },
+  "code.act.entity_sit.hint": {
+    "en": "Yes sits a fox, cat, wolf, or parrot.",
+    "ru": "да сажает лису, кошку, волка или попугая.",
+    "uk": "«так» садить лисицю, кота, вовка або папугу.",
+    "ja": "「はい」でキツネ、ネコ、オオカミ、オウムを座らせます。"
+  },
+  "code.act.entity_sit.title": {
+    "en": "Sit entity",
+    "ru": "Посадить существо",
+    "uk": "Посадити істоту",
+    "ja": "エンティティを座らせる"
   },
   "code.act.entity_spawn.hint": {
     "en": "Any spawn except the player.",
@@ -1504,6 +1708,18 @@
     "ru": "Тип существа",
     "uk": "Тип істоти",
     "ja": "クリーチャーの種類"
+  },
+  "code.act.entity_walk_speed.hint": {
+    "en": "Base walking speed. A zombie is about 0.23.",
+    "ru": "Базовая скорость ходьбы. У зомби около 0.23.",
+    "uk": "Базова швидкість ходьби. У зомбі близько 0.23.",
+    "ja": "基本の歩行速度です。ゾンビはおよそ 0.23 です。"
+  },
+  "code.act.entity_walk_speed.title": {
+    "en": "Entity speed",
+    "ru": "Скорость существа",
+    "uk": "Швидкість істоти",
+    "ja": "エンティティの速度"
   },
   "code.act.event_cancelled.hint": {
     "en": "If the event has already been cancelled.",
@@ -2129,6 +2345,270 @@
     "uk": "Спростив слот",
     "ja": "変更されたスロット"
   },
+  "code.act.if_block_empty.hint": {
+    "en": "The point is air.",
+    "ru": "В точке воздух.",
+    "uk": "У точці повітря.",
+    "ja": "その地点が空気です。"
+  },
+  "code.act.if_block_empty.title": {
+    "en": "Block is empty",
+    "ru": "Блок пустой",
+    "uk": "Блок порожній",
+    "ja": "ブロックが空"
+  },
+  "code.act.if_block_liquid.hint": {
+    "en": "Water, lava, or another fluid block.",
+    "ru": "Вода, лава или другой текучий блок.",
+    "uk": "Вода, лава або інший текучий блок.",
+    "ja": "水、溶岩、その他の液体ブロックです。"
+  },
+  "code.act.if_block_liquid.title": {
+    "en": "Block is liquid",
+    "ru": "Блок жидкий",
+    "uk": "Блок рідкий",
+    "ja": "ブロックが液体"
+  },
+  "code.act.if_block_passable.hint": {
+    "en": "The block can be walked through.",
+    "ru": "Сквозь блок можно пройти.",
+    "uk": "Крізь блок можна пройти.",
+    "ja": "ブロックを通り抜けられます。"
+  },
+  "code.act.if_block_passable.title": {
+    "en": "Block is passable",
+    "ru": "Блок проходимый",
+    "uk": "Блок прохідний",
+    "ja": "通過できるブロック"
+  },
+  "code.act.if_block_powered.hint": {
+    "en": "Redstone is reaching the block.",
+    "ru": "На блок приходит редстоун.",
+    "uk": "На блок надходить редстоун.",
+    "ja": "ブロックにレッドストーン信号が届いています。"
+  },
+  "code.act.if_block_powered.title": {
+    "en": "Block is powered",
+    "ru": "Блок запитан",
+    "uk": "Блок заживлений",
+    "ja": "ブロックが通電中"
+  },
+  "code.act.if_block_solid.hint": {
+    "en": "You can walk on the block.",
+    "ru": "По блоку можно ходить.",
+    "uk": "По блоку можна ходити.",
+    "ja": "ブロックの上を歩けます。"
+  },
+  "code.act.if_block_solid.title": {
+    "en": "Block is solid",
+    "ru": "Блок твёрдый",
+    "uk": "Блок твердий",
+    "ja": "固体ブロック"
+  },
+  "code.act.if_bounding_box_overlap.hint": {
+    "en": "Hitboxes of two entities overlap.",
+    "ru": "Хитбоксы двух сущностей пересекаются.",
+    "uk": "Хітбокси двох сутностей перетинаються.",
+    "ja": "2 体のエンティティの当たり判定が重なっています。"
+  },
+  "code.act.if_bounding_box_overlap.title": {
+    "en": "Hitbox overlap",
+    "ru": "Пересечение хитбоксов",
+    "uk": "Перетин хітбоксів",
+    "ja": "当たり判定の重なり"
+  },
+  "code.act.if_can_see_entity.hint": {
+    "en": "The entity is not hidden from the player.",
+    "ru": "Сущность не скрыта для игрока.",
+    "uk": "Сутність не прихована для гравця.",
+    "ja": "エンティティがプレイヤーから隠れていません。"
+  },
+  "code.act.if_can_see_entity.title": {
+    "en": "Can see entity",
+    "ru": "Видит существо",
+    "uk": "Бачить істоту",
+    "ja": "エンティティが見える"
+  },
+  "code.act.if_can_see_player.hint": {
+    "en": "This player is not hidden from the viewer.",
+    "ru": "Этот игрок не скрыт для смотрящего.",
+    "uk": "Цей гравець не прихований для того, хто дивиться.",
+    "ja": "このプレイヤーが見ている側から隠れていません。"
+  },
+  "code.act.if_can_see_player.title": {
+    "en": "Can see player",
+    "ru": "Видит игрока",
+    "uk": "Бачить гравця",
+    "ja": "プレイヤーが見える"
+  },
+  "code.act.if_clicked_slot.hint": {
+    "en": "Slot number from the inventory event.",
+    "ru": "Номер слота из события инвентаря.",
+    "uk": "Номер слота з події інвентаря.",
+    "ja": "インベントリイベントのスロット番号です。"
+  },
+  "code.act.if_clicked_slot.title": {
+    "en": "Clicked slot",
+    "ru": "Кликнутый слот",
+    "uk": "Натиснутий слот",
+    "ja": "クリックしたスロット"
+  },
+  "code.act.if_current_slot.hint": {
+    "en": "Selected hotbar slot number, starting at 0.",
+    "ru": "Номер выбранного слота хотбара, с 0.",
+    "uk": "Номер вибраного слота хотбара, з 0.",
+    "ja": "選択中のホットバースロット番号。0 から始まります。"
+  },
+  "code.act.if_current_slot.title": {
+    "en": "Current slot",
+    "ru": "Текущий слот",
+    "uk": "Поточний слот",
+    "ja": "現在のスロット"
+  },
+  "code.act.if_cycle_running.hint": {
+    "en": "A named loop is currently running.",
+    "ru": "Именованный цикл сейчас работает.",
+    "uk": "Іменований цикл зараз працює.",
+    "ja": "名前付きループが実行中です。"
+  },
+  "code.act.if_cycle_running.title": {
+    "en": "Loop is running",
+    "ru": "Цикл запущен",
+    "uk": "Цикл запущено",
+    "ja": "ループ実行中"
+  },
+  "code.act.if_glowing.hint": {
+    "en": "The player or selected target has a glowing outline.",
+    "ru": "Игрок или выбранная цель обведена свечением.",
+    "uk": "Гравець або вибрана ціль обведена світінням.",
+    "ja": "プレイヤーまたは選択した対象が発光しています。"
+  },
+  "code.act.if_glowing.title": {
+    "en": "Glowing",
+    "ru": "Светится",
+    "uk": "Світиться",
+    "ja": "発光中"
+  },
+  "code.act.if_has_cooldown.hint": {
+    "en": "This material is currently on cooldown for the player.",
+    "ru": "У игрока сейчас перезаряжается этот материал.",
+    "uk": "У гравця зараз перезаряджається цей матеріал.",
+    "ja": "プレイヤーがこの素材のクールダウン中です。"
+  },
+  "code.act.if_has_cooldown.title": {
+    "en": "Item cooldown",
+    "ru": "Кулдаун предмета",
+    "uk": "Перезарядка предмета",
+    "ja": "アイテムのクールダウン"
+  },
+  "code.act.if_in_area.hint": {
+    "en": "The player stands between two corners.",
+    "ru": "Игрок стоит между двумя углами.",
+    "uk": "Гравець стоїть між двома кутами.",
+    "ja": "プレイヤーが 2 つの角の間にいます。"
+  },
+  "code.act.if_in_area.title": {
+    "en": "In area",
+    "ru": "В области",
+    "uk": "В області",
+    "ja": "範囲内"
+  },
+  "code.act.if_in_light_level.hint": {
+    "en": "Light at the player's point, from and to, 0–15.",
+    "ru": "Свет в точке игрока от и до, 0–15.",
+    "uk": "Світло в точці гравця від і до, 0–15.",
+    "ja": "プレイヤー地点の明るさが指定範囲内か。0～15。"
+  },
+  "code.act.if_in_light_level.title": {
+    "en": "Light level",
+    "ru": "Уровень освещения",
+    "uk": "Рівень освітлення",
+    "ja": "明るさ"
+  },
+  "code.act.if_inventory_full.hint": {
+    "en": "The main inventory has no empty slot.",
+    "ru": "В основном инвентаре нет пустой клетки.",
+    "uk": "В основному інвентарі немає порожньої клітинки.",
+    "ja": "メインインベントリに空きスロットがありません。"
+  },
+  "code.act.if_inventory_full.title": {
+    "en": "Inventory full",
+    "ru": "Инвентарь полон",
+    "uk": "Інвентар повний",
+    "ja": "インベントリ満杯"
+  },
+  "code.act.if_item_amount.hint": {
+    "en": "How many of a material are in the inventory.",
+    "ru": "Сколько штук материала есть в инвентаре.",
+    "uk": "Скільки штук матеріалу є в інвентарі.",
+    "ja": "インベントリにある素材の個数です。"
+  },
+  "code.act.if_item_amount.title": {
+    "en": "At least this many items",
+    "ru": "Предметов не меньше",
+    "uk": "Предметів не менше",
+    "ja": "アイテムが指定数以上"
+  },
+  "code.act.if_line_of_sight.hint": {
+    "en": "No opaque blocks between the player's eye and the target.",
+    "ru": "Между глазом игрока и целью нет непрозрачных блоков.",
+    "uk": "Між оком гравця та ціллю немає непрозорих блоків.",
+    "ja": "プレイヤーの目と対象の間に不透明ブロックがありません。"
+  },
+  "code.act.if_line_of_sight.title": {
+    "en": "Line of sight",
+    "ru": "Прямая видимость",
+    "uk": "Пряма видимість",
+    "ja": "視線が通る"
+  },
+  "code.act.if_looking_at.hint": {
+    "en": "The crosshair hits the hitbox. Tolerance is in degrees.",
+    "ru": "Прицел попадает в хитбокс. Погрешность в градусах.",
+    "uk": "Приціл потрапляє в хітбокс. Похибка в градусах.",
+    "ja": "照準が当たり判定に入ります。許容誤差は度数です。"
+  },
+  "code.act.if_looking_at.title": {
+    "en": "Looking at target",
+    "ru": "Смотрит на цель",
+    "uk": "Дивиться на ціль",
+    "ja": "対象を見ている"
+  },
+  "code.act.if_near_location.hint": {
+    "en": "The player is no farther than the radius from the point.",
+    "ru": "Игрок не дальше радиуса от точки.",
+    "uk": "Гравець не далі радіуса від точки.",
+    "ja": "プレイヤーが地点から半径以内にいます。"
+  },
+  "code.act.if_near_location.title": {
+    "en": "Near point",
+    "ru": "Рядом с точкой",
+    "uk": "Поруч із точкою",
+    "ja": "地点の近く"
+  },
+  "code.act.if_regex_match.hint": {
+    "en": "Checks a string with a regular expression.",
+    "ru": "Проверяет строку регулярным выражением.",
+    "uk": "Перевіряє рядок регулярним виразом.",
+    "ja": "正規表現で文字列を判定します。"
+  },
+  "code.act.if_regex_match.title": {
+    "en": "Regex match",
+    "ru": "Текст по Regex",
+    "uk": "Текст за Regex",
+    "ja": "正規表現で判定"
+  },
+  "code.act.if_wearing.hint": {
+    "en": "This material is in an armor slot. Empty slot means any piece.",
+    "ru": "В слоте брони этот материал. Пустой слот — любая часть.",
+    "uk": "У слоті броні цей матеріал. Порожній слот — будь-яка частина.",
+    "ja": "防具スロットにこの素材があります。スロットが空ならどの部位でも対象です。"
+  },
+  "code.act.if_wearing.title": {
+    "en": "Wearing armor",
+    "ru": "Надета броня",
+    "uk": "Надіта броня",
+    "ja": "防具を装備中"
+  },
   "code.act.in_lava.hint": {
     "en": "True, if the player is in lava.",
     "ru": "Правда, если игрок в лаве.",
@@ -2176,6 +2656,18 @@
     "ru": "Зона клика",
     "uk": "Зона кліка",
     "ja": "クリックゾーン"
+  },
+  "code.act.interaction_click.hint": {
+    "en": "Right-click or left-click on an Interaction. Click point is in hit_x, hit_y, hit_z.",
+    "ru": "ПКМ или ЛКМ по Interaction. Точка клика в hit_x, hit_y, hit_z.",
+    "uk": "ПКМ або ЛКМ по Interaction. Точка кліку в hit_x, hit_y, hit_z.",
+    "ja": "Interaction を右クリックまたは左クリック。クリック地点は hit_x、hit_y、hit_z に入ります。"
+  },
+  "code.act.interaction_click.title": {
+    "en": "Interaction click",
+    "ru": "Клик по зоне взаимодействия",
+    "uk": "Клік по зоні взаємодії",
+    "ja": "インタラクションをクリック"
   },
   "code.act.interpolate.hint": {
     "en": "For how many ticks the last text will reach the player.",
@@ -2309,6 +2801,30 @@
     "uk": "Зношення об’єкта",
     "ja": "アイテムの磨耗"
   },
+  "code.act.item_damage_get.hint": {
+    "en": "How much durability has already been used.",
+    "ru": "Сколько прочности уже потрачено.",
+    "uk": "Скільки міцності вже витрачено.",
+    "ja": "すでに消費した耐久値です。"
+  },
+  "code.act.item_damage_get.title": {
+    "en": "Item durability",
+    "ru": "Прочность предмета",
+    "uk": "Міцність предмета",
+    "ja": "アイテムの耐久値"
+  },
+  "code.act.item_damage_set.hint": {
+    "en": "How much durability has already been used.",
+    "ru": "Сколько прочности уже потрачено.",
+    "uk": "Скільки міцності вже витрачено.",
+    "ja": "すでに消費した耐久値です。"
+  },
+  "code.act.item_damage_set.title": {
+    "en": "Set durability",
+    "ru": "Задать прочность",
+    "uk": "Задати міцність",
+    "ja": "耐久値を設定"
+  },
   "code.act.item_disenchant.hint": {
     "en": "Empty name takes everything off.",
     "ru": "Пустое имя снимает все.",
@@ -2393,6 +2909,18 @@
     "uk": "Вилучити рядок опису",
     "ja": "説明行を削除する"
   },
+  "code.act.item_max_damage.hint": {
+    "en": "Full durability of the item.",
+    "ru": "Полный запас прочности предмета.",
+    "uk": "Повний запас міцності предмета.",
+    "ja": "アイテムの最大耐久値です。"
+  },
+  "code.act.item_max_damage.title": {
+    "en": "Max durability",
+    "ru": "Максимум прочности",
+    "uk": "Максимум міцності",
+    "ja": "最大耐久値"
+  },
   "code.act.item_name.hint": {
     "en": "Where to save, where to get a new text.",
     "ru": "Куда сохранить, откуда взять и новый текст.",
@@ -2440,6 +2968,42 @@
     "ru": "Записать предмет",
     "uk": "Записати предмет",
     "ja": "項目を書き留めます"
+  },
+  "code.act.item_set_custom_model.hint": {
+    "en": "A number or string of Custom Model Data.",
+    "ru": "Число или строка Custom Model Data.",
+    "uk": "Число або рядок Custom Model Data.",
+    "ja": "Custom Model Data の数値または文字列です。"
+  },
+  "code.act.item_set_custom_model.title": {
+    "en": "Item model",
+    "ru": "Модель предмета",
+    "uk": "Кастомна модель",
+    "ja": "アイテムモデル"
+  },
+  "code.act.item_set_food_component.hint": {
+    "en": "Any item gets the eating animation.",
+    "ru": "Любой предмет получает анимацию еды.",
+    "uk": "Будь-який предмет отримує анімацію їжі.",
+    "ja": "どのアイテムにも食べるアニメーションを付けます。"
+  },
+  "code.act.item_set_food_component.title": {
+    "en": "Make edible",
+    "ru": "Сделать съедобным",
+    "uk": "Зробити їстівним",
+    "ja": "食べられるようにする"
+  },
+  "code.act.item_set_glint.hint": {
+    "en": "Enchantment glint without fake enchantments.",
+    "ru": "Переливание без фейковых чар.",
+    "uk": "Перелив без фейкових чар.",
+    "ja": "偽のエンチャントなしで光沢を付けます。"
+  },
+  "code.act.item_set_glint.title": {
+    "en": "Item glint",
+    "ru": "Блеск предмета",
+    "uk": "Блиск предмета",
+    "ja": "アイテムの光沢"
   },
   "code.act.item_tag_del.hint": {
     "en": "Takes the mark off the item.",
@@ -2530,6 +3094,30 @@
     "ru": "Игрок вошёл в мир",
     "uk": "Гравець увійшов у світ",
     "ja": "プレイヤーがワールドに入りました"
+  },
+  "code.act.json_parse.hint": {
+    "en": "JSON text becomes a dictionary, list, or value.",
+    "ru": "Текст JSON становится словарём, списком или значением.",
+    "uk": "Текст JSON стає словником, списком або значенням.",
+    "ja": "JSON テキストを辞書、リスト、または値にします。"
+  },
+  "code.act.json_parse.title": {
+    "en": "Parse JSON",
+    "ru": "Разобрать JSON",
+    "uk": "Розібрати JSON",
+    "ja": "JSON を解析"
+  },
+  "code.act.json_stringify.hint": {
+    "en": "A dictionary, list, or value into a JSON string.",
+    "ru": "Словарь, список или значение в строку JSON.",
+    "uk": "Словник, список або значення в рядок JSON.",
+    "ja": "辞書、リスト、または値を JSON 文字列にします。"
+  },
+  "code.act.json_stringify.title": {
+    "en": "Build JSON",
+    "ru": "Собрать JSON",
+    "uk": "Зібрати JSON",
+    "ja": "JSON を組み立て"
   },
   "code.act.json_tell.hint": {
     "en": "Text, hint, link or command in chat.",
@@ -3491,6 +4079,18 @@
     "uk": "Відкрити книгу",
     "ja": "開いた本"
   },
+  "code.act.open_sign.hint": {
+    "en": "The player edits the sign at the point. The text later arrives with the Sign event.",
+    "ru": "Игрок правит табличку в точке. Текст потом придёт событием «Табличка».",
+    "uk": "Гравець править табличку в точці. Текст потім надійде подією «Табличка».",
+    "ja": "プレイヤーがその地点の看板を編集します。テキストは後で「看板」イベントで届きます。"
+  },
+  "code.act.open_sign.title": {
+    "en": "Open sign",
+    "ru": "Открыть табличку",
+    "uk": "Відкрити табличку",
+    "ja": "看板を開く"
+  },
   "code.act.oxygen.hint": {
     "en": "Underwater air supply. 300 is full.",
     "ru": "Запас воздуха под водой. 300 — полный.",
@@ -3689,6 +4289,42 @@
     "uk": "Швидкість",
     "ja": "スピード"
   },
+  "code.act.player_arm_swing.hint": {
+    "en": "Swing the main or off-hand, even into the air.",
+    "ru": "Взмах основной или второй рукой, даже в воздух.",
+    "uk": "Змах основною або другою рукою, навіть у повітря.",
+    "ja": "メインハンドまたはオフハンドを振ります。空振りでも動作します。"
+  },
+  "code.act.player_arm_swing.title": {
+    "en": "Arm swing",
+    "ru": "Взмах рукой",
+    "uk": "Змах рукою",
+    "ja": "腕を振る"
+  },
+  "code.act.player_changed_armor.hint": {
+    "en": "Equipped or removed an armor piece. The item is in %item%.",
+    "ru": "Надел или снял часть брони. Предмет в %item%.",
+    "uk": "Надів або зняв частину броні. Предмет у %item%.",
+    "ja": "防具を着けるか外したとき。アイテムは %item% に入ります。"
+  },
+  "code.act.player_changed_armor.title": {
+    "en": "Armor changed",
+    "ru": "Сменил броню",
+    "uk": "Змінив броню",
+    "ja": "防具を変更"
+  },
+  "code.act.player_client_options.hint": {
+    "en": "Language, field of view, render distance, or skin parts.",
+    "ru": "Язык, поле зрения, прорисовка или части скина.",
+    "uk": "Мова, поле зору, дальність промальовування або частини скіна.",
+    "ja": "言語、視野、描画距離、またはスキンの表示部位。"
+  },
+  "code.act.player_client_options.title": {
+    "en": "Client settings change",
+    "ru": "Смена настроек клиента",
+    "uk": "Зміна налаштувань клієнта",
+    "ja": "クライアント設定の変更"
+  },
   "code.act.player_event.velocity.hint": {
     "en": "You can cancel the recline.",
     "ru": "Можно отменить откидывание.",
@@ -3701,6 +4337,66 @@
     "uk": "Швидкість змінилася",
     "ja": "速度が変わりました"
   },
+  "code.act.player_freeze_input.hint": {
+    "en": "Blocks movement, jump, or look without the slowness effect.",
+    "ru": "Блокирует движение, прыжок или обзор без эффекта медлительности.",
+    "uk": "Блокує рух, стрибок або огляд без ефекту сповільнення.",
+    "ja": "移動、ジャンプ、視点操作を、鈍化効果なしで止めます。"
+  },
+  "code.act.player_freeze_input.title": {
+    "en": "Freeze input",
+    "ru": "Заморозить ввод",
+    "uk": "Заморозити введення",
+    "ja": "入力を固定"
+  },
+  "code.act.player_hunger_change.hint": {
+    "en": "The new hunger value is in %damage%.",
+    "ru": "Новое значение голода в %damage%.",
+    "uk": "Нове значення голоду в %damage%.",
+    "ja": "新しい満腹度は %damage% に入ります。"
+  },
+  "code.act.player_hunger_change.title": {
+    "en": "Hunger changed",
+    "ru": "Сменился голод",
+    "uk": "Змінився голод",
+    "ja": "満腹度が変化"
+  },
+  "code.act.player_input.hint": {
+    "en": "Fires when WASD, jump, sneak, or sprint changes.",
+    "ru": "Срабатывает, когда меняется WASD, прыжок, красться или бег.",
+    "uk": "Спрацьовує, коли змінюється WASD, стрибок, крастися або біг.",
+    "ja": "WASD、ジャンプ、スニーク、ダッシュが変わったときに動作します。"
+  },
+  "code.act.player_input.title": {
+    "en": "Key press",
+    "ru": "Нажатие клавиш",
+    "uk": "Натискання клавіш",
+    "ja": "キー入力"
+  },
+  "code.act.player_set_time.hint": {
+    "en": "Time of day for this player only. Empty restores world time.",
+    "ru": "Время суток только у этого игрока. Пусто — вернуть время мира.",
+    "uk": "Час доби лише в цього гравця. Порожньо — повернути час світу.",
+    "ja": "このプレイヤーだけの時刻です。空ならワールドの時刻に戻します。"
+  },
+  "code.act.player_set_time.title": {
+    "en": "Personal time",
+    "ru": "Личное время",
+    "uk": "Особистий час",
+    "ja": "個人の時刻"
+  },
+  "code.act.player_set_weather.hint": {
+    "en": "clear, rain, or empty to match the world.",
+    "ru": "ясно, дождь или пусто — как в мире.",
+    "uk": "ясно, дощ або порожньо — як у світі.",
+    "ja": "晴れ、雨、または空ならワールドと同じ。"
+  },
+  "code.act.player_set_weather.title": {
+    "en": "Personal weather",
+    "ru": "Личная погода",
+    "uk": "Особиста погода",
+    "ja": "個人の天候"
+  },
   "code.act.player_shot.hint": {
     "en": "The player's shell hit the player.",
     "ru": "Снаряд игрока попал в игрока.",
@@ -3712,6 +4408,30 @@
     "ru": "Игрок выстрелил в игрока",
     "uk": "Гравець вистрілив у гравця",
     "ja": "プレイヤーがプレイヤーに向かって撃った"
+  },
+  "code.act.player_teleport.hint": {
+    "en": "You can specify a cause: COMMAND, PLUGIN, ENDER_PEARL. Empty means any teleport.",
+    "ru": "Можно указать причину: COMMAND, PLUGIN, ENDER_PEARL. Пусто — любой телепорт.",
+    "uk": "Можна вказати причину: COMMAND, PLUGIN, ENDER_PEARL. Порожньо — будь-яка телепортація.",
+    "ja": "原因を指定できます: COMMAND、PLUGIN、ENDER_PEARL。空ならどのテレポートでも対象です。"
+  },
+  "code.act.player_teleport.title": {
+    "en": "Player teleported",
+    "ru": "Игрок телепортировался",
+    "uk": "Гравець телепортувався",
+    "ja": "プレイヤーがテレポート"
+  },
+  "code.act.player_totem.hint": {
+    "en": "A totem kept the player from dying.",
+    "ru": "Тотем не дал игроку умереть.",
+    "uk": "Тотем не дав гравцеві померти.",
+    "ja": "トーテムがプレイヤーの死亡を防ぎました。"
+  },
+  "code.act.player_totem.title": {
+    "en": "Totem of undying",
+    "ru": "Тотем спасения",
+    "uk": "Тотем безсмертя",
+    "ja": "不死のトーテム"
   },
   "code.act.pressure.hint": {
     "en": "Push plate and physical click.",
@@ -3748,6 +4468,18 @@
     "ru": "Попадание снаряда",
     "uk": "Попадання снаряда",
     "ja": "発射体の命中"
+  },
+  "code.act.projectile_collide_projectile.hint": {
+    "en": "A projectile hit another projectile. Types are in projectile_1 and projectile_2.",
+    "ru": "Снаряд ударил другой снаряд. Типы в projectile_1 и projectile_2.",
+    "uk": "Снаряд ударив інший снаряд. Типи в projectile_1 і projectile_2.",
+    "ja": "発射物が別の発射物に当たりました。種類は projectile_1 と projectile_2 に入ります。"
+  },
+  "code.act.projectile_collide_projectile.title": {
+    "en": "Projectile collision",
+    "ru": "Столкновение снарядов",
+    "uk": "Зіткнення снарядів",
+    "ja": "発射物の衝突"
   },
   "code.act.projectile_launch.hint": {
     "en": "Arrow, trident, potion.",
@@ -3875,6 +4607,18 @@
     "uk": "Промінь",
     "ja": "ビーム"
   },
+  "code.act.raycast_full.hint": {
+    "en": "Start point, direction, distance, and filters. Writes the hit point, normal, and entity.",
+    "ru": "Точка старта, направление, дистанция и фильтры. Пишет точку, нормаль и сущность.",
+    "uk": "Точка старту, напрямок, дистанція та фільтри. Записує точку, нормаль і сутність.",
+    "ja": "開始地点、方向、距離、フィルター。当たった地点、法線、エンティティを書き込みます。"
+  },
+  "code.act.raycast_full.title": {
+    "en": "Full raycast",
+    "ru": "Полный луч",
+    "uk": "Повний промінь",
+    "ja": "完全レイキャスト"
+  },
   "code.act.redstone.hint": {
     "en": "You can specify the block and the minimum signal. Empty, any.",
     "ru": "Можно указать блок и минимальный сигнал. Пусто — любой.",
@@ -3934,6 +4678,42 @@
     "ru": "Повторить",
     "uk": "Повторити",
     "ja": "繰り返す"
+  },
+  "code.act.repeat_blocks.hint": {
+    "en": "Code in brackets runs for each block in the area. The point is written to a variable.",
+    "ru": "Код в скобках идёт по каждому блоку области. Точка пишется в переменную.",
+    "uk": "Код у дужках іде по кожному блоку області. Точка записується у змінну.",
+    "ja": "括弧内のコードを範囲内の各ブロックで実行します。地点は変数に書き込まれます。"
+  },
+  "code.act.repeat_blocks.title": {
+    "en": "Repeat over blocks",
+    "ru": "Повтор по блокам",
+    "uk": "Повтор по блоках",
+    "ja": "ブロックごとに繰り返し"
+  },
+  "code.act.repeat_circle.hint": {
+    "en": "Code in brackets runs along points on a circle.",
+    "ru": "Код в скобках идёт по точкам окружности.",
+    "uk": "Код у дужках іде по точках кола.",
+    "ja": "括弧内のコードを円周上の点ごとに実行します。"
+  },
+  "code.act.repeat_circle.title": {
+    "en": "Repeat in a circle",
+    "ru": "Повтор по кругу",
+    "uk": "Повтор по колу",
+    "ja": "円周で繰り返し"
+  },
+  "code.act.repeat_list.hint": {
+    "en": "Code in brackets runs for each element. The element is written to a variable.",
+    "ru": "Код в скобках идёт по каждому элементу. Элемент пишется в переменную.",
+    "uk": "Код у дужках іде по кожному елементу. Елемент записується у змінну.",
+    "ja": "括弧内のコードを各要素で実行します。要素は変数に書き込まれます。"
+  },
+  "code.act.repeat_list.title": {
+    "en": "Repeat over list",
+    "ru": "Повтор по списку",
+    "uk": "Повтор списком",
+    "ja": "リストで繰り返し"
   },
   "code.act.repeat_while.hint": {
     "en": "Variable, sign and value. The code is in brackets as long as it's true.",
@@ -4295,6 +5075,18 @@
     "uk": "Додати до множини",
     "ja": "セットに追加"
   },
+  "code.act.set_armor.hint": {
+    "en": "Helmet, chestplate, leggings, and boots in one action.",
+    "ru": "Шлем, нагрудник, поножи и ботинки одним блоком.",
+    "uk": "Шолом, нагрудник, штани та черевики одним блоком.",
+    "ja": "ヘルメット、チェストプレート、レギンス、ブーツをまとめて設定します。"
+  },
+  "code.act.set_armor.title": {
+    "en": "Equip armor",
+    "ru": "Надеть броню",
+    "uk": "Надіти броню",
+    "ja": "防具を装備"
+  },
   "code.act.set_baby.hint": {
     "en": "Makes the chosen target small.",
     "ru": "да делает выбранную цель маленькой.",
@@ -4342,6 +5134,18 @@
     "ru": "Создать множество",
     "uk": "Створити множину",
     "ja": "セットの作成"
+  },
+  "code.act.set_cursor_item.hint": {
+    "en": "What the player is holding with the mouse in an open window.",
+    "ru": "То, что игрок держит мышью в открытом окне.",
+    "uk": "Те, що гравець тримає мишею у відкритому вікні.",
+    "ja": "開いている画面でプレイヤーがマウスで持っているアイテムです。"
+  },
+  "code.act.set_cursor_item.title": {
+    "en": "Cursor item",
+    "ru": "Предмет на курсоре",
+    "uk": "Предмет на курсорі",
+    "ja": "カーソル上のアイテム"
   },
   "code.act.set_diff.hint": {
     "en": "There's one and no two.",
@@ -4391,6 +5195,18 @@
     "uk": "Існує багато",
     "ja": "たくさんあります"
   },
+  "code.act.set_hotbar.hint": {
+    "en": "Nine hotbar items. An empty slot is skipped unless specified otherwise.",
+    "ru": "Девять предметов хотбара. Пустой слот пропускается, если не сказано иначе.",
+    "uk": "Дев’ять предметів хотбара. Порожній слот пропускається, якщо не сказано інакше.",
+    "ja": "ホットバーの 9 個のアイテムです。特に指定がなければ空スロットは飛ばします。"
+  },
+  "code.act.set_hotbar.title": {
+    "en": "Fill hotbar",
+    "ru": "Заполнить хотбар",
+    "uk": "Заповнити хотбар",
+    "ja": "ホットバーを埋める"
+  },
   "code.act.set_intersect.hint": {
     "en": "Just general.",
     "ru": "Только общее.",
@@ -4402,6 +5218,18 @@
     "ru": "Пересечение",
     "uk": "Перетин",
     "ja": "交差点"
+  },
+  "code.act.set_item_in_hand.hint": {
+    "en": "Main hand and off-hand. An empty field leaves that hand unchanged.",
+    "ru": "Основная и вторая рука. Пустое поле руку не трогает.",
+    "uk": "Основна і друга рука. Порожнє поле руку не чіпає.",
+    "ja": "メインハンドとオフハンド。空の欄はその手を変更しません。"
+  },
+  "code.act.set_item_in_hand.title": {
+    "en": "Item in hand",
+    "ru": "Предмет в руке",
+    "uk": "Предмет у руці",
+    "ja": "手持ちアイテム"
   },
   "code.act.set_level.hint": {
     "en": "Sets the level of experience.",
@@ -4426,6 +5254,30 @@
     "ru": "Множество в список",
     "uk": "Багато в список",
     "ja": "リストにたくさんあります"
+  },
+  "code.act.set_max_health.hint": {
+    "en": "Heart bar. 20 is the normal amount.",
+    "ru": "Полоска сердец. 20 — обычный запас.",
+    "uk": "Смужка сердець. 20 — звичайний запас.",
+    "ja": "ハートのバーです。通常は 20 です。"
+  },
+  "code.act.set_max_health.title": {
+    "en": "Max health",
+    "ru": "Максимум здоровья",
+    "uk": "Максимум здоров’я",
+    "ja": "最大体力"
+  },
+  "code.act.set_no_damage_ticks.hint": {
+    "en": "How many ticks after a hit the player takes no damage.",
+    "ru": "Сколько тиков после удара игрок не получает урон.",
+    "uk": "Скільки тіків після удару гравець не отримує шкоди.",
+    "ja": "被弾後、プレイヤーがダメージを受けないティック数です。"
+  },
+  "code.act.set_no_damage_ticks.title": {
+    "en": "Invulnerability ticks",
+    "ru": "Тики неуязвимости",
+    "uk": "Тіки невразливості",
+    "ja": "無敵ティック"
   },
   "code.act.set_remove.hint": {
     "en": "Deletes value.",
@@ -4522,6 +5374,18 @@
     "ru": "Выстрелил из лука",
     "uk": "Вистрілив з цибулі",
     "ja": "弓から撃たれる"
+  },
+  "code.act.show_advancement.hint": {
+    "en": "Advancement toast in the top right.",
+    "ru": "Всплывающее достижение справа сверху.",
+    "uk": "Спливне досягнення справа зверху.",
+    "ja": "右上に進捗のトーストを表示します。"
+  },
+  "code.act.show_advancement.title": {
+    "en": "Advancement toast",
+    "ru": "Тост достижения",
+    "uk": "Тост досягнення",
+    "ja": "進捗トースト"
   },
   "code.act.show_player.hint": {
     "en": "Seen again by everyone in the world.",
@@ -4829,6 +5693,90 @@
     "uk": "Забрати об’єкт",
     "ja": "アイテムを拾う"
   },
+  "code.act.team_collide.hint": {
+    "en": "always, never, pushOwnTeam, or pushOtherTeams.",
+    "ru": "always, never, pushOwnTeam или pushOtherTeams.",
+    "uk": "always, never, pushOwnTeam або pushOtherTeams.",
+    "ja": "always、never、pushOwnTeam、pushOtherTeams。"
+  },
+  "code.act.team_collide.title": {
+    "en": "Team collisions",
+    "ru": "Столкновения команды",
+    "uk": "Зіткнення команди",
+    "ja": "チームの衝突"
+  },
+  "code.act.team_color.hint": {
+    "en": "Name color: red, blue, gold, and others.",
+    "ru": "Цвет ника: red, blue, gold и другие.",
+    "uk": "Колір ніка: red, blue, gold та інші.",
+    "ja": "名前の色: red、blue、gold など。"
+  },
+  "code.act.team_color.title": {
+    "en": "Team color",
+    "ru": "Цвет команды",
+    "uk": "Колір команди",
+    "ja": "チームの色"
+  },
+  "code.act.team_create.hint": {
+    "en": "A scoreboard team of this world.",
+    "ru": "Команда табло этого мира.",
+    "uk": "Команда табло цього світу.",
+    "ja": "このワールドのスコアボードチームです。"
+  },
+  "code.act.team_create.title": {
+    "en": "Create team",
+    "ru": "Создать команду",
+    "uk": "Створити команду",
+    "ja": "チームを作成"
+  },
+  "code.act.team_friendly.hint": {
+    "en": "Yes allows damage within the team.",
+    "ru": "да разрешает урон внутри команды.",
+    "uk": "«так» дозволяє шкоду всередині команди.",
+    "ja": "「はい」でチーム内のダメージを許可します。"
+  },
+  "code.act.team_friendly.title": {
+    "en": "Friendly fire",
+    "ru": "Огонь по своим",
+    "uk": "Вогонь по своїх",
+    "ja": "同士討ち"
+  },
+  "code.act.team_join.hint": {
+    "en": "Adds the player or selected target to the team.",
+    "ru": "Добавляет игрока или выбранную цель в команду.",
+    "uk": "Додає гравця або вибрану ціль до команди.",
+    "ja": "プレイヤーまたは選択した対象をチームに追加します。"
+  },
+  "code.act.team_join.title": {
+    "en": "Join team",
+    "ru": "В команду",
+    "uk": "До команди",
+    "ja": "チームに参加"
+  },
+  "code.act.team_leave.hint": {
+    "en": "Removes the player from the team.",
+    "ru": "Убирает игрока из команды.",
+    "uk": "Прибирає гравця з команди.",
+    "ja": "プレイヤーをチームから外します。"
+  },
+  "code.act.team_leave.title": {
+    "en": "Leave team",
+    "ru": "Из команды",
+    "uk": "З команди",
+    "ja": "チームから外す"
+  },
+  "code.act.team_remove.hint": {
+    "en": "Removes this world's team.",
+    "ru": "Снимает команду этого мира.",
+    "uk": "Знімає команду цього світу.",
+    "ja": "このワールドのチームを削除します。"
+  },
+  "code.act.team_remove.title": {
+    "en": "Delete team",
+    "ru": "Удалить команду",
+    "uk": "Видалити команду",
+    "ja": "チームを削除"
+  },
   "code.act.teleport.hint": {
     "en": "Point and optional head rotation. The empty look remains the same.",
     "ru": "Точка и необязательный поворот головы. Пустой взгляд остаётся прежним.",
@@ -4840,6 +5788,18 @@
     "ru": "Телепорт в точку",
     "uk": "Телепортування в точку",
     "ja": "ある地点にテレポートする"
+  },
+  "code.act.text_color.hint": {
+    "en": "&a codes and MiniMessage become colored text.",
+    "ru": "Коды &a и MiniMessage становятся цветным текстом.",
+    "uk": "Коди &a і MiniMessage стають кольоровим текстом.",
+    "ja": "&a コードと MiniMessage を色付きテキストにします。"
+  },
+  "code.act.text_color.title": {
+    "en": "Apply colors",
+    "ru": "Перевести цвета",
+    "uk": "Застосувати кольори",
+    "ja": "色を適用"
   },
   "code.act.text_contains.hint": {
     "en": "There's this piece in the variable text.",
@@ -5009,6 +5969,18 @@
     "uk": "Початковий текст",
     "ja": "本文が始まります"
   },
+  "code.act.text_strip.hint": {
+    "en": "Removes MiniMessage, & codes, and §.",
+    "ru": "Убирает MiniMessage, &-коды и §.",
+    "uk": "Прибирає MiniMessage, &-коди і §.",
+    "ja": "MiniMessage、& コード、§ を取り除きます。"
+  },
+  "code.act.text_strip.title": {
+    "en": "Strip colors",
+    "ru": "Снять цвета",
+    "uk": "Зняти кольори",
+    "ja": "色を除去"
+  },
   "code.act.text_time.hint": {
     "en": "Java format, empty - yyyy-MM-dd HH:mm:ss.",
     "ru": "Формат Java, пусто — yyyy-MM-dd HH:mm:ss.",
@@ -5152,6 +6124,18 @@
     "ru": "Поворот головы",
     "uk": "Обертання голови",
     "ja": "頭を回して"
+  },
+  "code.act.uncancel.hint": {
+    "en": "Clears cancellation if the code has not waited yet.",
+    "ru": "Снимает отмену, если код ещё не ждал.",
+    "uk": "Знімає скасування, якщо код ще не чекав.",
+    "ja": "コードがまだ待機していなければ、キャンセルを解除します。"
+  },
+  "code.act.uncancel.title": {
+    "en": "Restore event",
+    "ru": "Вернуть событие",
+    "uk": "Повернути подію",
+    "ja": "イベントを戻す"
   },
   "code.act.use.hint": {
     "en": "You can specify the type of entity. Empty is any essence of code.",
@@ -5387,6 +6371,18 @@
     "uk": "Відняти вектори",
     "ja": "ベクトルの減算"
   },
+  "code.act.vector_spread.hint": {
+    "en": "Randomly deflects a vector within an angle.",
+    "ru": "Случайно отклоняет вектор в пределах угла.",
+    "uk": "Випадково відхиляє вектор у межах кута.",
+    "ja": "指定した角度の範囲でベクトルをランダムにずらします。"
+  },
+  "code.act.vector_spread.title": {
+    "en": "Cone spread",
+    "ru": "Разброс конусом",
+    "uk": "Розсіювання конусом",
+    "ja": "円錐状のばらつき"
+  },
   "code.act.vehicle_spawn.hint": {
     "en": "MINECART, OAK_BOAT and others.",
     "ru": "MINECART, OAK_BOAT и другие.",
@@ -5471,6 +6467,18 @@
     "uk": "Вікно відкрито",
     "ja": "窓が開いています"
   },
+  "code.act.world_bell.hint": {
+    "en": "A player or projectile hit a bell.",
+    "ru": "Игрок или снаряд ударил в колокол.",
+    "uk": "Гравець або снаряд ударив у дзвін.",
+    "ja": "プレイヤーまたは発射物が鐘を鳴らしました。"
+  },
+  "code.act.world_bell.title": {
+    "en": "Bell",
+    "ru": "Колокол",
+    "uk": "Дзвін",
+    "ja": "鐘"
+  },
   "code.act.world_event.break.hint": {
     "en": "You can specify the material. Empty, any block.",
     "ru": "Можно указать материал. Пусто — любой блок.",
@@ -5500,6 +6508,18 @@
     "ru": "Поджог",
     "uk": "Підпалюнок",
     "ja": "放火"
+  },
+  "code.act.world_lightning.hint": {
+    "en": "Lightning struck in the world.",
+    "ru": "Молния ударила в мире.",
+    "uk": "Блискавка вдарила у світі.",
+    "ja": "ワールドに雷が落ちました。"
+  },
+  "code.act.world_lightning.title": {
+    "en": "Lightning strike",
+    "ru": "Удар молнии",
+    "uk": "Удар блискавки",
+    "ja": "落雷"
   },
   "code.act.world_sound.hint": {
     "en": "They hear everything. For example, BLOCK_BELL_USE.",
@@ -5536,6 +6556,30 @@
     "ru": "Игра остановилась",
     "uk": "Гра зупинилася",
     "ja": "ゲームが停止しました"
+  },
+  "code.act.world_target_hit.hint": {
+    "en": "A projectile hit a target. Signal strength is in %damage%.",
+    "ru": "Снаряд попал в мишень. Сила сигнала в %damage%.",
+    "uk": "Снаряд влучив у мішень. Сила сигналу в %damage%.",
+    "ja": "発射物が的に当たりました。信号の強さは %damage% に入ります。"
+  },
+  "code.act.world_target_hit.title": {
+    "en": "Target",
+    "ru": "Мишень",
+    "uk": "Мішень",
+    "ja": "的"
+  },
+  "code.act.world_tnt_prime.hint": {
+    "en": "TNT was primed.",
+    "ru": "Динамит получил запал.",
+    "uk": "Динаміт отримав запал.",
+    "ja": "TNT に点火されました。"
+  },
+  "code.act.world_tnt_prime.title": {
+    "en": "TNT primed",
+    "ru": "Поджиг динамита",
+    "uk": "Підпал динаміту",
+    "ja": "TNT 点火"
   },
   "code.act.xp_at_least.hint": {
     "en": "All experience points, not level.",
@@ -6419,6 +7463,126 @@
     "uk": "Блок",
     "ja": "ブロック"
   },
+  "code.arg.block_powered.0.hint": {
+    "en": "x,y,z. Empty uses the player's location.",
+    "ru": "x,y,z. Пусто — точка игрока.",
+    "uk": "x,y,z. Порожньо — точка гравця.",
+    "ja": "x,y,z。空欄ならプレイヤーの位置。"
+  },
+  "code.arg.block_powered.0.title": {
+    "en": "Point",
+    "ru": "Точка",
+    "uk": "Точка",
+    "ja": "地点"
+  },
+  "code.arg.block_powered.1.example": {
+    "en": "да",
+    "ru": "да",
+    "uk": "да",
+    "ja": "да"
+  },
+  "code.arg.block_powered.1.hint": {
+    "en": "Yes turns it on.",
+    "ru": "да включает.",
+    "uk": "так вмикає.",
+    "ja": "「はい」でオンになります。"
+  },
+  "code.arg.block_powered.1.title": {
+    "en": "Power",
+    "ru": "Питание",
+    "uk": "Живлення",
+    "ja": "動力"
+  },
+  "code.arg.block_state_get.0.hint": {
+    "en": "x,y,z. Empty uses the player's location.",
+    "ru": "x,y,z. Пусто — точка игрока.",
+    "uk": "x,y,z. Порожньо — точка гравця.",
+    "ja": "x,y,z。空欄ならプレイヤーの位置。"
+  },
+  "code.arg.block_state_get.0.title": {
+    "en": "Point",
+    "ru": "Точка",
+    "uk": "Точка",
+    "ja": "地点"
+  },
+  "code.arg.block_state_get.1.example": {
+    "en": "итог",
+    "ru": "итог",
+    "uk": "итог",
+    "ja": "итог"
+  },
+  "code.arg.block_state_get.1.hint": {
+    "en": "Result variable.",
+    "ru": "Переменная результата.",
+    "uk": "Змінна результату.",
+    "ja": "結果を入れる変数。"
+  },
+  "code.arg.block_state_get.1.title": {
+    "en": "Into",
+    "ru": "Куда",
+    "uk": "Куди",
+    "ja": "出力先"
+  },
+  "code.arg.block_state_set.0.hint": {
+    "en": "x,y,z. Empty uses the player's location.",
+    "ru": "x,y,z. Пусто — точка игрока.",
+    "uk": "x,y,z. Порожньо — точка гравця.",
+    "ja": "x,y,z。空欄ならプレイヤーの位置。"
+  },
+  "code.arg.block_state_set.0.title": {
+    "en": "Point",
+    "ru": "Точка",
+    "uk": "Точка",
+    "ja": "地点"
+  },
+  "code.arg.block_state_set.1.example": {
+    "en": "minecraft:oak_stairs[facing=east]",
+    "ru": "minecraft:oak_stairs[facing=east]",
+    "uk": "minecraft:oak_stairs[facing=east]",
+    "ja": "minecraft:oak_stairs[facing=east]"
+  },
+  "code.arg.block_state_set.1.hint": {
+    "en": "Block string with properties.",
+    "ru": "Строка блока со свойствами.",
+    "uk": "Рядок блока з властивостями.",
+    "ja": "プロパティ付きのブロック文字列。"
+  },
+  "code.arg.block_state_set.1.title": {
+    "en": "State",
+    "ru": "Состояние",
+    "uk": "Стан",
+    "ja": "状態"
+  },
+  "code.arg.block_waterlogged.0.hint": {
+    "en": "x,y,z. Empty uses the player's location.",
+    "ru": "x,y,z. Пусто — точка игрока.",
+    "uk": "x,y,z. Порожньо — точка гравця.",
+    "ja": "x,y,z。空欄ならプレイヤーの位置。"
+  },
+  "code.arg.block_waterlogged.0.title": {
+    "en": "Point",
+    "ru": "Точка",
+    "uk": "Точка",
+    "ja": "地点"
+  },
+  "code.arg.block_waterlogged.1.example": {
+    "en": "да",
+    "ru": "да",
+    "uk": "да",
+    "ja": "да"
+  },
+  "code.arg.block_waterlogged.1.hint": {
+    "en": "Yes waterlogs it.",
+    "ru": "да заливает.",
+    "uk": "так заливає.",
+    "ja": "「はい」で水没させます。"
+  },
+  "code.arg.block_waterlogged.1.title": {
+    "en": "Water",
+    "ru": "Вода",
+    "uk": "Вода",
+    "ja": "水"
+  },
   "code.arg.board_create.0.example": {
     "en": "счёт",
     "ru": "счёт",
@@ -6820,6 +7984,18 @@
     "ru": "Функция",
     "uk": "Функція",
     "ja": "関数"
+  },
+  "code.arg.camera_spectate.0.hint": {
+    "en": "Name, UUID, or empty to release the camera.",
+    "ru": "Ник, UUID или пусто — снять камеру.",
+    "uk": "Нік, UUID або порожньо — зняти камеру.",
+    "ja": "名前、UUID、または空欄でカメラを解除。"
+  },
+  "code.arg.camera_spectate.0.title": {
+    "en": "Target",
+    "ru": "Цель",
+    "uk": "Ціль",
+    "ja": "対象"
   },
   "code.arg.chat.0.example": {
     "en": "старт",
@@ -7493,6 +8669,36 @@
     "uk": "Режим",
     "ja": "モード"
   },
+  "code.arg.destroy_block.0.hint": {
+    "en": "x,y,z. Empty uses the player's location.",
+    "ru": "x,y,z. Пусто — точка игрока.",
+    "uk": "x,y,z. Порожньо — точка гравця.",
+    "ja": "x,y,z。空欄ならプレイヤーの位置。"
+  },
+  "code.arg.destroy_block.0.title": {
+    "en": "Point",
+    "ru": "Точка",
+    "uk": "Точка",
+    "ja": "地点"
+  },
+  "code.arg.destroy_block.1.example": {
+    "en": "да",
+    "ru": "да",
+    "uk": "да",
+    "ja": "да"
+  },
+  "code.arg.destroy_block.1.hint": {
+    "en": "Yes drops the items.",
+    "ru": "да — выпадут предметы.",
+    "uk": "так — випадуть предмети.",
+    "ja": "「はい」でアイテムがドロップします。"
+  },
+  "code.arg.destroy_block.1.title": {
+    "en": "Drops",
+    "ru": "Дроп",
+    "uk": "Дроп",
+    "ja": "ドロップ"
+  },
   "code.arg.dialogue.0.hint": {
     "en": "An empty slot is missed.",
     "ru": "Пустой слот пропускается.",
@@ -8069,6 +9275,24 @@
     "uk": "Крапка",
     "ja": "ドット"
   },
+  "code.arg.display_matrix.0.example": {
+    "en": "1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1",
+    "ru": "1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1",
+    "uk": "1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1",
+    "ja": "1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1"
+  },
+  "code.arg.display_matrix.0.hint": {
+    "en": "16 numbers separated by commas, column-major.",
+    "ru": "16 чисел через запятую, по столбцам.",
+    "uk": "16 чисел через кому, по стовпцях.",
+    "ja": "カンマ区切りの16個の数値。列優先。"
+  },
+  "code.arg.display_matrix.0.title": {
+    "en": "Matrix",
+    "ru": "Матрица",
+    "uk": "Матриця",
+    "ja": "行列"
+  },
   "code.arg.display_tune.0.example": {
     "en": "1",
     "ru": "1",
@@ -8591,6 +9815,54 @@
     "uk": "Кмітливий",
     "ja": "知能"
   },
+  "code.arg.entity_armor.0.hint": {
+    "en": "Item or material.",
+    "ru": "Предмет или материал.",
+    "uk": "Предмет або матеріал.",
+    "ja": "アイテムまたは素材。"
+  },
+  "code.arg.entity_armor.0.title": {
+    "en": "Helmet",
+    "ru": "Шлем",
+    "uk": "Шолом",
+    "ja": "ヘルメット"
+  },
+  "code.arg.entity_armor.1.hint": {
+    "en": "Item or material.",
+    "ru": "Предмет или материал.",
+    "uk": "Предмет або матеріал.",
+    "ja": "アイテムまたは素材。"
+  },
+  "code.arg.entity_armor.1.title": {
+    "en": "Chestplate",
+    "ru": "Нагрудник",
+    "uk": "Нагрудник",
+    "ja": "チェストプレート"
+  },
+  "code.arg.entity_armor.2.hint": {
+    "en": "Item or material.",
+    "ru": "Предмет или материал.",
+    "uk": "Предмет або матеріал.",
+    "ja": "アイテムまたは素材。"
+  },
+  "code.arg.entity_armor.2.title": {
+    "en": "Leggings",
+    "ru": "Поножи",
+    "uk": "Штани",
+    "ja": "レギンス"
+  },
+  "code.arg.entity_armor.3.hint": {
+    "en": "Item or material.",
+    "ru": "Предмет или материал.",
+    "uk": "Предмет або матеріал.",
+    "ja": "アイテムまたは素材。"
+  },
+  "code.arg.entity_armor.3.title": {
+    "en": "Boots",
+    "ru": "Ботинки",
+    "uk": "Черевики",
+    "ja": "ブーツ"
+  },
   "code.arg.entity_effect.0.example": {
     "en": "SPEED",
     "ru": "SPEED",
@@ -8711,6 +9983,30 @@
     "uk": "Істота",
     "ja": "生き物"
   },
+  "code.arg.entity_hand.0.hint": {
+    "en": "Item in the main hand.",
+    "ru": "Предмет в основной руке.",
+    "uk": "Предмет в основній руці.",
+    "ja": "メインハンドのアイテム。"
+  },
+  "code.arg.entity_hand.0.title": {
+    "en": "Main",
+    "ru": "Основная",
+    "uk": "Основна",
+    "ja": "メイン"
+  },
+  "code.arg.entity_hand.1.hint": {
+    "en": "Item in the off-hand.",
+    "ru": "Предмет во второй руке.",
+    "uk": "Предмет у другій руці.",
+    "ja": "オフハンドのアイテム。"
+  },
+  "code.arg.entity_hand.1.title": {
+    "en": "Off-hand",
+    "ru": "Вторая",
+    "uk": "Друга",
+    "ja": "オフハンド"
+  },
   "code.arg.entity_heal.0.hint": {
     "en": "Half of hearts. Empty, full.",
     "ru": "Половинки сердец. Пусто — полное.",
@@ -8759,6 +10055,42 @@
     "uk": "Тіки",
     "ja": "ティキ"
   },
+  "code.arg.entity_leash.0.example": {
+    "en": "%player%",
+    "ru": "%player%",
+    "uk": "%player%",
+    "ja": "%player%"
+  },
+  "code.arg.entity_leash.0.hint": {
+    "en": "Name or UUID. Empty removes the leash.",
+    "ru": "Ник или UUID. Пусто — снять поводок.",
+    "uk": "Нік або UUID. Порожньо — зняти повідець.",
+    "ja": "名前または UUID。空欄ならリードを外します。"
+  },
+  "code.arg.entity_leash.0.title": {
+    "en": "To whom",
+    "ru": "К кому",
+    "uk": "До кого",
+    "ja": "つなぐ相手"
+  },
+  "code.arg.entity_max_health.0.example": {
+    "en": "40",
+    "ru": "40",
+    "uk": "40",
+    "ja": "40"
+  },
+  "code.arg.entity_max_health.0.hint": {
+    "en": "Maximum in half-hearts.",
+    "ru": "Максимум в половинках сердец.",
+    "uk": "Максимум у половинках сердець.",
+    "ja": "ハート半分単位の最大値。"
+  },
+  "code.arg.entity_max_health.0.title": {
+    "en": "Health",
+    "ru": "Здоровье",
+    "uk": "Здоров'я",
+    "ja": "体力"
+  },
   "code.arg.entity_named.0.example": {
     "en": "Страж",
     "ru": "Страж",
@@ -8776,6 +10108,54 @@
     "ru": "Имя",
     "uk": "Назва",
     "ja": "名前"
+  },
+  "code.arg.entity_passenger.0.example": {
+    "en": "%player%",
+    "ru": "%player%",
+    "uk": "%player%",
+    "ja": "%player%"
+  },
+  "code.arg.entity_passenger.0.hint": {
+    "en": "Name, UUID, or empty to dismount.",
+    "ru": "Ник, UUID или пусто — ссадить.",
+    "uk": "Нік, UUID або порожньо — зсадити.",
+    "ja": "名前、UUID、または空欄で降ろします。"
+  },
+  "code.arg.entity_passenger.0.title": {
+    "en": "Who",
+    "ru": "Кого",
+    "uk": "Кого",
+    "ja": "誰"
+  },
+  "code.arg.entity_pose.0.example": {
+    "en": "SITTING",
+    "ru": "SITTING",
+    "uk": "SITTING",
+    "ja": "SITTING"
+  },
+  "code.arg.entity_pose.0.hint": {
+    "en": "Pose name.",
+    "ru": "Имя позы.",
+    "uk": "Назва пози.",
+    "ja": "ポーズ名。"
+  },
+  "code.arg.entity_pose.0.title": {
+    "en": "Pose",
+    "ru": "Поза",
+    "uk": "Поза",
+    "ja": "ポーズ"
+  },
+  "code.arg.entity_pose_change.0.hint": {
+    "en": "Empty means any.",
+    "ru": "Пусто — любое.",
+    "uk": "Порожньо — будь-яке.",
+    "ja": "空欄なら任意。"
+  },
+  "code.arg.entity_pose_change.0.title": {
+    "en": "Pose",
+    "ru": "Поза",
+    "uk": "Поза",
+    "ja": "ポーズ"
   },
   "code.arg.entity_push.0.example": {
     "en": "0",
@@ -8848,6 +10228,24 @@
     "ru": "Имя",
     "uk": "Назва",
     "ja": "名前"
+  },
+  "code.arg.entity_sit.0.example": {
+    "en": "да",
+    "ru": "да",
+    "uk": "да",
+    "ja": "да"
+  },
+  "code.arg.entity_sit.0.hint": {
+    "en": "Yes makes it sit.",
+    "ru": "да сажает.",
+    "uk": "так саджає.",
+    "ja": "「はい」で座らせます。"
+  },
+  "code.arg.entity_sit.0.title": {
+    "en": "Sitting",
+    "ru": "Сидит",
+    "uk": "Сидить",
+    "ja": "座る"
   },
   "code.arg.entity_spawn.0.hint": {
     "en": "Empty, any.",
@@ -8932,6 +10330,24 @@
     "ru": "Тип",
     "uk": "Тип",
     "ja": "タイプ"
+  },
+  "code.arg.entity_walk_speed.0.example": {
+    "en": "0.3",
+    "ru": "0.3",
+    "uk": "0.3",
+    "ja": "0.3"
+  },
+  "code.arg.entity_walk_speed.0.hint": {
+    "en": "Movement attribute value.",
+    "ru": "Число атрибута движения.",
+    "uk": "Число атрибута руху.",
+    "ja": "移動属性の数値。"
+  },
+  "code.arg.entity_walk_speed.0.title": {
+    "en": "Speed",
+    "ru": "Скорость",
+    "uk": "Швидкість",
+    "ja": "速度"
   },
   "code.arg.event_damage.0.example": {
     "en": "1",
@@ -9058,30 +10474,6 @@
     "ru": "Заменить",
     "uk": "Перезаписати",
     "ja": "交換する"
-  },
-  "code.arg.frames.0.hint": {
-    "en": "How many ticks one frame lasts. 2 is fast, 4 is smooth.",
-    "ru": "Сколько тиков держится один кадр. 2 — быстро, 4 — плавно.",
-    "uk": "Скільки тіків тримається один кадр. 2 — швидко, 4 — плавно.",
-    "ja": "1 フレームが保持されるティック数。2 は速く、4 は滑らかです。"
-  },
-  "code.arg.frames.0.title": {
-    "en": "Tempo",
-    "ru": "Темп",
-    "uk": "Темп",
-    "ja": "テンポ"
-  },
-  "code.arg.frames.1.hint": {
-    "en": "How many times to play the whole flash.",
-    "ru": "Сколько раз проиграть вспышку целиком.",
-    "uk": "Скільки разів програти спалах повністю.",
-    "ja": "閃光全体を再生する回数。"
-  },
-  "code.arg.frames.1.title": {
-    "en": "Repeats",
-    "ru": "Повтор",
-    "uk": "Повтор",
-    "ja": "繰り返し"
   },
   "code.arg.firework.0.hint": {
     "en": "x,y,z. Empty is the player's point.",
@@ -9280,6 +10672,60 @@
     "ru": "Голод",
     "uk": "Голод",
     "ja": "飢え"
+  },
+  "code.arg.frames.0.example": {
+    "en": "2",
+    "ru": "2",
+    "uk": "2",
+    "ja": "2"
+  },
+  "code.arg.frames.0.hint": {
+    "en": "How many ticks one frame lasts. 2 is fast, 4 is smooth.",
+    "ru": "Сколько тиков держится один кадр. 2 — быстро, 4 — плавно.",
+    "uk": "Скільки тіків тримається один кадр. 2 — швидко, 4 — плавно.",
+    "ja": "1 フレームが保持されるティック数。2 は速く、4 は滑らかです。"
+  },
+  "code.arg.frames.0.title": {
+    "en": "Tempo",
+    "ru": "Темп",
+    "uk": "Темп",
+    "ja": "テンポ"
+  },
+  "code.arg.frames.1.example": {
+    "en": "1",
+    "ru": "1",
+    "uk": "1",
+    "ja": "1"
+  },
+  "code.arg.frames.1.hint": {
+    "en": "How many times to play the whole flash.",
+    "ru": "Сколько раз проиграть вспышку целиком.",
+    "uk": "Скільки разів програти спалах повністю.",
+    "ja": "閃光全体を再生する回数。"
+  },
+  "code.arg.frames.1.title": {
+    "en": "Repeats",
+    "ru": "Повтор",
+    "uk": "Повтор",
+    "ja": "繰り返し"
+  },
+  "code.arg.frames.2.example": {
+    "en": "Вспышка",
+    "ru": "Вспышка",
+    "uk": "Вспышка",
+    "ja": "Вспышка"
+  },
+  "code.arg.frames.2.hint": {
+    "en": "Left-click cycles the transition style.",
+    "ru": "ЛКМ переключает вид перехода.",
+    "uk": "ЛКМ перемикає вид переходу.",
+    "ja": "左クリックで遷移の種類を切り替えます。"
+  },
+  "code.arg.frames.2.title": {
+    "en": "Transition",
+    "ru": "Переход",
+    "uk": "Перехід",
+    "ja": "遷移"
   },
   "code.arg.freeze.0.example": {
     "en": "140",
@@ -9857,6 +11303,444 @@
     "uk": "Слот",
     "ja": "スロット"
   },
+  "code.arg.if_block_empty.0.hint": {
+    "en": "x,y,z. Empty uses the player's location.",
+    "ru": "x,y,z. Пусто — точка игрока.",
+    "uk": "x,y,z. Порожньо — точка гравця.",
+    "ja": "x,y,z。空欄ならプレイヤーの位置。"
+  },
+  "code.arg.if_block_empty.0.title": {
+    "en": "Point",
+    "ru": "Точка",
+    "uk": "Точка",
+    "ja": "地点"
+  },
+  "code.arg.if_block_liquid.0.hint": {
+    "en": "x,y,z. Empty uses the player's location.",
+    "ru": "x,y,z. Пусто — точка игрока.",
+    "uk": "x,y,z. Порожньо — точка гравця.",
+    "ja": "x,y,z。空欄ならプレイヤーの位置。"
+  },
+  "code.arg.if_block_liquid.0.title": {
+    "en": "Point",
+    "ru": "Точка",
+    "uk": "Точка",
+    "ja": "地点"
+  },
+  "code.arg.if_block_passable.0.hint": {
+    "en": "x,y,z. Empty uses the player's location.",
+    "ru": "x,y,z. Пусто — точка игрока.",
+    "uk": "x,y,z. Порожньо — точка гравця.",
+    "ja": "x,y,z。空欄ならプレイヤーの位置。"
+  },
+  "code.arg.if_block_passable.0.title": {
+    "en": "Point",
+    "ru": "Точка",
+    "uk": "Точка",
+    "ja": "地点"
+  },
+  "code.arg.if_block_powered.0.hint": {
+    "en": "x,y,z. Empty uses the player's location.",
+    "ru": "x,y,z. Пусто — точка игрока.",
+    "uk": "x,y,z. Порожньо — точка гравця.",
+    "ja": "x,y,z。空欄ならプレイヤーの位置。"
+  },
+  "code.arg.if_block_powered.0.title": {
+    "en": "Point",
+    "ru": "Точка",
+    "uk": "Точка",
+    "ja": "地点"
+  },
+  "code.arg.if_block_solid.0.hint": {
+    "en": "x,y,z. Empty uses the player's location.",
+    "ru": "x,y,z. Пусто — точка игрока.",
+    "uk": "x,y,z. Порожньо — точка гравця.",
+    "ja": "x,y,z。空欄ならプレイヤーの位置。"
+  },
+  "code.arg.if_block_solid.0.title": {
+    "en": "Point",
+    "ru": "Точка",
+    "uk": "Точка",
+    "ja": "地点"
+  },
+  "code.arg.if_bounding_box_overlap.0.hint": {
+    "en": "Name or UUID. Empty uses the selected one.",
+    "ru": "Ник или UUID. Пусто — выбранная.",
+    "uk": "Нік або UUID. Порожньо — вибрана.",
+    "ja": "名前または UUID。空欄なら選択中のもの。"
+  },
+  "code.arg.if_bounding_box_overlap.0.title": {
+    "en": "First",
+    "ru": "Первая",
+    "uk": "Перша",
+    "ja": "1つ目"
+  },
+  "code.arg.if_bounding_box_overlap.1.example": {
+    "en": "%player%",
+    "ru": "%player%",
+    "uk": "%player%",
+    "ja": "%player%"
+  },
+  "code.arg.if_bounding_box_overlap.1.hint": {
+    "en": "Name or UUID.",
+    "ru": "Ник или UUID.",
+    "uk": "Нік або UUID.",
+    "ja": "名前または UUID。"
+  },
+  "code.arg.if_bounding_box_overlap.1.title": {
+    "en": "Second",
+    "ru": "Вторая",
+    "uk": "Друга",
+    "ja": "2つ目"
+  },
+  "code.arg.if_can_see_entity.0.hint": {
+    "en": "Name, UUID, or empty for the selected target.",
+    "ru": "Ник, UUID или пусто — выбранная цель.",
+    "uk": "Нік, UUID або порожньо — вибрана ціль.",
+    "ja": "名前、UUID、または空欄なら選択中の対象。"
+  },
+  "code.arg.if_can_see_entity.0.title": {
+    "en": "Who",
+    "ru": "Кого",
+    "uk": "Кого",
+    "ja": "誰"
+  },
+  "code.arg.if_can_see_player.0.hint": {
+    "en": "Another player's name.",
+    "ru": "Ник другого игрока.",
+    "uk": "Нік іншого гравця.",
+    "ja": "別のプレイヤーの名前。"
+  },
+  "code.arg.if_can_see_player.0.title": {
+    "en": "Who",
+    "ru": "Кого",
+    "uk": "Кого",
+    "ja": "誰"
+  },
+  "code.arg.if_clicked_slot.0.example": {
+    "en": "0",
+    "ru": "0",
+    "uk": "0",
+    "ja": "0"
+  },
+  "code.arg.if_clicked_slot.0.hint": {
+    "en": "Slot number.",
+    "ru": "Номер слота.",
+    "uk": "Номер слота.",
+    "ja": "スロット番号。"
+  },
+  "code.arg.if_clicked_slot.0.title": {
+    "en": "Slot",
+    "ru": "Слот",
+    "uk": "Слот",
+    "ja": "スロット"
+  },
+  "code.arg.if_current_slot.0.example": {
+    "en": "0",
+    "ru": "0",
+    "uk": "0",
+    "ja": "0"
+  },
+  "code.arg.if_current_slot.0.hint": {
+    "en": "Number starting at 0.",
+    "ru": "Номер с 0.",
+    "uk": "Номер з 0.",
+    "ja": "0 から始まる番号。"
+  },
+  "code.arg.if_current_slot.0.title": {
+    "en": "Slot",
+    "ru": "Слот",
+    "uk": "Слот",
+    "ja": "スロット"
+  },
+  "code.arg.if_cycle_running.0.example": {
+    "en": "таймер",
+    "ru": "таймер",
+    "uk": "таймер",
+    "ja": "таймер"
+  },
+  "code.arg.if_cycle_running.0.hint": {
+    "en": "Loop name.",
+    "ru": "Имя цикла.",
+    "uk": "Ім'я циклу.",
+    "ja": "ループ名。"
+  },
+  "code.arg.if_cycle_running.0.title": {
+    "en": "Loop",
+    "ru": "Цикл",
+    "uk": "Цикл",
+    "ja": "ループ"
+  },
+  "code.arg.if_has_cooldown.0.example": {
+    "en": "ENDER_PEARL",
+    "ru": "ENDER_PEARL",
+    "uk": "ENDER_PEARL",
+    "ja": "ENDER_PEARL"
+  },
+  "code.arg.if_has_cooldown.0.hint": {
+    "en": "For example ENDER_PEARL.",
+    "ru": "Например ENDER_PEARL.",
+    "uk": "Наприклад ENDER_PEARL.",
+    "ja": "例: ENDER_PEARL。"
+  },
+  "code.arg.if_has_cooldown.0.title": {
+    "en": "Item",
+    "ru": "Предмет",
+    "uk": "Предмет",
+    "ja": "アイテム"
+  },
+  "code.arg.if_in_area.0.example": {
+    "en": "0,64,0",
+    "ru": "0,64,0",
+    "uk": "0,64,0",
+    "ja": "0,64,0"
+  },
+  "code.arg.if_in_area.0.hint": {
+    "en": "First corner.",
+    "ru": "Первый угол.",
+    "uk": "Перший кут.",
+    "ja": "1つ目の角。"
+  },
+  "code.arg.if_in_area.0.title": {
+    "en": "First",
+    "ru": "Первая",
+    "uk": "Перша",
+    "ja": "1つ目"
+  },
+  "code.arg.if_in_area.1.example": {
+    "en": "10,80,10",
+    "ru": "10,80,10",
+    "uk": "10,80,10",
+    "ja": "10,80,10"
+  },
+  "code.arg.if_in_area.1.hint": {
+    "en": "Second corner.",
+    "ru": "Второй угол.",
+    "uk": "Другий кут.",
+    "ja": "2つ目の角。"
+  },
+  "code.arg.if_in_area.1.title": {
+    "en": "Second",
+    "ru": "Вторая",
+    "uk": "Друга",
+    "ja": "2つ目"
+  },
+  "code.arg.if_in_light_level.0.example": {
+    "en": "0",
+    "ru": "0",
+    "uk": "0",
+    "ja": "0"
+  },
+  "code.arg.if_in_light_level.0.hint": {
+    "en": "Minimum.",
+    "ru": "Минимум.",
+    "uk": "Мінімум.",
+    "ja": "最小。"
+  },
+  "code.arg.if_in_light_level.0.title": {
+    "en": "From",
+    "ru": "От",
+    "uk": "Від",
+    "ja": "から"
+  },
+  "code.arg.if_in_light_level.1.example": {
+    "en": "7",
+    "ru": "7",
+    "uk": "7",
+    "ja": "7"
+  },
+  "code.arg.if_in_light_level.1.hint": {
+    "en": "Maximum.",
+    "ru": "Максимум.",
+    "uk": "Максимум.",
+    "ja": "最大。"
+  },
+  "code.arg.if_in_light_level.1.title": {
+    "en": "To",
+    "ru": "До",
+    "uk": "До",
+    "ja": "まで"
+  },
+  "code.arg.if_item_amount.0.example": {
+    "en": "DIAMOND",
+    "ru": "DIAMOND",
+    "uk": "DIAMOND",
+    "ja": "DIAMOND"
+  },
+  "code.arg.if_item_amount.0.hint": {
+    "en": "Material.",
+    "ru": "Материал.",
+    "uk": "Матеріал.",
+    "ja": "素材。"
+  },
+  "code.arg.if_item_amount.0.title": {
+    "en": "Item",
+    "ru": "Предмет",
+    "uk": "Предмет",
+    "ja": "アイテム"
+  },
+  "code.arg.if_item_amount.1.example": {
+    "en": "1",
+    "ru": "1",
+    "uk": "1",
+    "ja": "1"
+  },
+  "code.arg.if_item_amount.1.hint": {
+    "en": "Minimum count.",
+    "ru": "Минимум штук.",
+    "uk": "Мінімум штук.",
+    "ja": "最小個数。"
+  },
+  "code.arg.if_item_amount.1.title": {
+    "en": "Amount",
+    "ru": "Сколько",
+    "uk": "Скільки",
+    "ja": "個数"
+  },
+  "code.arg.if_line_of_sight.0.hint": {
+    "en": "Name, UUID, or point x,y,z. Empty uses the selected entity.",
+    "ru": "Ник, UUID или точка x,y,z. Пусто — выбранная сущность.",
+    "uk": "Нік, UUID або точка x,y,z. Порожньо — вибрана сутність.",
+    "ja": "名前、UUID、または地点 x,y,z。空欄なら選択中のエンティティ。"
+  },
+  "code.arg.if_line_of_sight.0.title": {
+    "en": "Target",
+    "ru": "Цель",
+    "uk": "Ціль",
+    "ja": "対象"
+  },
+  "code.arg.if_looking_at.0.hint": {
+    "en": "Name or UUID. Empty uses the selected entity.",
+    "ru": "Ник или UUID. Пусто — выбранная сущность.",
+    "uk": "Нік або UUID. Порожньо — вибрана сутність.",
+    "ja": "名前または UUID。空欄なら選択中のエンティティ。"
+  },
+  "code.arg.if_looking_at.0.title": {
+    "en": "Target",
+    "ru": "Цель",
+    "uk": "Ціль",
+    "ja": "対象"
+  },
+  "code.arg.if_looking_at.1.example": {
+    "en": "8",
+    "ru": "8",
+    "uk": "8",
+    "ja": "8"
+  },
+  "code.arg.if_looking_at.1.hint": {
+    "en": "Tolerance in degrees.",
+    "ru": "Допуск в градусах.",
+    "uk": "Допуск у градусах.",
+    "ja": "許容角度（度）。"
+  },
+  "code.arg.if_looking_at.1.title": {
+    "en": "Angle",
+    "ru": "Угол",
+    "uk": "Кут",
+    "ja": "角度"
+  },
+  "code.arg.if_near_location.0.hint": {
+    "en": "x,y,z. Empty uses the player's location.",
+    "ru": "x,y,z. Пусто — точка игрока.",
+    "uk": "x,y,z. Порожньо — точка гравця.",
+    "ja": "x,y,z。空欄ならプレイヤーの位置。"
+  },
+  "code.arg.if_near_location.0.title": {
+    "en": "Point",
+    "ru": "Точка",
+    "uk": "Точка",
+    "ja": "地点"
+  },
+  "code.arg.if_near_location.1.example": {
+    "en": "3",
+    "ru": "3",
+    "uk": "3",
+    "ja": "3"
+  },
+  "code.arg.if_near_location.1.hint": {
+    "en": "Distance in blocks.",
+    "ru": "Расстояние в блоках.",
+    "uk": "Відстань у блоках.",
+    "ja": "ブロック単位の距離。"
+  },
+  "code.arg.if_near_location.1.title": {
+    "en": "Radius",
+    "ru": "Радиус",
+    "uk": "Радіус",
+    "ja": "半径"
+  },
+  "code.arg.if_regex_match.0.example": {
+    "en": "игрок 12",
+    "ru": "игрок 12",
+    "uk": "игрок 12",
+    "ja": "игрок 12"
+  },
+  "code.arg.if_regex_match.0.hint": {
+    "en": "String.",
+    "ru": "Строка.",
+    "uk": "Рядок.",
+    "ja": "文字列。"
+  },
+  "code.arg.if_regex_match.0.title": {
+    "en": "Text",
+    "ru": "Текст",
+    "uk": "Текст",
+    "ja": "テキスト"
+  },
+  "code.arg.if_regex_match.1.example": {
+    "en": "\\d+",
+    "ru": "\\d+",
+    "uk": "\\d+",
+    "ja": "\\d+"
+  },
+  "code.arg.if_regex_match.1.hint": {
+    "en": "Expression.",
+    "ru": "Выражение.",
+    "uk": "Вираз.",
+    "ja": "式。"
+  },
+  "code.arg.if_regex_match.1.title": {
+    "en": "Pattern",
+    "ru": "Шаблон",
+    "uk": "Шаблон",
+    "ja": "パターン"
+  },
+  "code.arg.if_wearing.0.example": {
+    "en": "нагрудник",
+    "ru": "нагрудник",
+    "uk": "нагрудник",
+    "ja": "нагрудник"
+  },
+  "code.arg.if_wearing.0.hint": {
+    "en": "helmet, chestplate, leggings, or boots. Empty means any piece.",
+    "ru": "шлем, нагрудник, поножи или ботинки. Пусто — любая часть.",
+    "uk": "шолом, нагрудник, штани або черевики. Порожньо — будь-яка частина.",
+    "ja": "ヘルメット、チェストプレート、レギンス、またはブーツ。空欄ならどの部位でも。"
+  },
+  "code.arg.if_wearing.0.title": {
+    "en": "Slot",
+    "ru": "Слот",
+    "uk": "Слот",
+    "ja": "スロット"
+  },
+  "code.arg.if_wearing.1.example": {
+    "en": "IRON_CHESTPLATE",
+    "ru": "IRON_CHESTPLATE",
+    "uk": "IRON_CHESTPLATE",
+    "ja": "IRON_CHESTPLATE"
+  },
+  "code.arg.if_wearing.1.hint": {
+    "en": "Material. Empty means any worn item.",
+    "ru": "Материал. Пусто — любой надетый.",
+    "uk": "Матеріал. Порожньо — будь-який надітий.",
+    "ja": "素材。空欄なら装備中のどれでも。"
+  },
+  "code.arg.if_wearing.1.title": {
+    "en": "Item",
+    "ru": "Предмет",
+    "uk": "Предмет",
+    "ja": "アイテム"
+  },
   "code.arg.in_vehicle.0.hint": {
     "en": "Empty, any. For example, BOAT or HORSE.",
     "ru": "Пусто — любой. Например BOAT или HORSE.",
@@ -9868,6 +11752,18 @@
     "ru": "Транспорт",
     "uk": "Транспорт",
     "ja": "輸送"
+  },
+  "code.arg.interaction_click.0.hint": {
+    "en": "Empty means any.",
+    "ru": "Пусто — любое.",
+    "uk": "Порожньо — будь-яке.",
+    "ja": "空欄なら任意。"
+  },
+  "code.arg.interaction_click.0.title": {
+    "en": "Type",
+    "ru": "Тип",
+    "uk": "Тип",
+    "ja": "種類"
   },
   "code.arg.interpolate.0.example": {
     "en": "20",
@@ -10120,6 +12016,78 @@
     "ru": "Предмет",
     "uk": "Предмет",
     "ja": "アイテム"
+  },
+  "code.arg.item_damage_get.0.example": {
+    "en": "меч",
+    "ru": "меч",
+    "uk": "меч",
+    "ja": "меч"
+  },
+  "code.arg.item_damage_get.0.hint": {
+    "en": "Item variable.",
+    "ru": "Переменная предмета.",
+    "uk": "Змінна предмета.",
+    "ja": "アイテムの変数。"
+  },
+  "code.arg.item_damage_get.0.title": {
+    "en": "Item",
+    "ru": "Предмет",
+    "uk": "Предмет",
+    "ja": "アイテム"
+  },
+  "code.arg.item_damage_get.1.example": {
+    "en": "итог",
+    "ru": "итог",
+    "uk": "итог",
+    "ja": "итог"
+  },
+  "code.arg.item_damage_get.1.hint": {
+    "en": "Result variable.",
+    "ru": "Переменная результата.",
+    "uk": "Змінна результату.",
+    "ja": "結果を入れる変数。"
+  },
+  "code.arg.item_damage_get.1.title": {
+    "en": "Into",
+    "ru": "Куда",
+    "uk": "Куди",
+    "ja": "出力先"
+  },
+  "code.arg.item_damage_set.0.example": {
+    "en": "меч",
+    "ru": "меч",
+    "uk": "меч",
+    "ja": "меч"
+  },
+  "code.arg.item_damage_set.0.hint": {
+    "en": "Item variable.",
+    "ru": "Переменная предмета.",
+    "uk": "Змінна предмета.",
+    "ja": "アイテムの変数。"
+  },
+  "code.arg.item_damage_set.0.title": {
+    "en": "Item",
+    "ru": "Предмет",
+    "uk": "Предмет",
+    "ja": "アイテム"
+  },
+  "code.arg.item_damage_set.1.example": {
+    "en": "10",
+    "ru": "10",
+    "uk": "10",
+    "ja": "10"
+  },
+  "code.arg.item_damage_set.1.hint": {
+    "en": "Durability already used.",
+    "ru": "Потраченная прочность.",
+    "uk": "Витрачена міцність.",
+    "ja": "すでに減った耐久値。"
+  },
+  "code.arg.item_damage_set.1.title": {
+    "en": "Wear",
+    "ru": "Износ",
+    "uk": "Знос",
+    "ja": "消耗"
   },
   "code.arg.item_disenchant.0.example": {
     "en": "меч",
@@ -10385,6 +12353,42 @@
     "uk": "Рядок",
     "ja": "ライン"
   },
+  "code.arg.item_max_damage.0.example": {
+    "en": "меч",
+    "ru": "меч",
+    "uk": "меч",
+    "ja": "меч"
+  },
+  "code.arg.item_max_damage.0.hint": {
+    "en": "Item variable.",
+    "ru": "Переменная предмета.",
+    "uk": "Змінна предмета.",
+    "ja": "アイテムの変数。"
+  },
+  "code.arg.item_max_damage.0.title": {
+    "en": "Item",
+    "ru": "Предмет",
+    "uk": "Предмет",
+    "ja": "アイテム"
+  },
+  "code.arg.item_max_damage.1.example": {
+    "en": "итог",
+    "ru": "итог",
+    "uk": "итог",
+    "ja": "итог"
+  },
+  "code.arg.item_max_damage.1.hint": {
+    "en": "Result variable.",
+    "ru": "Переменная результата.",
+    "uk": "Змінна результату.",
+    "ja": "結果を入れる変数。"
+  },
+  "code.arg.item_max_damage.1.title": {
+    "en": "Into",
+    "ru": "Куда",
+    "uk": "Куди",
+    "ja": "出力先"
+  },
   "code.arg.item_name.0.example": {
     "en": "меч",
     "ru": "меч",
@@ -10588,6 +12592,150 @@
     "ru": "Предмет",
     "uk": "Предмет",
     "ja": "アイテム"
+  },
+  "code.arg.item_set_custom_model.0.example": {
+    "en": "меч",
+    "ru": "меч",
+    "uk": "меч",
+    "ja": "меч"
+  },
+  "code.arg.item_set_custom_model.0.hint": {
+    "en": "Variable with the item.",
+    "ru": "Переменная с предметом.",
+    "uk": "Змінна з предметом.",
+    "ja": "アイテムが入った変数。"
+  },
+  "code.arg.item_set_custom_model.0.title": {
+    "en": "Item",
+    "ru": "Предмет",
+    "uk": "Предмет",
+    "ja": "アイテム"
+  },
+  "code.arg.item_set_custom_model.1.example": {
+    "en": "1",
+    "ru": "1",
+    "uk": "1",
+    "ja": "1"
+  },
+  "code.arg.item_set_custom_model.1.hint": {
+    "en": "Number or model name.",
+    "ru": "Число или имя модели.",
+    "uk": "Число або назва моделі.",
+    "ja": "数値またはモデル名。"
+  },
+  "code.arg.item_set_custom_model.1.title": {
+    "en": "Model",
+    "ru": "Модель",
+    "uk": "Модель",
+    "ja": "モデル"
+  },
+  "code.arg.item_set_food_component.0.example": {
+    "en": "палка",
+    "ru": "палка",
+    "uk": "палка",
+    "ja": "палка"
+  },
+  "code.arg.item_set_food_component.0.hint": {
+    "en": "Variable with the item.",
+    "ru": "Переменная с предметом.",
+    "uk": "Змінна з предметом.",
+    "ja": "アイテムが入った変数。"
+  },
+  "code.arg.item_set_food_component.0.title": {
+    "en": "Item",
+    "ru": "Предмет",
+    "uk": "Предмет",
+    "ja": "アイテム"
+  },
+  "code.arg.item_set_food_component.1.example": {
+    "en": "4",
+    "ru": "4",
+    "uk": "4",
+    "ja": "4"
+  },
+  "code.arg.item_set_food_component.1.hint": {
+    "en": "Hunger points.",
+    "ru": "Очки голода.",
+    "uk": "Очки голоду.",
+    "ja": "満腹度の回復量。"
+  },
+  "code.arg.item_set_food_component.1.title": {
+    "en": "Nutrition",
+    "ru": "Питательность",
+    "uk": "Поживність",
+    "ja": "満腹度"
+  },
+  "code.arg.item_set_food_component.2.example": {
+    "en": "2.4",
+    "ru": "2.4",
+    "uk": "2.4",
+    "ja": "2.4"
+  },
+  "code.arg.item_set_food_component.2.hint": {
+    "en": "Hidden saturation.",
+    "ru": "Скрытая сытость.",
+    "uk": "Приховане насичення.",
+    "ja": "隠し満腹度。"
+  },
+  "code.arg.item_set_food_component.2.title": {
+    "en": "Saturation",
+    "ru": "Насыщение",
+    "uk": "Насичення",
+    "ja": "隠し満腹度"
+  },
+  "code.arg.item_set_food_component.3.example": {
+    "en": "нет",
+    "ru": "нет",
+    "uk": "нет",
+    "ja": "нет"
+  },
+  "code.arg.item_set_food_component.3.hint": {
+    "en": "Yes lets it be eaten even when hunger is full.",
+    "ru": "да — можно есть даже при полном голоде.",
+    "uk": "так — можна їсти навіть при повному голоді.",
+    "ja": "「はい」なら満腹でも食べられます。"
+  },
+  "code.arg.item_set_food_component.3.title": {
+    "en": "Always",
+    "ru": "Всегда",
+    "uk": "Завжди",
+    "ja": "常に"
+  },
+  "code.arg.item_set_glint.0.example": {
+    "en": "меч",
+    "ru": "меч",
+    "uk": "меч",
+    "ja": "меч"
+  },
+  "code.arg.item_set_glint.0.hint": {
+    "en": "Variable with the item.",
+    "ru": "Переменная с предметом.",
+    "uk": "Змінна з предметом.",
+    "ja": "アイテムが入った変数。"
+  },
+  "code.arg.item_set_glint.0.title": {
+    "en": "Item",
+    "ru": "Предмет",
+    "uk": "Предмет",
+    "ja": "アイテム"
+  },
+  "code.arg.item_set_glint.1.example": {
+    "en": "да",
+    "ru": "да",
+    "uk": "да",
+    "ja": "да"
+  },
+  "code.arg.item_set_glint.1.hint": {
+    "en": "Yes or no.",
+    "ru": "да или нет.",
+    "uk": "так чи ні.",
+    "ja": "「はい」または「いいえ」。"
+  },
+  "code.arg.item_set_glint.1.title": {
+    "en": "Glint",
+    "ru": "Блестит",
+    "uk": "Блищить",
+    "ja": "光沢"
   },
   "code.arg.item_tag_del.0.example": {
     "en": "меч",
@@ -10864,6 +13012,78 @@
     "ru": "Ник",
     "uk": "Прізвисько",
     "ja": "ニック"
+  },
+  "code.arg.json_parse.0.example": {
+    "en": "{\"очки\":3}",
+    "ru": "{\"очки\":3}",
+    "uk": "{\"очки\":3}",
+    "ja": "{\"очки\":3}"
+  },
+  "code.arg.json_parse.0.hint": {
+    "en": "JSON string.",
+    "ru": "Строка JSON.",
+    "uk": "Рядок JSON.",
+    "ja": "JSON 文字列。"
+  },
+  "code.arg.json_parse.0.title": {
+    "en": "Text",
+    "ru": "Текст",
+    "uk": "Текст",
+    "ja": "テキスト"
+  },
+  "code.arg.json_parse.1.example": {
+    "en": "итог",
+    "ru": "итог",
+    "uk": "итог",
+    "ja": "итог"
+  },
+  "code.arg.json_parse.1.hint": {
+    "en": "Result variable.",
+    "ru": "Переменная результата.",
+    "uk": "Змінна результату.",
+    "ja": "結果を入れる変数。"
+  },
+  "code.arg.json_parse.1.title": {
+    "en": "Into",
+    "ru": "Куда",
+    "uk": "Куди",
+    "ja": "出力先"
+  },
+  "code.arg.json_stringify.0.example": {
+    "en": "итог",
+    "ru": "итог",
+    "uk": "итог",
+    "ja": "итог"
+  },
+  "code.arg.json_stringify.0.hint": {
+    "en": "Variable.",
+    "ru": "Переменная.",
+    "uk": "Змінна.",
+    "ja": "変数。"
+  },
+  "code.arg.json_stringify.0.title": {
+    "en": "From",
+    "ru": "Откуда",
+    "uk": "Звідки",
+    "ja": "入力元"
+  },
+  "code.arg.json_stringify.1.example": {
+    "en": "итог",
+    "ru": "итог",
+    "uk": "итог",
+    "ja": "итог"
+  },
+  "code.arg.json_stringify.1.hint": {
+    "en": "Result variable.",
+    "ru": "Переменная результата.",
+    "uk": "Змінна результату.",
+    "ja": "結果を入れる変数。"
+  },
+  "code.arg.json_stringify.1.title": {
+    "en": "Into",
+    "ru": "Куда",
+    "uk": "Куди",
+    "ja": "出力先"
   },
   "code.arg.json_tell.0.example": {
     "en": "Нажми",
@@ -13601,6 +15821,36 @@
     "uk": "Посилання",
     "ja": "リンク"
   },
+  "code.arg.open_sign.0.hint": {
+    "en": "x,y,z. Empty uses the player's location.",
+    "ru": "x,y,z. Пусто — точка игрока.",
+    "uk": "x,y,z. Порожньо — точка гравця.",
+    "ja": "x,y,z。空欄ならプレイヤーの位置。"
+  },
+  "code.arg.open_sign.0.title": {
+    "en": "Point",
+    "ru": "Точка",
+    "uk": "Точка",
+    "ja": "地点"
+  },
+  "code.arg.open_sign.1.example": {
+    "en": "front",
+    "ru": "front",
+    "uk": "front",
+    "ja": "front"
+  },
+  "code.arg.open_sign.1.hint": {
+    "en": "front or back.",
+    "ru": "front или back.",
+    "uk": "front або back.",
+    "ja": "front または back。"
+  },
+  "code.arg.open_sign.1.title": {
+    "en": "Side",
+    "ru": "Сторона",
+    "uk": "Сторона",
+    "ja": "面"
+  },
   "code.arg.oxygen.0.example": {
     "en": "300",
     "ru": "300",
@@ -14333,6 +16583,120 @@
     "uk": "Вглуб’ я",
     "ja": "もっと深く"
   },
+  "code.arg.player_arm_swing.0.hint": {
+    "en": "Empty means any.",
+    "ru": "Пусто — любое.",
+    "uk": "Порожньо — будь-яке.",
+    "ja": "空欄なら任意。"
+  },
+  "code.arg.player_arm_swing.0.title": {
+    "en": "Hand",
+    "ru": "Рука",
+    "uk": "Рука",
+    "ja": "手"
+  },
+  "code.arg.player_changed_armor.0.hint": {
+    "en": "HEAD, CHEST, LEGS, or FEET. Empty means any.",
+    "ru": "HEAD, CHEST, LEGS или FEET. Пусто — любой.",
+    "uk": "HEAD, CHEST, LEGS або FEET. Порожньо — будь-який.",
+    "ja": "HEAD、CHEST、LEGS、または FEET。空欄なら任意。"
+  },
+  "code.arg.player_changed_armor.0.title": {
+    "en": "Slot",
+    "ru": "Слот",
+    "uk": "Слот",
+    "ja": "スロット"
+  },
+  "code.arg.player_freeze_input.0.example": {
+    "en": "да",
+    "ru": "да",
+    "uk": "да",
+    "ja": "да"
+  },
+  "code.arg.player_freeze_input.0.hint": {
+    "en": "Yes blocks walking.",
+    "ru": "да — нельзя ходить.",
+    "uk": "так — не можна ходити.",
+    "ja": "「はい」で歩けなくなります。"
+  },
+  "code.arg.player_freeze_input.0.title": {
+    "en": "Movement",
+    "ru": "Движение",
+    "uk": "Рух",
+    "ja": "移動"
+  },
+  "code.arg.player_freeze_input.1.example": {
+    "en": "да",
+    "ru": "да",
+    "uk": "да",
+    "ja": "да"
+  },
+  "code.arg.player_freeze_input.1.hint": {
+    "en": "Yes blocks jumping.",
+    "ru": "да — нельзя прыгать.",
+    "uk": "так — не можна стрибати.",
+    "ja": "「はい」でジャンプできなくなります。"
+  },
+  "code.arg.player_freeze_input.1.title": {
+    "en": "Jump",
+    "ru": "Прыжок",
+    "uk": "Стрибок",
+    "ja": "ジャンプ"
+  },
+  "code.arg.player_freeze_input.2.example": {
+    "en": "нет",
+    "ru": "нет",
+    "uk": "нет",
+    "ja": "нет"
+  },
+  "code.arg.player_freeze_input.2.hint": {
+    "en": "Yes blocks looking around.",
+    "ru": "да — нельзя крутить голову.",
+    "uk": "так — не можна крутити голову.",
+    "ja": "「はい」で視点を動かせなくなります。"
+  },
+  "code.arg.player_freeze_input.2.title": {
+    "en": "Look",
+    "ru": "Обзор",
+    "uk": "Огляд",
+    "ja": "視点"
+  },
+  "code.arg.player_set_time.0.example": {
+    "en": "13000",
+    "ru": "13000",
+    "uk": "13000",
+    "ja": "13000"
+  },
+  "code.arg.player_set_time.0.hint": {
+    "en": "0 is sunrise, 13000 is night. Empty uses world time.",
+    "ru": "0 — рассвет, 13000 — ночь. Пусто — как в мире.",
+    "uk": "0 — світанок, 13000 — ніч. Порожньо — як у світі.",
+    "ja": "0 は夜明け、13000 は夜。空欄ならワールドと同じ。"
+  },
+  "code.arg.player_set_time.0.title": {
+    "en": "Ticks",
+    "ru": "Тики",
+    "uk": "Тіки",
+    "ja": "ティック"
+  },
+  "code.arg.player_set_weather.0.example": {
+    "en": "дождь",
+    "ru": "дождь",
+    "uk": "дождь",
+    "ja": "дождь"
+  },
+  "code.arg.player_set_weather.0.hint": {
+    "en": "clear, rain, or empty.",
+    "ru": "ясно, дождь или пусто.",
+    "uk": "ясно, дощ або порожньо.",
+    "ja": "晴れ、雨、または空欄。"
+  },
+  "code.arg.player_set_weather.0.title": {
+    "en": "Weather",
+    "ru": "Погода",
+    "uk": "Погода",
+    "ja": "天候"
+  },
   "code.arg.player_shot.0.hint": {
     "en": "Empty, any. For example, ARROW.",
     "ru": "Пусто — любой. Например ARROW.",
@@ -14344,6 +16708,18 @@
     "ru": "Снаряд",
     "uk": "Снаряд",
     "ja": "発射体"
+  },
+  "code.arg.player_teleport.0.hint": {
+    "en": "Empty means any. For example PLUGIN.",
+    "ru": "Пусто — любая. Например PLUGIN.",
+    "uk": "Порожньо — будь-яка. Наприклад PLUGIN.",
+    "ja": "空欄なら任意。例: PLUGIN。"
+  },
+  "code.arg.player_teleport.0.title": {
+    "en": "Cause",
+    "ru": "Причина",
+    "uk": "Причина",
+    "ja": "原因"
   },
   "code.arg.pressure.0.hint": {
     "en": "Empty, any.",
@@ -14368,6 +16744,18 @@
     "ru": "Снаряд",
     "uk": "Снаряд",
     "ja": "発射体"
+  },
+  "code.arg.projectile_collide_projectile.0.hint": {
+    "en": "Empty means any.",
+    "ru": "Пусто — любое.",
+    "uk": "Порожньо — будь-яке.",
+    "ja": "空欄なら任意。"
+  },
+  "code.arg.projectile_collide_projectile.0.title": {
+    "en": "Projectile",
+    "ru": "Снаряд",
+    "uk": "Снаряд",
+    "ja": "飛び道具"
   },
   "code.arg.projectile_launch.0.hint": {
     "en": "Empty, any.",
@@ -14573,6 +16961,138 @@
     "uk": "Далекість",
     "ja": "範囲"
   },
+  "code.arg.raycast_full.0.hint": {
+    "en": "x,y,z. Empty uses the player's eyes.",
+    "ru": "x,y,z. Пусто — глаза игрока.",
+    "uk": "x,y,z. Порожньо — очі гравця.",
+    "ja": "x,y,z。空欄ならプレイヤーの目の位置。"
+  },
+  "code.arg.raycast_full.0.title": {
+    "en": "Start",
+    "ru": "Старт",
+    "uk": "Старт",
+    "ja": "開始"
+  },
+  "code.arg.raycast_full.1.hint": {
+    "en": "Vector x,y,z. Empty uses the player's look.",
+    "ru": "Вектор x,y,z. Пусто — взгляд игрока.",
+    "uk": "Вектор x,y,z. Порожньо — погляд гравця.",
+    "ja": "ベクトル x,y,z。空欄ならプレイヤーの視線。"
+  },
+  "code.arg.raycast_full.1.title": {
+    "en": "Direction",
+    "ru": "Направление",
+    "uk": "Напрям",
+    "ja": "方向"
+  },
+  "code.arg.raycast_full.2.example": {
+    "en": "32",
+    "ru": "32",
+    "uk": "32",
+    "ja": "32"
+  },
+  "code.arg.raycast_full.2.hint": {
+    "en": "Range in blocks.",
+    "ru": "Дальность в блоках.",
+    "uk": "Дальність у блоках.",
+    "ja": "ブロック単位の射程。"
+  },
+  "code.arg.raycast_full.2.title": {
+    "en": "Distance",
+    "ru": "Дистанция",
+    "uk": "Дистанція",
+    "ja": "距離"
+  },
+  "code.arg.raycast_full.3.example": {
+    "en": "нет",
+    "ru": "нет",
+    "uk": "нет",
+    "ja": "нет"
+  },
+  "code.arg.raycast_full.3.hint": {
+    "en": "Yes lets the ray pass through water.",
+    "ru": "да — луч идёт сквозь воду.",
+    "uk": "так — промінь іде крізь воду.",
+    "ja": "「はい」なら光線が水を通り抜けます。"
+  },
+  "code.arg.raycast_full.3.title": {
+    "en": "Skip water",
+    "ru": "Без воды",
+    "uk": "Без води",
+    "ja": "水を無視"
+  },
+  "code.arg.raycast_full.4.example": {
+    "en": "да",
+    "ru": "да",
+    "uk": "да",
+    "ja": "да"
+  },
+  "code.arg.raycast_full.4.hint": {
+    "en": "Yes lets grass and signs pass the ray.",
+    "ru": "да — трава и таблички не останавливают.",
+    "uk": "так — трава й таблички не зупиняють.",
+    "ja": "「はい」なら草や看板で止まりません。"
+  },
+  "code.arg.raycast_full.4.title": {
+    "en": "Through passable",
+    "ru": "Сквозь проходимое",
+    "uk": "Крізь прохідне",
+    "ja": "通過可能を貫通"
+  },
+  "code.arg.raycast_full.5.example": {
+    "en": "hit",
+    "ru": "hit",
+    "uk": "hit",
+    "ja": "hit"
+  },
+  "code.arg.raycast_full.5.hint": {
+    "en": "Where to write the hit point.",
+    "ru": "Куда записать попадание.",
+    "uk": "Куди записати влучання.",
+    "ja": "命中地点の書き込み先。"
+  },
+  "code.arg.raycast_full.5.title": {
+    "en": "Point",
+    "ru": "Точка",
+    "uk": "Точка",
+    "ja": "地点"
+  },
+  "code.arg.raycast_full.6.example": {
+    "en": "normal",
+    "ru": "normal",
+    "uk": "normal",
+    "ja": "normal"
+  },
+  "code.arg.raycast_full.6.hint": {
+    "en": "Where to write the face.",
+    "ru": "Куда записать сторону.",
+    "uk": "Куди записати сторону.",
+    "ja": "面の書き込み先。"
+  },
+  "code.arg.raycast_full.6.title": {
+    "en": "Normal",
+    "ru": "Нормаль",
+    "uk": "Нормаль",
+    "ja": "法線"
+  },
+  "code.arg.raycast_full.7.example": {
+    "en": "entity",
+    "ru": "entity",
+    "uk": "entity",
+    "ja": "entity"
+  },
+  "code.arg.raycast_full.7.hint": {
+    "en": "Where to write the entity name.",
+    "ru": "Куда записать имя сущности.",
+    "uk": "Куди записати ім'я сутності.",
+    "ja": "エンティティ名の書き込み先。"
+  },
+  "code.arg.raycast_full.7.title": {
+    "en": "Entity",
+    "ru": "Сущность",
+    "uk": "Сутність",
+    "ja": "エンティティ"
+  },
   "code.arg.redstone.0.example": {
     "en": "REDSTONE_WIRE",
     "ru": "REDSTONE_WIRE",
@@ -14650,6 +17170,168 @@
     "ru": "Раз",
     "uk": "Один",
     "ja": "一度"
+  },
+  "code.arg.repeat_blocks.0.example": {
+    "en": "блок",
+    "ru": "блок",
+    "uk": "блок",
+    "ja": "блок"
+  },
+  "code.arg.repeat_blocks.0.hint": {
+    "en": "Where to write the block point.",
+    "ru": "Куда писать точку блока.",
+    "uk": "Куди писати точку блока.",
+    "ja": "ブロック地点の書き込み先。"
+  },
+  "code.arg.repeat_blocks.0.title": {
+    "en": "Into",
+    "ru": "Куда",
+    "uk": "Куди",
+    "ja": "出力先"
+  },
+  "code.arg.repeat_blocks.1.example": {
+    "en": "0,64,0",
+    "ru": "0,64,0",
+    "uk": "0,64,0",
+    "ja": "0,64,0"
+  },
+  "code.arg.repeat_blocks.1.hint": {
+    "en": "First corner.",
+    "ru": "Первый угол.",
+    "uk": "Перший кут.",
+    "ja": "1つ目の角。"
+  },
+  "code.arg.repeat_blocks.1.title": {
+    "en": "First",
+    "ru": "Первая",
+    "uk": "Перша",
+    "ja": "1つ目"
+  },
+  "code.arg.repeat_blocks.2.example": {
+    "en": "4,68,4",
+    "ru": "4,68,4",
+    "uk": "4,68,4",
+    "ja": "4,68,4"
+  },
+  "code.arg.repeat_blocks.2.hint": {
+    "en": "Second corner.",
+    "ru": "Второй угол.",
+    "uk": "Другий кут.",
+    "ja": "2つ目の角。"
+  },
+  "code.arg.repeat_blocks.2.title": {
+    "en": "Second",
+    "ru": "Вторая",
+    "uk": "Друга",
+    "ja": "2つ目"
+  },
+  "code.arg.repeat_circle.0.example": {
+    "en": "точка",
+    "ru": "точка",
+    "uk": "точка",
+    "ja": "точка"
+  },
+  "code.arg.repeat_circle.0.hint": {
+    "en": "Where to write the point.",
+    "ru": "Куда писать точку.",
+    "uk": "Куди писати точку.",
+    "ja": "地点の書き込み先。"
+  },
+  "code.arg.repeat_circle.0.title": {
+    "en": "Into",
+    "ru": "Куда",
+    "uk": "Куди",
+    "ja": "出力先"
+  },
+  "code.arg.repeat_circle.1.example": {
+    "en": "0,64,0",
+    "ru": "0,64,0",
+    "uk": "0,64,0",
+    "ja": "0,64,0"
+  },
+  "code.arg.repeat_circle.1.hint": {
+    "en": "Circle center.",
+    "ru": "Центр круга.",
+    "uk": "Центр кола.",
+    "ja": "円の中心。"
+  },
+  "code.arg.repeat_circle.1.title": {
+    "en": "Center",
+    "ru": "Центр",
+    "uk": "Центр",
+    "ja": "中心"
+  },
+  "code.arg.repeat_circle.2.example": {
+    "en": "4",
+    "ru": "4",
+    "uk": "4",
+    "ja": "4"
+  },
+  "code.arg.repeat_circle.2.hint": {
+    "en": "Radius in blocks.",
+    "ru": "Радиус в блоках.",
+    "uk": "Радіус у блоках.",
+    "ja": "ブロック単位の半径。"
+  },
+  "code.arg.repeat_circle.2.title": {
+    "en": "Radius",
+    "ru": "Радиус",
+    "uk": "Радіус",
+    "ja": "半径"
+  },
+  "code.arg.repeat_circle.3.example": {
+    "en": "12",
+    "ru": "12",
+    "uk": "12",
+    "ja": "12"
+  },
+  "code.arg.repeat_circle.3.hint": {
+    "en": "How many points on the circle.",
+    "ru": "Сколько точек на круге.",
+    "uk": "Скільки точок на колі.",
+    "ja": "円周上の点数。"
+  },
+  "code.arg.repeat_circle.3.title": {
+    "en": "Points",
+    "ru": "Точек",
+    "uk": "Точок",
+    "ja": "点数"
+  },
+  "code.arg.repeat_list.0.example": {
+    "en": "набор",
+    "ru": "набор",
+    "uk": "набор",
+    "ja": "набор"
+  },
+  "code.arg.repeat_list.0.hint": {
+    "en": "List name.",
+    "ru": "Имя списка.",
+    "uk": "Ім'я списку.",
+    "ja": "リスト名。"
+  },
+  "code.arg.repeat_list.0.title": {
+    "en": "List",
+    "ru": "Список",
+    "uk": "Список",
+    "ja": "リスト"
+  },
+  "code.arg.repeat_list.1.example": {
+    "en": "элемент",
+    "ru": "элемент",
+    "uk": "элемент",
+    "ja": "элемент"
+  },
+  "code.arg.repeat_list.1.hint": {
+    "en": "Where to write the current item.",
+    "ru": "Куда писать текущий элемент.",
+    "uk": "Куди писати поточний елемент.",
+    "ja": "現在の要素の書き込み先。"
+  },
+  "code.arg.repeat_list.1.title": {
+    "en": "Into",
+    "ru": "Куда",
+    "uk": "Куди",
+    "ja": "出力先"
   },
   "code.arg.repeat_while.0.example": {
     "en": "очки",
@@ -15233,6 +17915,72 @@
     "uk": "Елемент",
     "ja": "要素"
   },
+  "code.arg.set_armor.0.hint": {
+    "en": "Item or material.",
+    "ru": "Предмет или материал.",
+    "uk": "Предмет або матеріал.",
+    "ja": "アイテムまたは素材。"
+  },
+  "code.arg.set_armor.0.title": {
+    "en": "Helmet",
+    "ru": "Шлем",
+    "uk": "Шолом",
+    "ja": "ヘルメット"
+  },
+  "code.arg.set_armor.1.hint": {
+    "en": "Item or material.",
+    "ru": "Предмет или материал.",
+    "uk": "Предмет або матеріал.",
+    "ja": "アイテムまたは素材。"
+  },
+  "code.arg.set_armor.1.title": {
+    "en": "Chestplate",
+    "ru": "Нагрудник",
+    "uk": "Нагрудник",
+    "ja": "チェストプレート"
+  },
+  "code.arg.set_armor.2.hint": {
+    "en": "Item or material.",
+    "ru": "Предмет или материал.",
+    "uk": "Предмет або матеріал.",
+    "ja": "アイテムまたは素材。"
+  },
+  "code.arg.set_armor.2.title": {
+    "en": "Leggings",
+    "ru": "Поножи",
+    "uk": "Штани",
+    "ja": "レギンス"
+  },
+  "code.arg.set_armor.3.hint": {
+    "en": "Item or material.",
+    "ru": "Предмет или материал.",
+    "uk": "Предмет або матеріал.",
+    "ja": "アイテムまたは素材。"
+  },
+  "code.arg.set_armor.3.title": {
+    "en": "Boots",
+    "ru": "Ботинки",
+    "uk": "Черевики",
+    "ja": "ブーツ"
+  },
+  "code.arg.set_armor.4.example": {
+    "en": "да",
+    "ru": "да",
+    "uk": "да",
+    "ja": "да"
+  },
+  "code.arg.set_armor.4.hint": {
+    "en": "Yes removes armor when the slot is empty.",
+    "ru": "да — пустой слот снимает броню.",
+    "uk": "так — порожній слот знімає броню.",
+    "ja": "「はい」なら空のスロットで防具を外します。"
+  },
+  "code.arg.set_armor.4.title": {
+    "en": "Empty clears",
+    "ru": "Пустое снимает",
+    "uk": "Порожнє знімає",
+    "ja": "空欄で外す"
+  },
   "code.arg.set_baby.0.example": {
     "en": "да",
     "ru": "да",
@@ -15352,6 +18100,18 @@
     "ru": "Элементы",
     "uk": "Елементи",
     "ja": "要素"
+  },
+  "code.arg.set_cursor_item.0.hint": {
+    "en": "What to put on the cursor. Empty removes it.",
+    "ru": "Что положить на курсор. Пусто — снять.",
+    "uk": "Що покласти на курсор. Порожньо — зняти.",
+    "ja": "カーソルに置くもの。空欄なら外します。"
+  },
+  "code.arg.set_cursor_item.0.title": {
+    "en": "Item",
+    "ru": "Предмет",
+    "uk": "Предмет",
+    "ja": "アイテム"
   },
   "code.arg.set_diff.0.example": {
     "en": "a",
@@ -15479,6 +18239,132 @@
     "uk": "Елемент",
     "ja": "要素"
   },
+  "code.arg.set_hotbar.0.hint": {
+    "en": "Item for slot 0.",
+    "ru": "Предмет слота 0.",
+    "uk": "Предмет слота 0.",
+    "ja": "スロット 0 のアイテム。"
+  },
+  "code.arg.set_hotbar.0.title": {
+    "en": "Slot 0",
+    "ru": "Слот 0",
+    "uk": "Слот 0",
+    "ja": "スロット 0"
+  },
+  "code.arg.set_hotbar.1.hint": {
+    "en": "Item for slot 1.",
+    "ru": "Предмет слота 1.",
+    "uk": "Предмет слота 1.",
+    "ja": "スロット 1 のアイテム。"
+  },
+  "code.arg.set_hotbar.1.title": {
+    "en": "Slot 1",
+    "ru": "Слот 1",
+    "uk": "Слот 1",
+    "ja": "スロット 1"
+  },
+  "code.arg.set_hotbar.2.hint": {
+    "en": "Item for slot 2.",
+    "ru": "Предмет слота 2.",
+    "uk": "Предмет слота 2.",
+    "ja": "スロット 2 のアイテム。"
+  },
+  "code.arg.set_hotbar.2.title": {
+    "en": "Slot 2",
+    "ru": "Слот 2",
+    "uk": "Слот 2",
+    "ja": "スロット 2"
+  },
+  "code.arg.set_hotbar.3.hint": {
+    "en": "Item for slot 3.",
+    "ru": "Предмет слота 3.",
+    "uk": "Предмет слота 3.",
+    "ja": "スロット 3 のアイテム。"
+  },
+  "code.arg.set_hotbar.3.title": {
+    "en": "Slot 3",
+    "ru": "Слот 3",
+    "uk": "Слот 3",
+    "ja": "スロット 3"
+  },
+  "code.arg.set_hotbar.4.hint": {
+    "en": "Item for slot 4.",
+    "ru": "Предмет слота 4.",
+    "uk": "Предмет слота 4.",
+    "ja": "スロット 4 のアイテム。"
+  },
+  "code.arg.set_hotbar.4.title": {
+    "en": "Slot 4",
+    "ru": "Слот 4",
+    "uk": "Слот 4",
+    "ja": "スロット 4"
+  },
+  "code.arg.set_hotbar.5.hint": {
+    "en": "Item for slot 5.",
+    "ru": "Предмет слота 5.",
+    "uk": "Предмет слота 5.",
+    "ja": "スロット 5 のアイテム。"
+  },
+  "code.arg.set_hotbar.5.title": {
+    "en": "Slot 5",
+    "ru": "Слот 5",
+    "uk": "Слот 5",
+    "ja": "スロット 5"
+  },
+  "code.arg.set_hotbar.6.hint": {
+    "en": "Item for slot 6.",
+    "ru": "Предмет слота 6.",
+    "uk": "Предмет слота 6.",
+    "ja": "スロット 6 のアイテム。"
+  },
+  "code.arg.set_hotbar.6.title": {
+    "en": "Slot 6",
+    "ru": "Слот 6",
+    "uk": "Слот 6",
+    "ja": "スロット 6"
+  },
+  "code.arg.set_hotbar.7.hint": {
+    "en": "Item for slot 7.",
+    "ru": "Предмет слота 7.",
+    "uk": "Предмет слота 7.",
+    "ja": "スロット 7 のアイテム。"
+  },
+  "code.arg.set_hotbar.7.title": {
+    "en": "Slot 7",
+    "ru": "Слот 7",
+    "uk": "Слот 7",
+    "ja": "スロット 7"
+  },
+  "code.arg.set_hotbar.8.hint": {
+    "en": "Item for slot 8.",
+    "ru": "Предмет слота 8.",
+    "uk": "Предмет слота 8.",
+    "ja": "スロット 8 のアイテム。"
+  },
+  "code.arg.set_hotbar.8.title": {
+    "en": "Slot 8",
+    "ru": "Слот 8",
+    "uk": "Слот 8",
+    "ja": "スロット 8"
+  },
+  "code.arg.set_hotbar.9.example": {
+    "en": "нет",
+    "ru": "нет",
+    "uk": "нет",
+    "ja": "нет"
+  },
+  "code.arg.set_hotbar.9.hint": {
+    "en": "Yes clears the cell when the slot is empty.",
+    "ru": "да — пустой слот очищает клетку.",
+    "uk": "так — порожній слот очищає клітинку.",
+    "ja": "「はい」なら空のスロットで枠を空にします。"
+  },
+  "code.arg.set_hotbar.9.title": {
+    "en": "Empty clears",
+    "ru": "Пустое снимает",
+    "uk": "Порожнє знімає",
+    "ja": "空欄で外す"
+  },
   "code.arg.set_intersect.0.example": {
     "en": "a",
     "ru": "a",
@@ -15533,6 +18419,48 @@
     "uk": "Куда",
     "ja": "どこ"
   },
+  "code.arg.set_item_in_hand.0.hint": {
+    "en": "Item in the right hand.",
+    "ru": "Предмет в правой руке.",
+    "uk": "Предмет у правій руці.",
+    "ja": "右手のアイテム。"
+  },
+  "code.arg.set_item_in_hand.0.title": {
+    "en": "Main",
+    "ru": "Основная",
+    "uk": "Основна",
+    "ja": "メイン"
+  },
+  "code.arg.set_item_in_hand.1.hint": {
+    "en": "Item in the left hand.",
+    "ru": "Предмет в левой руке.",
+    "uk": "Предмет у лівій руці.",
+    "ja": "左手のアイテム。"
+  },
+  "code.arg.set_item_in_hand.1.title": {
+    "en": "Off-hand",
+    "ru": "Вторая",
+    "uk": "Друга",
+    "ja": "オフハンド"
+  },
+  "code.arg.set_item_in_hand.2.example": {
+    "en": "нет",
+    "ru": "нет",
+    "uk": "нет",
+    "ja": "нет"
+  },
+  "code.arg.set_item_in_hand.2.hint": {
+    "en": "Yes clears the hand when the field is empty.",
+    "ru": "да — пустое поле очищает руку.",
+    "uk": "так — порожнє поле очищає руку.",
+    "ja": "「はい」なら空欄で手を空にします。"
+  },
+  "code.arg.set_item_in_hand.2.title": {
+    "en": "Empty clears",
+    "ru": "Пустое снимает",
+    "uk": "Порожнє знімає",
+    "ja": "空欄で外す"
+  },
   "code.arg.set_level.0.example": {
     "en": "10",
     "ru": "10",
@@ -15586,6 +18514,78 @@
     "ru": "Куда",
     "uk": "Куда",
     "ja": "どこ"
+  },
+  "code.arg.set_max_health.0.example": {
+    "en": "20",
+    "ru": "20",
+    "uk": "20",
+    "ja": "20"
+  },
+  "code.arg.set_max_health.0.hint": {
+    "en": "Maximum in half-hearts.",
+    "ru": "Максимум в половинках сердец.",
+    "uk": "Максимум у половинках сердець.",
+    "ja": "ハート半分単位の最大値。"
+  },
+  "code.arg.set_max_health.0.title": {
+    "en": "Health",
+    "ru": "Здоровье",
+    "uk": "Здоров'я",
+    "ja": "体力"
+  },
+  "code.arg.set_max_health.1.example": {
+    "en": "нет",
+    "ru": "нет",
+    "uk": "нет",
+    "ja": "нет"
+  },
+  "code.arg.set_max_health.1.hint": {
+    "en": "Yes adds to the current maximum.",
+    "ru": "да — добавить к текущему максимуму.",
+    "uk": "так — додати до поточного максимуму.",
+    "ja": "「はい」なら現在の最大値に加算します。"
+  },
+  "code.arg.set_max_health.1.title": {
+    "en": "Add",
+    "ru": "Прибавить",
+    "uk": "Додати",
+    "ja": "加算"
+  },
+  "code.arg.set_no_damage_ticks.0.example": {
+    "en": "20",
+    "ru": "20",
+    "uk": "20",
+    "ja": "20"
+  },
+  "code.arg.set_no_damage_ticks.0.hint": {
+    "en": "20 ticks is one second.",
+    "ru": "20 тиков — одна секунда.",
+    "uk": "20 тіків — одна секунда.",
+    "ja": "20 ティックで1秒。"
+  },
+  "code.arg.set_no_damage_ticks.0.title": {
+    "en": "Ticks",
+    "ru": "Тики",
+    "uk": "Тіки",
+    "ja": "ティック"
+  },
+  "code.arg.set_no_damage_ticks.1.example": {
+    "en": "нет",
+    "ru": "нет",
+    "uk": "нет",
+    "ja": "нет"
+  },
+  "code.arg.set_no_damage_ticks.1.hint": {
+    "en": "Yes adds to the current ticks.",
+    "ru": "да — добавить к текущим тикам.",
+    "uk": "так — додати до поточних тіків.",
+    "ja": "「はい」なら現在のティックに加算します。"
+  },
+  "code.arg.set_no_damage_ticks.1.title": {
+    "en": "Add",
+    "ru": "Прибавить",
+    "uk": "Додати",
+    "ja": "加算"
   },
   "code.arg.set_remove.0.example": {
     "en": "гости",
@@ -15814,6 +18814,78 @@
     "ru": "Оружие",
     "uk": "Зброя",
     "ja": "武器"
+  },
+  "code.arg.show_advancement.0.example": {
+    "en": "DIAMOND",
+    "ru": "DIAMOND",
+    "uk": "DIAMOND",
+    "ja": "DIAMOND"
+  },
+  "code.arg.show_advancement.0.hint": {
+    "en": "Icon material.",
+    "ru": "Материал иконки.",
+    "uk": "Матеріал іконки.",
+    "ja": "アイコンの素材。"
+  },
+  "code.arg.show_advancement.0.title": {
+    "en": "Icon",
+    "ru": "Иконка",
+    "uk": "Іконка",
+    "ja": "アイコン"
+  },
+  "code.arg.show_advancement.1.example": {
+    "en": "task",
+    "ru": "task",
+    "uk": "task",
+    "ja": "task"
+  },
+  "code.arg.show_advancement.1.hint": {
+    "en": "task, goal, or challenge.",
+    "ru": "task, goal или challenge.",
+    "uk": "task, goal або challenge.",
+    "ja": "task、goal、または challenge。"
+  },
+  "code.arg.show_advancement.1.title": {
+    "en": "Style",
+    "ru": "Стиль",
+    "uk": "Стиль",
+    "ja": "スタイル"
+  },
+  "code.arg.show_advancement.2.example": {
+    "en": "Награда",
+    "ru": "Награда",
+    "uk": "Награда",
+    "ja": "Награда"
+  },
+  "code.arg.show_advancement.2.hint": {
+    "en": "Toast text.",
+    "ru": "Текст тоста.",
+    "uk": "Текст тоста.",
+    "ja": "トーストのテキスト。"
+  },
+  "code.arg.show_advancement.2.title": {
+    "en": "Title",
+    "ru": "Заголовок",
+    "uk": "Заголовок",
+    "ja": "タイトル"
+  },
+  "code.arg.show_advancement.3.example": {
+    "en": "Раунд пройден",
+    "ru": "Раунд пройден",
+    "uk": "Раунд пройден",
+    "ja": "Раунд пройден"
+  },
+  "code.arg.show_advancement.3.hint": {
+    "en": "Second line.",
+    "ru": "Вторая строка.",
+    "uk": "Другий рядок.",
+    "ja": "2行目。"
+  },
+  "code.arg.show_advancement.3.title": {
+    "en": "Text",
+    "ru": "Текст",
+    "uk": "Текст",
+    "ja": "テキスト"
   },
   "code.arg.sign_set.0.example": {
     "en": "0,64,0",
@@ -16463,6 +19535,222 @@
     "uk": "Об’ єм",
     "ja": "幾つか"
   },
+  "code.arg.team_collide.0.example": {
+    "en": "красные",
+    "ru": "красные",
+    "uk": "красные",
+    "ja": "красные"
+  },
+  "code.arg.team_collide.0.hint": {
+    "en": "Team name.",
+    "ru": "Имя команды.",
+    "uk": "Назва команди.",
+    "ja": "チーム名。"
+  },
+  "code.arg.team_collide.0.title": {
+    "en": "Team",
+    "ru": "Команда",
+    "uk": "Команда",
+    "ja": "チーム"
+  },
+  "code.arg.team_collide.1.example": {
+    "en": "never",
+    "ru": "never",
+    "uk": "never",
+    "ja": "never"
+  },
+  "code.arg.team_collide.1.hint": {
+    "en": "always, never, pushOwnTeam, or pushOtherTeams.",
+    "ru": "always, never, pushOwnTeam или pushOtherTeams.",
+    "uk": "always, never, pushOwnTeam або pushOtherTeams.",
+    "ja": "always、never、pushOwnTeam、または pushOtherTeams。"
+  },
+  "code.arg.team_collide.1.title": {
+    "en": "Rule",
+    "ru": "Правило",
+    "uk": "Правило",
+    "ja": "ルール"
+  },
+  "code.arg.team_color.0.example": {
+    "en": "красные",
+    "ru": "красные",
+    "uk": "красные",
+    "ja": "красные"
+  },
+  "code.arg.team_color.0.hint": {
+    "en": "Team name.",
+    "ru": "Имя команды.",
+    "uk": "Назва команди.",
+    "ja": "チーム名。"
+  },
+  "code.arg.team_color.0.title": {
+    "en": "Team",
+    "ru": "Команда",
+    "uk": "Команда",
+    "ja": "チーム"
+  },
+  "code.arg.team_color.1.example": {
+    "en": "red",
+    "ru": "red",
+    "uk": "red",
+    "ja": "red"
+  },
+  "code.arg.team_color.1.hint": {
+    "en": "Color name.",
+    "ru": "Имя цвета.",
+    "uk": "Назва кольору.",
+    "ja": "色の名前。"
+  },
+  "code.arg.team_color.1.title": {
+    "en": "Color",
+    "ru": "Цвет",
+    "uk": "Колір",
+    "ja": "色"
+  },
+  "code.arg.team_create.0.example": {
+    "en": "красные",
+    "ru": "красные",
+    "uk": "красные",
+    "ja": "красные"
+  },
+  "code.arg.team_create.0.hint": {
+    "en": "Team name.",
+    "ru": "Имя команды.",
+    "uk": "Назва команди.",
+    "ja": "チーム名。"
+  },
+  "code.arg.team_create.0.title": {
+    "en": "Team",
+    "ru": "Команда",
+    "uk": "Команда",
+    "ja": "チーム"
+  },
+  "code.arg.team_friendly.0.example": {
+    "en": "красные",
+    "ru": "красные",
+    "uk": "красные",
+    "ja": "красные"
+  },
+  "code.arg.team_friendly.0.hint": {
+    "en": "Team name.",
+    "ru": "Имя команды.",
+    "uk": "Назва команди.",
+    "ja": "チーム名。"
+  },
+  "code.arg.team_friendly.0.title": {
+    "en": "Team",
+    "ru": "Команда",
+    "uk": "Команда",
+    "ja": "チーム"
+  },
+  "code.arg.team_friendly.1.example": {
+    "en": "нет",
+    "ru": "нет",
+    "uk": "нет",
+    "ja": "нет"
+  },
+  "code.arg.team_friendly.1.hint": {
+    "en": "Yes allows damage to teammates.",
+    "ru": "да разрешает урон по своим.",
+    "uk": "так дозволяє шкоду по своїх.",
+    "ja": "「はい」なら味方へのダメージを許可します。"
+  },
+  "code.arg.team_friendly.1.title": {
+    "en": "Fire",
+    "ru": "Огонь",
+    "uk": "Вогонь",
+    "ja": "同士討ち"
+  },
+  "code.arg.team_join.0.example": {
+    "en": "красные",
+    "ru": "красные",
+    "uk": "красные",
+    "ja": "красные"
+  },
+  "code.arg.team_join.0.hint": {
+    "en": "Team name.",
+    "ru": "Имя команды.",
+    "uk": "Назва команди.",
+    "ja": "チーム名。"
+  },
+  "code.arg.team_join.0.title": {
+    "en": "Team",
+    "ru": "Команда",
+    "uk": "Команда",
+    "ja": "チーム"
+  },
+  "code.arg.team_join.1.example": {
+    "en": "%player%",
+    "ru": "%player%",
+    "uk": "%player%",
+    "ja": "%player%"
+  },
+  "code.arg.team_join.1.hint": {
+    "en": "Name. Empty uses the player of this line.",
+    "ru": "Ник. Пусто — игрок строки.",
+    "uk": "Нік. Порожньо — гравець рядка.",
+    "ja": "名前。空欄ならこの行のプレイヤー。"
+  },
+  "code.arg.team_join.1.title": {
+    "en": "Who",
+    "ru": "Кого",
+    "uk": "Кого",
+    "ja": "誰"
+  },
+  "code.arg.team_leave.0.example": {
+    "en": "красные",
+    "ru": "красные",
+    "uk": "красные",
+    "ja": "красные"
+  },
+  "code.arg.team_leave.0.hint": {
+    "en": "Team name. Empty means any team in this world.",
+    "ru": "Имя команды. Пусто — любая команда этого мира.",
+    "uk": "Назва команди. Порожньо — будь-яка команда цього світу.",
+    "ja": "チーム名。空欄ならこのワールドのどのチームでも。"
+  },
+  "code.arg.team_leave.0.title": {
+    "en": "Team",
+    "ru": "Команда",
+    "uk": "Команда",
+    "ja": "チーム"
+  },
+  "code.arg.team_leave.1.example": {
+    "en": "%player%",
+    "ru": "%player%",
+    "uk": "%player%",
+    "ja": "%player%"
+  },
+  "code.arg.team_leave.1.hint": {
+    "en": "Name. Empty uses the player of this line.",
+    "ru": "Ник. Пусто — игрок строки.",
+    "uk": "Нік. Порожньо — гравець рядка.",
+    "ja": "名前。空欄ならこの行のプレイヤー。"
+  },
+  "code.arg.team_leave.1.title": {
+    "en": "Who",
+    "ru": "Кого",
+    "uk": "Кого",
+    "ja": "誰"
+  },
+  "code.arg.team_remove.0.example": {
+    "en": "красные",
+    "ru": "красные",
+    "uk": "красные",
+    "ja": "красные"
+  },
+  "code.arg.team_remove.0.hint": {
+    "en": "Team name.",
+    "ru": "Имя команды.",
+    "uk": "Назва команди.",
+    "ja": "チーム名。"
+  },
+  "code.arg.team_remove.0.title": {
+    "en": "Team",
+    "ru": "Команда",
+    "uk": "Команда",
+    "ja": "チーム"
+  },
   "code.arg.teleport.0.example": {
     "en": "0,80,0",
     "ru": "0,80,0",
@@ -16504,6 +19792,42 @@
     "ru": "Наклон",
     "uk": "Нахил",
     "ja": "インクライン"
+  },
+  "code.arg.text_color.0.example": {
+    "en": "&aГотово",
+    "ru": "&aГотово",
+    "uk": "&aГотово",
+    "ja": "&aГотово"
+  },
+  "code.arg.text_color.0.hint": {
+    "en": "String with colors.",
+    "ru": "Строка с цветами.",
+    "uk": "Рядок із кольорами.",
+    "ja": "色付きの文字列。"
+  },
+  "code.arg.text_color.0.title": {
+    "en": "Text",
+    "ru": "Текст",
+    "uk": "Текст",
+    "ja": "テキスト"
+  },
+  "code.arg.text_color.1.example": {
+    "en": "итог",
+    "ru": "итог",
+    "uk": "итог",
+    "ja": "итог"
+  },
+  "code.arg.text_color.1.hint": {
+    "en": "Result variable.",
+    "ru": "Переменная результата.",
+    "uk": "Змінна результату.",
+    "ja": "結果を入れる変数。"
+  },
+  "code.arg.text_color.1.title": {
+    "en": "Into",
+    "ru": "Куда",
+    "uk": "Куди",
+    "ja": "出力先"
   },
   "code.arg.text_contains.0.example": {
     "en": "сообщение",
@@ -17188,6 +20512,42 @@
     "ru": "Кусок",
     "uk": "Шматок",
     "ja": "ピース"
+  },
+  "code.arg.text_strip.0.example": {
+    "en": "&aГотово",
+    "ru": "&aГотово",
+    "uk": "&aГотово",
+    "ja": "&aГотово"
+  },
+  "code.arg.text_strip.0.hint": {
+    "en": "String with colors.",
+    "ru": "Строка с цветами.",
+    "uk": "Рядок із кольорами.",
+    "ja": "色付きの文字列。"
+  },
+  "code.arg.text_strip.0.title": {
+    "en": "Text",
+    "ru": "Текст",
+    "uk": "Текст",
+    "ja": "テキスト"
+  },
+  "code.arg.text_strip.1.example": {
+    "en": "итог",
+    "ru": "итог",
+    "uk": "итог",
+    "ja": "итог"
+  },
+  "code.arg.text_strip.1.hint": {
+    "en": "Result variable.",
+    "ru": "Переменная результата.",
+    "uk": "Змінна результату.",
+    "ja": "結果を入れる変数。"
+  },
+  "code.arg.text_strip.1.title": {
+    "en": "Into",
+    "ru": "Куда",
+    "uk": "Куди",
+    "ja": "出力先"
   },
   "code.arg.text_time.0.example": {
     "en": "0",
@@ -18599,6 +21959,60 @@
     "uk": "Різниця",
     "ja": "違い"
   },
+  "code.arg.vector_spread.0.example": {
+    "en": "0,0,1",
+    "ru": "0,0,1",
+    "uk": "0,0,1",
+    "ja": "0,0,1"
+  },
+  "code.arg.vector_spread.0.hint": {
+    "en": "Starting direction x,y,z.",
+    "ru": "Исходное направление x,y,z.",
+    "uk": "Початковий напрям x,y,z.",
+    "ja": "元の方向 x,y,z。"
+  },
+  "code.arg.vector_spread.0.title": {
+    "en": "Vector",
+    "ru": "Вектор",
+    "uk": "Вектор",
+    "ja": "ベクトル"
+  },
+  "code.arg.vector_spread.1.example": {
+    "en": "8",
+    "ru": "8",
+    "uk": "8",
+    "ja": "8"
+  },
+  "code.arg.vector_spread.1.hint": {
+    "en": "Spread in degrees.",
+    "ru": "Разброс в градусах.",
+    "uk": "Розкид у градусах.",
+    "ja": "拡散角度（度）。"
+  },
+  "code.arg.vector_spread.1.title": {
+    "en": "Angle",
+    "ru": "Угол",
+    "uk": "Кут",
+    "ja": "角度"
+  },
+  "code.arg.vector_spread.2.example": {
+    "en": "луч",
+    "ru": "луч",
+    "uk": "луч",
+    "ja": "луч"
+  },
+  "code.arg.vector_spread.2.hint": {
+    "en": "Result variable.",
+    "ru": "Переменная результата.",
+    "uk": "Змінна результату.",
+    "ja": "結果を入れる変数。"
+  },
+  "code.arg.vector_spread.2.title": {
+    "en": "Into",
+    "ru": "Куда",
+    "uk": "Куди",
+    "ja": "出力先"
+  },
   "code.arg.vehicle_spawn.0.example": {
     "en": "OAK_BOAT",
     "ru": "OAK_BOAT",
@@ -19139,11 +22553,113 @@
     "uk": "Світ у режимі Play.",
     "ja": "世界はプレイモードです。"
   },
+  "code.kind.choice": {
+    "en": "choice",
+    "ru": "выбор",
+    "uk": "вибір",
+    "ja": "選択"
+  },
+  "code.kind.flag": {
+    "en": "yes/no",
+    "ru": "да/нет",
+    "uk": "так/ні",
+    "ja": "はい/いいえ"
+  },
+  "code.kind.item": {
+    "en": "item",
+    "ru": "предмет",
+    "uk": "предмет",
+    "ja": "アイテム"
+  },
+  "code.kind.local": {
+    "en": "variable",
+    "ru": "переменная",
+    "uk": "змінна",
+    "ja": "変数"
+  },
+  "code.kind.location": {
+    "en": "location",
+    "ru": "точка",
+    "uk": "точка",
+    "ja": "地点"
+  },
+  "code.kind.number": {
+    "en": "number",
+    "ru": "число",
+    "uk": "число",
+    "ja": "数値"
+  },
+  "code.kind.player": {
+    "en": "player",
+    "ru": "игрок",
+    "uk": "гравець",
+    "ja": "プレイヤー"
+  },
+  "code.kind.saved": {
+    "en": "variable",
+    "ru": "переменная",
+    "uk": "змінна",
+    "ja": "変数"
+  },
+  "code.kind.text": {
+    "en": "text",
+    "ru": "текст",
+    "uk": "текст",
+    "ja": "テキスト"
+  },
+  "code.kind.var": {
+    "en": "variable",
+    "ru": "переменная",
+    "uk": "змінна",
+    "ja": "変数"
+  },
+  "code.knob.off": {
+    "en": "○ OFF",
+    "ru": "○ ВЫКЛЮЧЕНО",
+    "uk": "○ ВИМКНЕНО",
+    "ja": "○ オフ"
+  },
+  "code.knob.on": {
+    "en": "● ON",
+    "ru": "● ВКЛЮЧЕНО",
+    "uk": "● УВІМКНЕНО",
+    "ja": "● オン"
+  },
+  "code.misc.back": {
+    "en": "[← Back]",
+    "ru": "[← Назад]",
+    "uk": "[← Назад]",
+    "ja": "[← 戻る]"
+  },
+  "code.misc.cancellable": {
+    "en": "Can be cancelled",
+    "ru": "Можно отменить",
+    "uk": "Можна скасувати",
+    "ja": "キャンセルできます"
+  },
+  "code.misc.change-hint": {
+    "en": "Click to change.",
+    "ru": "Нажми, чтобы изменить.",
+    "uk": "Натисни, щоб змінити.",
+    "ja": "クリックして変更します。"
+  },
   "code.misc.choose-action": {
     "en": "Right-click to select",
     "ru": "ПКМ — выбрать",
     "uk": "ПКМ — вибрати",
     "ja": "右クリックで選択"
+  },
+  "code.misc.choose-shelf": {
+    "en": "Click to open the shelf.",
+    "ru": "Нажми, чтобы открыть полку.",
+    "uk": "Натисни, щоб відкрити полицю.",
+    "ja": "クリックして棚を開きます。"
+  },
+  "code.misc.examples": {
+    "en": "Example values:",
+    "ru": "Примеры значений:",
+    "uk": "Приклади значень:",
+    "ja": "値の例:"
   },
   "code.misc.mark-aim": {
     "en": "Target",
@@ -19181,11 +22697,29 @@
     "uk": "Інвертувати умову",
     "ja": "条件を否定"
   },
+  "code.misc.outputs": {
+    "en": "Values you get:",
+    "ru": "Получаемые значения:",
+    "uk": "Отримувані значення:",
+    "ja": "取得できる値:"
+  },
   "code.misc.page-next": {
     "en": "Next",
     "ru": "Далее",
     "uk": "Далі",
     "ja": "次へ"
+  },
+  "code.misc.page-next-label": {
+    "en": "[Page {page} of {pages} →]",
+    "ru": "[Стр. {page} из {pages} →]",
+    "uk": "[Стор. {page} з {pages} →]",
+    "ja": "[{page} / {pages} ページ →]"
+  },
+  "code.misc.page-prev-label": {
+    "en": "[← Page {page} of {pages}]",
+    "ru": "[← Стр. {page} из {pages}]",
+    "uk": "[← Стор. {page} з {pages}]",
+    "ja": "[← {page} / {pages} ページ]"
   },
   "code.misc.page-previous": {
     "en": "Back",
@@ -19193,11 +22727,611 @@
     "uk": "Назад",
     "ja": "前へ"
   },
+  "code.misc.params": {
+    "en": "Parameters / Arguments:",
+    "ru": "Параметры / Аргументы:",
+    "uk": "Параметри / Аргументи:",
+    "ja": "パラメータ / 引数:"
+  },
+  "code.misc.set-action": {
+    "en": "Click to set the action.",
+    "ru": "Нажми, чтобы установить действие.",
+    "uk": "Натисни, щоб встановити дію.",
+    "ja": "クリックしてアクションを設定します。"
+  },
+  "code.misc.set-condition": {
+    "en": "Click to set the condition.",
+    "ru": "Нажми, чтобы установить условие.",
+    "uk": "Натисни, щоб встановити умову.",
+    "ja": "クリックして条件を設定します。"
+  },
+  "code.misc.set-event": {
+    "en": "Click to set the event.",
+    "ru": "Нажми, чтобы установить событие.",
+    "uk": "Натисни, щоб встановити подію.",
+    "ja": "クリックしてイベントを設定します。"
+  },
   "code.misc.tick-count": {
     "en": "{ticks} ticks",
     "ru": "{ticks} тиков",
     "uk": "{ticks} тиків",
     "ja": "{ticks}ティック"
+  },
+  "code.misc.variants": {
+    "en": "Options:",
+    "ru": "Варианты:",
+    "uk": "Варіанти:",
+    "ja": "選択肢:"
+  },
+  "code.out.block_click.0": {
+    "en": "Event block",
+    "ru": "Блок события",
+    "uk": "Блок події",
+    "ja": "イベントのブロック"
+  },
+  "code.out.block_click.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.break.0": {
+    "en": "Event block",
+    "ru": "Блок события",
+    "uk": "Блок події",
+    "ja": "イベントのブロック"
+  },
+  "code.out.break.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.bucket_fill.0": {
+    "en": "Bucket",
+    "ru": "Ведро",
+    "uk": "Відро",
+    "ja": "バケツ"
+  },
+  "code.out.bucket_fill.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.chat.0": {
+    "en": "Message text",
+    "ru": "Текст сообщения",
+    "uk": "Текст повідомлення",
+    "ja": "メッセージ本文"
+  },
+  "code.out.chat.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.click.0": {
+    "en": "Block",
+    "ru": "Блок",
+    "uk": "Блок",
+    "ja": "ブロック"
+  },
+  "code.out.click.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.command.0": {
+    "en": "Command text",
+    "ru": "Текст команды",
+    "uk": "Текст команди",
+    "ja": "コマンド本文"
+  },
+  "code.out.command.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.consume.0": {
+    "en": "Item in the event",
+    "ru": "Предмет в событии",
+    "uk": "Предмет у події",
+    "ja": "イベントのアイテム"
+  },
+  "code.out.consume.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.damage.0": {
+    "en": "Damage amount",
+    "ru": "Количество урона",
+    "uk": "Кількість шкоди",
+    "ja": "ダメージ量"
+  },
+  "code.out.damage.1": {
+    "en": "Cause",
+    "ru": "Причина",
+    "uk": "Причина",
+    "ja": "原因"
+  },
+  "code.out.damage.2": {
+    "en": "Who hit",
+    "ru": "Кто ударил",
+    "uk": "Хто вдарив",
+    "ja": "攻撃した相手"
+  },
+  "code.out.death.0": {
+    "en": "Damage amount",
+    "ru": "Количество урона",
+    "uk": "Кількість шкоди",
+    "ja": "ダメージ量"
+  },
+  "code.out.death.1": {
+    "en": "Cause",
+    "ru": "Причина",
+    "uk": "Причина",
+    "ja": "原因"
+  },
+  "code.out.death.2": {
+    "en": "Killer",
+    "ru": "Убийца",
+    "uk": "Убивця",
+    "ja": "キルした相手"
+  },
+  "code.out.drop.0": {
+    "en": "Item in the event",
+    "ru": "Предмет в событии",
+    "uk": "Предмет у події",
+    "ja": "イベントのアイテム"
+  },
+  "code.out.drop.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.entity_creeper_ignite.0": {
+    "en": "Creeper",
+    "ru": "Крипер",
+    "uk": "Кріпер",
+    "ja": "クリーパー"
+  },
+  "code.out.entity_creeper_power.0": {
+    "en": "Creeper",
+    "ru": "Крипер",
+    "uk": "Кріпер",
+    "ja": "クリーパー"
+  },
+  "code.out.entity_pose_change.0": {
+    "en": "Pose",
+    "ru": "Поза",
+    "uk": "Поза",
+    "ja": "ポーズ"
+  },
+  "code.out.entity_pose_change.1": {
+    "en": "Entity",
+    "ru": "Сущность",
+    "uk": "Сутність",
+    "ja": "エンティティ"
+  },
+  "code.out.explode.0": {
+    "en": "Event block",
+    "ru": "Блок события",
+    "uk": "Блок події",
+    "ja": "イベントのブロック"
+  },
+  "code.out.fish.0": {
+    "en": "Catch",
+    "ru": "Улов",
+    "uk": "Улов",
+    "ja": "釣果"
+  },
+  "code.out.fish.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.furnace.0": {
+    "en": "Furnace result",
+    "ru": "Результат печи",
+    "uk": "Результат печі",
+    "ja": "かまどの結果"
+  },
+  "code.out.hotbar.0": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.ignite.0": {
+    "en": "Event block",
+    "ru": "Блок события",
+    "uk": "Блок події",
+    "ja": "イベントのブロック"
+  },
+  "code.out.interaction_click.0": {
+    "en": "Click type",
+    "ru": "Тип клика",
+    "uk": "Тип кліку",
+    "ja": "クリック種類"
+  },
+  "code.out.interaction_click.1": {
+    "en": "X",
+    "ru": "X",
+    "uk": "X",
+    "ja": "X"
+  },
+  "code.out.interaction_click.2": {
+    "en": "Y",
+    "ru": "Y",
+    "uk": "Y",
+    "ja": "Y"
+  },
+  "code.out.interaction_click.3": {
+    "en": "Z",
+    "ru": "Z",
+    "uk": "Z",
+    "ja": "Z"
+  },
+  "code.out.inventory.0": {
+    "en": "Item in the event",
+    "ru": "Предмет в событии",
+    "uk": "Предмет у події",
+    "ja": "イベントのアイテム"
+  },
+  "code.out.inventory.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.item_break.0": {
+    "en": "Item in the event",
+    "ru": "Предмет в событии",
+    "uk": "Предмет у події",
+    "ja": "イベントのアイテム"
+  },
+  "code.out.item_break.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.join.0": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.kill.0": {
+    "en": "Victim",
+    "ru": "Жертва",
+    "uk": "Жертва",
+    "ja": "犠牲者"
+  },
+  "code.out.kill.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.left_click.0": {
+    "en": "Block",
+    "ru": "Блок",
+    "uk": "Блок",
+    "ja": "ブロック"
+  },
+  "code.out.left_click.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.liquid.0": {
+    "en": "Event block",
+    "ru": "Блок события",
+    "uk": "Блок події",
+    "ja": "イベントのブロック"
+  },
+  "code.out.liquid.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.mob_death.0": {
+    "en": "Creature",
+    "ru": "Существо",
+    "uk": "Істота",
+    "ja": "生き物"
+  },
+  "code.out.mob_death.1": {
+    "en": "Killer",
+    "ru": "Убийца",
+    "uk": "Убивця",
+    "ja": "キルした相手"
+  },
+  "code.out.move.0": {
+    "en": "Block underfoot",
+    "ru": "Блок под ногами",
+    "uk": "Блок під ногами",
+    "ja": "足元のブロック"
+  },
+  "code.out.move.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.pickup.0": {
+    "en": "Item in the event",
+    "ru": "Предмет в событии",
+    "uk": "Предмет у події",
+    "ja": "イベントのアイテム"
+  },
+  "code.out.pickup.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.place.0": {
+    "en": "Event block",
+    "ru": "Блок события",
+    "uk": "Блок події",
+    "ja": "イベントのブロック"
+  },
+  "code.out.place.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.player_arm_swing.0": {
+    "en": "Hand",
+    "ru": "Рука",
+    "uk": "Рука",
+    "ja": "手"
+  },
+  "code.out.player_changed_armor.0": {
+    "en": "Armor item",
+    "ru": "Предмет брони",
+    "uk": "Предмет броні",
+    "ja": "防具アイテム"
+  },
+  "code.out.player_changed_armor.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.player_client_options.0": {
+    "en": "Language",
+    "ru": "Язык",
+    "uk": "Мова",
+    "ja": "言語"
+  },
+  "code.out.player_client_options.1": {
+    "en": "View distance",
+    "ru": "Прорисовка",
+    "uk": "Промальовка",
+    "ja": "描画距離"
+  },
+  "code.out.player_hunger_change.0": {
+    "en": "New hunger",
+    "ru": "Новый голод",
+    "uk": "Новий голод",
+    "ja": "新しい満腹度"
+  },
+  "code.out.player_hunger_change.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.player_input.0": {
+    "en": "Forward",
+    "ru": "Вперёд",
+    "uk": "Вперед",
+    "ja": "前進"
+  },
+  "code.out.player_input.1": {
+    "en": "Back",
+    "ru": "Назад",
+    "uk": "Назад",
+    "ja": "後退"
+  },
+  "code.out.player_input.2": {
+    "en": "Left",
+    "ru": "Влево",
+    "uk": "Ліворуч",
+    "ja": "左"
+  },
+  "code.out.player_input.3": {
+    "en": "Right",
+    "ru": "Вправо",
+    "uk": "Праворуч",
+    "ja": "右"
+  },
+  "code.out.player_input.4": {
+    "en": "Jump",
+    "ru": "Прыжок",
+    "uk": "Стрибок",
+    "ja": "ジャンプ"
+  },
+  "code.out.player_input.5": {
+    "en": "Sneak",
+    "ru": "Красться",
+    "uk": "Крастися",
+    "ja": "スニーク"
+  },
+  "code.out.player_input.6": {
+    "en": "Sprint",
+    "ru": "Бег",
+    "uk": "Біг",
+    "ja": "ダッシュ"
+  },
+  "code.out.player_input.7": {
+    "en": "Key vector",
+    "ru": "Вектор клавиш",
+    "uk": "Вектор клавіш",
+    "ja": "キーのベクトル"
+  },
+  "code.out.player_teleport.0": {
+    "en": "Teleport cause",
+    "ru": "Причина телепорта",
+    "uk": "Причина телепорту",
+    "ja": "テレポートの原因"
+  },
+  "code.out.player_teleport.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.player_totem.0": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.projectile.0": {
+    "en": "Projectile type",
+    "ru": "Тип снаряда",
+    "uk": "Тип снаряда",
+    "ja": "飛び道具の種類"
+  },
+  "code.out.projectile.1": {
+    "en": "Who shot",
+    "ru": "Кто выстрелил",
+    "uk": "Хто вистрілив",
+    "ja": "撃った相手"
+  },
+  "code.out.projectile_collide_projectile.0": {
+    "en": "First projectile",
+    "ru": "Первый снаряд",
+    "uk": "Перший снаряд",
+    "ja": "1つ目の飛び道具"
+  },
+  "code.out.projectile_collide_projectile.1": {
+    "en": "Second projectile",
+    "ru": "Второй снаряд",
+    "uk": "Другий снаряд",
+    "ja": "2つ目の飛び道具"
+  },
+  "code.out.quit.0": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.redstone.0": {
+    "en": "Event block",
+    "ru": "Блок события",
+    "uk": "Блок події",
+    "ja": "イベントのブロック"
+  },
+  "code.out.respawn.0": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.respawn.1": {
+    "en": "Death cause",
+    "ru": "Причина смерти",
+    "uk": "Причина смерті",
+    "ja": "死亡原因"
+  },
+  "code.out.riptide.0": {
+    "en": "Item in the event",
+    "ru": "Предмет в событии",
+    "uk": "Предмет у події",
+    "ja": "イベントのアイテム"
+  },
+  "code.out.riptide.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.shear.0": {
+    "en": "Creature",
+    "ru": "Существо",
+    "uk": "Істота",
+    "ja": "生き物"
+  },
+  "code.out.shear.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.shoot.0": {
+    "en": "Who shot",
+    "ru": "Кто выстрелил",
+    "uk": "Хто вистрілив",
+    "ja": "撃った相手"
+  },
+  "code.out.shoot.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.use.0": {
+    "en": "Entity",
+    "ru": "Сущность",
+    "uk": "Сутність",
+    "ja": "エンティティ"
+  },
+  "code.out.use.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.world_bell.0": {
+    "en": "Bell",
+    "ru": "Колокол",
+    "uk": "Дзвін",
+    "ja": "鐘"
+  },
+  "code.out.world_bell.1": {
+    "en": "Player",
+    "ru": "Игрок",
+    "uk": "Гравець",
+    "ja": "プレイヤー"
+  },
+  "code.out.world_lightning.0": {
+    "en": "Strike point",
+    "ru": "Точка удара",
+    "uk": "Точка удару",
+    "ja": "落雷地点"
+  },
+  "code.out.world_target_hit.0": {
+    "en": "Target",
+    "ru": "Мишень",
+    "uk": "Мішень",
+    "ja": "的"
+  },
+  "code.out.world_target_hit.1": {
+    "en": "Signal strength",
+    "ru": "Сила сигнала",
+    "uk": "Сила сигналу",
+    "ja": "信号の強さ"
+  },
+  "code.out.world_tnt_prime.0": {
+    "en": "TNT",
+    "ru": "Динамит",
+    "uk": "Динаміт",
+    "ja": "TNT"
   },
   "code.ph.block": {
     "en": "block",
@@ -19289,11 +23423,167 @@
     "uk": "хто вистрілив з лука",
     "ja": "誰が弓を射たのか"
   },
-  "code.ph.var": {
-    "en": "Variable value. Example: %var(%player% visits)%.",
+  "code.ph.value.boots": {
+    "en": "player's boots",
+    "ru": "ботинки игрока",
+    "uk": "черевики гравця",
+    "ja": "プレイヤーのブーツ"
+  },
+  "code.ph.value.chestplate": {
+    "en": "player's chestplate",
+    "ru": "нагрудник игрока",
+    "uk": "нагрудник гравця",
+    "ja": "プレイヤーのチェストプレート"
+  },
+  "code.ph.value.click_type": {
+    "en": "inventory click type",
+    "ru": "тип клика в инвентаре",
+    "uk": "тип кліку в інвентарі",
+    "ja": "インベントリのクリック種類"
+  },
+  "code.ph.value.clicked_slot": {
+    "en": "slot from the inventory event",
+    "ru": "слот из события инвентаря",
+    "uk": "слот із події інвентаря",
+    "ja": "インベントリイベントのスロット"
+  },
+  "code.ph.value.cursor_item": {
+    "en": "item on the cursor",
+    "ru": "предмет на курсоре",
+    "uk": "предмет на курсорі",
+    "ja": "カーソル上のアイテム"
+  },
+  "code.ph.value.cursor_ray_intersection": {
+    "en": "point the player's cursor is looking at",
+    "ru": "точка, куда смотрит курсор игрока",
+    "uk": "точка, куди дивиться курсор гравця",
+    "ja": "プレイヤーのカーソルが向いている点"
+  },
+  "code.ph.value.entity_bounding_box": {
+    "en": "entity hitbox width and height",
+    "ru": "ширина и высота хитбокса сущности",
+    "uk": "ширина і висота хітбокса сутності",
+    "ja": "エンティティの当たり判定の幅と高さ"
+  },
+  "code.ph.value.experience": {
+    "en": "player's total experience points",
+    "ru": "все очки опыта игрока",
+    "uk": "усі очки досвіду гравця",
+    "ja": "プレイヤーの経験値の合計"
+  },
+  "code.ph.value.fly_speed": {
+    "en": "player fly speed",
+    "ru": "скорость полёта игрока",
+    "uk": "швидкість польоту гравця",
+    "ja": "プレイヤーの飛行速度"
+  },
+  "code.ph.value.helmet": {
+    "en": "player's helmet",
+    "ru": "шлем игрока",
+    "uk": "шолом гравця",
+    "ja": "プレイヤーのヘルメット"
+  },
+  "code.ph.value.hit_normal": {
+    "en": "block face normal after a click, projectile, or ray",
+    "ru": "нормаль грани блока после клика, снаряда или луча",
+    "uk": "нормаль грані блока після кліку, снаряда або променя",
+    "ja": "クリック、投射物、またはレイの後のブロック面の法線"
+  },
+  "code.ph.value.input_vector": {
+    "en": "local vector of held WASD keys",
+    "ru": "локальный вектор зажатых клавиш WASD",
+    "uk": "локальний вектор затиснутих клавіш WASD",
+    "ja": "押されているWASDキーのローカルベクトル"
+  },
+  "code.ph.value.item_lore_json": {
+    "en": "item lore in MiniMessage",
+    "ru": "описание предмета в MiniMessage",
+    "uk": "опис предмета в MiniMessage",
+    "ja": "MiniMessage形式のアイテム説明"
+  },
+  "code.ph.value.item_name_json": {
+    "en": "item name in MiniMessage without losing colors",
+    "ru": "имя предмета в MiniMessage без потери цветов",
+    "uk": "ім'я предмета в MiniMessage без втрати кольорів",
+    "ja": "色を失わないMiniMessage形式のアイテム名"
+  },
+  "code.ph.value.leggings": {
+    "en": "player's leggings",
+    "ru": "поножи игрока",
+    "uk": "штани гравця",
+    "ja": "プレイヤーのレギンス"
+  },
+  "code.ph.value.locale": {
+    "en": "player client language",
+    "ru": "язык клиента игрока",
+    "uk": "мова клієнта гравця",
+    "ja": "プレイヤーのクライアント言語"
+  },
+  "code.ph.value.main_hand": {
+    "en": "item in the main hand",
+    "ru": "предмет в основной руке",
+    "uk": "предмет в основній руці",
+    "ja": "メインハンドのアイテム"
+  },
+  "code.ph.value.off_hand": {
+    "en": "item in the off hand",
+    "ru": "предмет во второй руке",
+    "uk": "предмет у другій руці",
+    "ja": "オフハンドのアイテム"
+  },
+  "code.ph.value.passengers": {
+    "en": "entity passengers, comma-separated",
+    "ru": "пассажиры сущности через запятую",
+    "uk": "пасажири сутності через кому",
+    "ja": "エンティティの乗客（カンマ区切り）"
+  },
+  "code.ph.value.ping": {
+    "en": "player ping in milliseconds",
+    "ru": "пинг игрока в миллисекундах",
+    "uk": "пінг гравця в мілісекундах",
+    "ja": "プレイヤーのピング（ミリ秒）"
+  },
+  "code.ph.value.pose": {
+    "en": "entity pose",
+    "ru": "поза сущности",
+    "uk": "поза сутності",
+    "ja": "エンティティのポーズ"
+  },
+  "code.ph.value.target_block": {
+    "en": "block the player is looking at",
+    "ru": "блок во взгляде игрока",
+    "uk": "блок у погляді гравця",
+    "ja": "プレイヤーが見ているブロック"
+  },
+  "code.ph.value.target_entity": {
+    "en": "entity the player is looking at",
+    "ru": "сущность во взгляде игрока",
+    "uk": "сутність у погляді гравця",
+    "ja": "プレイヤーが見ているエンティティ"
+  },
+  "code.ph.value.vehicle": {
+    "en": "vehicle the entity is riding",
+    "ru": "транспорт, на котором сидит сущность",
+    "uk": "транспорт, на якому сидить сутність",
+    "ja": "エンティティが乗っている乗り物"
+  },
+  "code.ph.value.velocity": {
+    "en": "entity velocity x,y,z",
+    "ru": "скорость сущности x,y,z",
+    "uk": "швидкість сутності x,y,z",
+    "ja": "エンティティの速度 x,y,z"
+  },
+  "code.ph.value.walk_speed": {
+    "en": "player walk speed",
+    "ru": "скорость ходьбы игрока",
+    "uk": "швидкість ходьби гравця",
+    "ja": "プレイヤーの歩行速度"
+  },
+  "code.ph.var.имя": {
+    "en": "variable value. Example: %var(%player% logins)%",
     "ru": "значение переменной. Пример: %var(%player% входов)%",
-    "uk": "Значення змінної. Приклад: %var(%player% відвідувань)%.",
-    "ja": "変数の値。例: %var(%player% 訪問回数)%."
+    "uk": "значення змінної. Приклад: %var(%player% входів)%",
+    "ja": "変数の値。例: %var(%player% ログイン回数)%"
   },
   "code.ph.victim": {
     "en": "who was hit",
@@ -19387,19 +23677,43 @@
   },
   "code.shelf.game_action.blocks.hint": {
     "en": "Put it, pour it, copy it.",
-    "ru": "Поставить, залить, скопировать.",
+    "ru": "Тип, состояние, взрывы и редстоун.",
     "uk": "Поставити, залити, скопіювати.",
     "ja": "配置、アップロード、コピー。"
   },
   "code.shelf.game_action.blocks.title": {
     "en": "Blocks.",
-    "ru": "Блоки",
+    "ru": "Блоки и физика",
     "uk": "Блоки",
     "ja": "ブロック"
   },
+  "code.shelf.game_action.displays.hint": {
+    "en": "Displays, holograms, particles, and rays.",
+    "ru": "Дисплеи, голограммы, частицы и луч.",
+    "uk": "Дисплеї, голограми, частинки та промінь.",
+    "ja": "ディスプレイ、ホログラム、パーティクル、レイ。"
+  },
+  "code.shelf.game_action.displays.title": {
+    "en": "Advanced visuals",
+    "ru": "Продвинутый визуал",
+    "uk": "Просунутий візуал",
+    "ja": "高度なビジュアル"
+  },
+  "code.shelf.game_action.environment.hint": {
+    "en": "Time, weather, difficulty, and border.",
+    "ru": "Время, погода, сложность и граница.",
+    "uk": "Час, погода, складність і межа.",
+    "ja": "時間、天候、難易度、ワールドボーダー。"
+  },
+  "code.shelf.game_action.environment.title": {
+    "en": "Environment",
+    "ru": "Окружение",
+    "uk": "Оточення",
+    "ja": "環境"
+  },
   "code.shelf.game_action.scene.hint": {
     "en": "Wait, particles, sound and announcement.",
-    "ru": "Ждать, частицы, звук и объявление.",
+    "ru": "Ждать, звук, объявление и циклы.",
     "uk": "Чекати, частки, звук і оголошення.",
     "ja": "待ってください、粒子、音、そしてアナウンス。"
   },
@@ -19409,17 +23723,17 @@
     "uk": "Сцена",
     "ja": "シーン"
   },
-  "code.shelf.game_action.world.hint": {
-    "en": "Time, weather, border and spawn.",
-    "ru": "Время, погода, граница и спавн.",
-    "uk": "Час, погода, кордон і збіг.",
-    "ja": "時間、天候、国境、スポーン。"
+  "code.shelf.game_action.storage.hint": {
+    "en": "Chests, furnaces, drops, and loot.",
+    "ru": "Сундуки, печи, дроп и лут.",
+    "uk": "Скрині, печі, дроп і лут.",
+    "ja": "チェスト、かまど、ドロップ、ルート。"
   },
-  "code.shelf.game_action.world.title": {
-    "en": "World",
-    "ru": "Мир",
-    "uk": "Мир",
-    "ja": "世界"
+  "code.shelf.game_action.storage.title": {
+    "en": "Storage",
+    "ru": "Хранилища",
+    "uk": "Сховища",
+    "ja": "ストレージ"
   },
   "code.shelf.if_entity.identity.hint": {
     "en": "Name and type chosen.",
@@ -19435,7 +23749,7 @@
   },
   "code.shelf.if_entity.state.hint": {
     "en": "Alive, cub or burning.",
-    "ru": "Жив, детёныш или горит.",
+    "ru": "Жив, детёныш, горит или хитбоксы.",
     "uk": "Живе, дитинча або горить.",
     "ja": "生きているのか、子犬なのか、それとも燃えているのか。"
   },
@@ -19445,17 +23759,17 @@
     "uk": "Стан",
     "ja": "州"
   },
-  "code.shelf.if_game.time.hint": {
-    "en": "Day, night and rain.",
-    "ru": "День, ночь и дождь.",
-    "uk": "День, ніч і дощ.",
-    "ja": "昼も夜も雨も。"
+  "code.shelf.if_game.environment.hint": {
+    "en": "Day, night, rain, and light.",
+    "ru": "День, ночь, дождь и свет.",
+    "uk": "День, ніч, дощ і світло.",
+    "ja": "昼、夜、雨、明るさ。"
   },
-  "code.shelf.if_game.time.title": {
-    "en": "Time.",
-    "ru": "Время",
-    "uk": "Час",
-    "ja": "時間"
+  "code.shelf.if_game.environment.title": {
+    "en": "Environment",
+    "ru": "Окружение",
+    "uk": "Оточення",
+    "ja": "環境"
   },
   "code.shelf.if_game.world.hint": {
     "en": "How many players and if the damage is included?",
@@ -19469,69 +23783,69 @@
     "uk": "Мир",
     "ja": "世界"
   },
-  "code.shelf.if_player.body.hint": {
-    "en": "Health, hunger and effects.",
-    "ru": "Здоровье, голод и эффекты.",
-    "uk": "Здоров’я, голод і ефекти.",
-    "ja": "健康、飢餓、そしてその影響。"
-  },
-  "code.shelf.if_player.body.title": {
-    "en": "Body.",
-    "ru": "Тело",
-    "uk": "Тіло",
-    "ja": "体"
-  },
-  "code.shelf.if_player.identity.hint": {
-    "en": "Name, mode, level and look.",
-    "ru": "Имя, режим, уровень и взгляд.",
-    "uk": "Назва, режим, рівень і погляд.",
-    "ja": "名前、モード、レベル、見た目。"
-  },
-  "code.shelf.if_player.identity.title": {
-    "en": "Whoa",
-    "ru": "Кто",
-    "uk": "Кто",
-    "ja": "誰が"
-  },
   "code.shelf.if_player.inventory.hint": {
     "en": "Items in hands and slots.",
-    "ru": "Предметы в руках и слотах.",
+    "ru": "Предметы в руках, слотах и кулдауны.",
     "uk": "Премети в руках і слотах.",
     "ja": "手とスロットのアイテム。"
   },
   "code.shelf.if_player.inventory.title": {
     "en": "Inventory",
-    "ru": "Инвентарь",
+    "ru": "Инвентарь и слоты",
     "uk": "Інвентарь",
     "ja": "在庫"
   },
+  "code.shelf.if_player.kinematics.hint": {
+    "en": "Where the player is and how they move.",
+    "ru": "Где игрок и как он движется.",
+    "uk": "Де гравець і як він рухається.",
+    "ja": "プレイヤーの位置と動き方。"
+  },
+  "code.shelf.if_player.kinematics.title": {
+    "en": "Kinematics and movement",
+    "ru": "Кинематика и движение",
+    "uk": "Кінематика і рух",
+    "ja": "キネマティクスと移動"
+  },
+  "code.shelf.if_player.senses.hint": {
+    "en": "Name, gamemode, visibility, and aim.",
+    "ru": "Имя, режим, видимость и прицел.",
+    "uk": "Ім'я, режим, видимість і приціл.",
+    "ja": "名前、ゲームモード、可視性、照準。"
+  },
+  "code.shelf.if_player.senses.title": {
+    "en": "Client and senses",
+    "ru": "Клиент и чувства",
+    "uk": "Клієнт і відчуття",
+    "ja": "クライアントと感覚"
+  },
   "code.shelf.if_player.state.hint": {
     "en": "Where the player is and what he does.",
-    "ru": "Где игрок и что он делает.",
+    "ru": "Здоровье, эффекты, свет и взгляд.",
     "uk": "Де гравець і що він робить.",
     "ja": "プレーヤーはどこで何をしていますか?"
   },
   "code.shelf.if_player.state.title": {
     "en": "Status.",
-    "ru": "Состояние",
+    "ru": "Состояние и визуал",
     "uk": "Стан",
     "ja": "州"
   },
-  "code.shelf.if_variable.numbers.hint": {
-    "en": "Compare the number.",
+  "code.shelf.if_variable.arithmetic.hint": {
+    "en": "Compare a number.",
     "ru": "Сравнить число.",
     "uk": "Порівняти число.",
-    "ja": "数値を比較します。"
+    "ja": "数値を比較する。"
   },
-  "code.shelf.if_variable.numbers.title": {
-    "en": "Numbers.",
-    "ru": "Числа",
-    "uk": "метрів",
-    "ja": "数字"
+  "code.shelf.if_variable.arithmetic.title": {
+    "en": "Arithmetic",
+    "ru": "Арифметика",
+    "uk": "Арифметика",
+    "ja": "算術"
   },
   "code.shelf.if_variable.text.hint": {
     "en": "Compare the line.",
-    "ru": "Сравнить строку.",
+    "ru": "Строка, кусок и регулярное выражение.",
     "uk": "Порівняти рядок.",
     "ja": "文字列を比較します。"
   },
@@ -19541,69 +23855,69 @@
     "uk": "Текст",
     "ja": "文章"
   },
-  "code.shelf.player_action.appearance.hint": {
-    "en": "Sound, glow and name in taboo.",
-    "ru": "Звук, свечение и имя в табе.",
-    "uk": "Звук, свічка і ім’я в табі.",
-    "ja": "タブで音、光り、名前を設定します。"
+  "code.shelf.player_action.client.hint": {
+    "en": "Sounds, books, resource pack, and view change.",
+    "ru": "Звуки, книги, ресурспак и смена вида.",
+    "uk": "Звуки, книги, ресурс-пак і зміна вигляду.",
+    "ja": "サウンド、本、リソースパック、視点変更。"
   },
-  "code.shelf.player_action.appearance.title": {
-    "en": "species",
-    "ru": "Вид",
-    "uk": "Перегляд",
-    "ja": "ビュー"
+  "code.shelf.player_action.client.title": {
+    "en": "Client and senses",
+    "ru": "Клиент и чувства",
+    "uk": "Клієнт і відчуття",
+    "ja": "クライアントと感覚"
   },
-  "code.shelf.player_action.body.hint": {
-    "en": "Health, effects and protection.",
-    "ru": "Здоровье, эффекты и защита.",
-    "uk": "Здоров’я, ефекти і захист.",
-    "ja": "健康、効果、保護。"
+  "code.shelf.player_action.hud.hint": {
+    "en": "Chat, titles, bars, scoreboard, and menus.",
+    "ru": "Чат, титры, полоски, табло и меню.",
+    "uk": "Чат, титри, смужки, табло і меню.",
+    "ja": "チャット、タイトル、バー、スコアボード、メニュー。"
   },
-  "code.shelf.player_action.body.title": {
-    "en": "Body.",
-    "ru": "Тело",
-    "uk": "Тіло",
-    "ja": "体"
+  "code.shelf.player_action.hud.title": {
+    "en": "Interface and HUD",
+    "ru": "Интерфейс и HUD",
+    "uk": "Інтерфейс і HUD",
+    "ja": "インターフェースとHUD"
   },
-  "code.shelf.player_action.items.hint": {
-    "en": "Give, take and experience.",
-    "ru": "Выдать, забрать и опыт.",
-    "uk": "Видати, забрати і досвід.",
-    "ja": "配ったり、奪ったり、体験したり。"
+  "code.shelf.player_action.inventory.hint": {
+    "en": "Equipment, slots, cooldowns, and item components.",
+    "ru": "Экипировка, слоты, кулдауны и компоненты предметов.",
+    "uk": "Спорядження, слоти, кулдауни та компоненти предметів.",
+    "ja": "装備、スロット、クールダウン、アイテムコンポーネント。"
   },
-  "code.shelf.player_action.items.title": {
-    "en": "Objects",
-    "ru": "Предметы",
-    "uk": "Перегляди",
-    "ja": "アイテム"
+  "code.shelf.player_action.inventory.title": {
+    "en": "Inventory and slots",
+    "ru": "Инвентарь и слоты",
+    "uk": "Інвентар і слоти",
+    "ja": "インベントリとスロット"
   },
-  "code.shelf.player_action.move.hint": {
-    "en": "Point, speed and mode.",
-    "ru": "Точка, скорость и режим.",
-    "uk": "Точка, швидкість і режим.",
-    "ja": "ポイント、スピード、モード。"
+  "code.shelf.player_action.kinematics.hint": {
+    "en": "Vectors, pushes, flight, speed, and camera.",
+    "ru": "Векторы, толчки, полёт, скорость и камера.",
+    "uk": "Вектори, поштовхи, політ, швидкість і камера.",
+    "ja": "ベクトル、ノックバック、飛行、速度、カメラ。"
   },
-  "code.shelf.player_action.move.title": {
-    "en": "Movement",
-    "ru": "Движение",
-    "uk": "Рух",
-    "ja": "動き"
+  "code.shelf.player_action.kinematics.title": {
+    "en": "Kinematics and movement",
+    "ru": "Кинематика и движение",
+    "uk": "Кінематика і рух",
+    "ja": "キネマティクスと移動"
   },
-  "code.shelf.player_action.text.hint": {
-    "en": "Chat, credits, strip and board.",
-    "ru": "Чат, титры, полоска и доска.",
-    "uk": "Чат, титри, смужка і дошка.",
-    "ja": "チャット、タイトル、ストリップ、ボード。"
+  "code.shelf.player_action.state.hint": {
+    "en": "Health, glow, sleep, fire, and freezing.",
+    "ru": "Здоровье, свечение, сон, огонь и заморозка.",
+    "uk": "Здоров'я, світіння, сон, вогонь і замороження.",
+    "ja": "体力、発光、睡眠、炎、凍結。"
   },
-  "code.shelf.player_action.text.title": {
-    "en": "Text",
-    "ru": "Текст",
-    "uk": "Текст",
-    "ja": "文章"
+  "code.shelf.player_action.state.title": {
+    "en": "State and visuals",
+    "ru": "Состояние и визуал",
+    "uk": "Стан і візуал",
+    "ja": "状態とビジュアル"
   },
   "code.shelf.player_event.chat.hint": {
     "en": "Chat, team and clicks.",
-    "ru": "Чат, команда и клики.",
+    "ru": "Чат, команда, клики и зоны взаимодействия.",
     "uk": "Чат, команда и клики.",
     "ja": "チャット、コマンド、クリック。"
   },
@@ -19612,6 +23926,18 @@
     "ru": "Общение",
     "uk": "Спілкування",
     "ja": "コミュニケーション"
+  },
+  "code.shelf.player_event.client.hint": {
+    "en": "Client settings, pose, and arm swing.",
+    "ru": "Настройки клиента, поза и взмах рукой.",
+    "uk": "Налаштування клієнта, поза і змах рукою.",
+    "ja": "クライアント設定、ポーズ、腕振り。"
+  },
+  "code.shelf.player_event.client.title": {
+    "en": "Client",
+    "ru": "Клиент",
+    "uk": "Клієнт",
+    "ja": "クライアント"
   },
   "code.shelf.player_event.items.hint": {
     "en": "Inventory, food, onions and hands.",
@@ -19639,7 +23965,7 @@
   },
   "code.shelf.player_event.move.hint": {
     "en": "Step, sneak, run and fly.",
-    "ru": "Шаг, красться, бег и полёт.",
+    "ru": "Шаг, красться, бег, полёт и клавиши.",
     "uk": "Крок, червонітися, біг і політ.",
     "ja": "歩いて、こっそり、走って、飛んで。"
   },
@@ -19685,9 +24011,21 @@
     "uk": "Гравці",
     "ja": "選手"
   },
+  "code.shelf.set_variable.arithmetic.hint": {
+    "en": "Rounding, trigonometry, powers, and noise.",
+    "ru": "Округление, тригонометрия, степени и шум.",
+    "uk": "Округлення, тригонометрія, степені та шум.",
+    "ja": "丸め、三角関数、累乗、ノイズ。"
+  },
+  "code.shelf.set_variable.arithmetic.title": {
+    "en": "Arithmetic",
+    "ru": "Арифметика",
+    "uk": "Арифметика",
+    "ja": "算術"
+  },
   "code.shelf.set_variable.data.hint": {
     "en": "Point, dictionary and copy.",
-    "ru": "Точка, словарь и копия.",
+    "ru": "Точка, копия и удаление.",
     "uk": "Точка, словник і копія.",
     "ja": "ポイント、辞書、コピー。"
   },
@@ -19697,9 +24035,21 @@
     "uk": "Дані",
     "ja": "データ"
   },
+  "code.shelf.set_variable.dicts.hint": {
+    "en": "Keys, values, and merging.",
+    "ru": "Ключи, значения и слияние.",
+    "uk": "Ключі, значення і злиття.",
+    "ja": "キー、値、マージ。"
+  },
+  "code.shelf.set_variable.dicts.title": {
+    "en": "Dictionaries and JSON",
+    "ru": "Словари и JSON",
+    "uk": "Словники і JSON",
+    "ja": "辞書とJSON"
+  },
   "code.shelf.set_variable.items.hint": {
     "en": "Name, description and charm.",
-    "ru": "Имя, описание и чары.",
+    "ru": "Имя, описание, чары и компоненты.",
     "uk": "Ім’я, опис і чари.",
     "ja": "名前、説明、エンチャント。"
   },
@@ -19709,33 +24059,21 @@
     "uk": "Перегляди",
     "ja": "アイテム"
   },
-  "code.shelf.set_variable.numbers.hint": {
-    "en": "Write and count.",
-    "ru": "Записать и посчитать.",
-    "uk": "Записати і порахувати.",
-    "ja": "書いて数えてください。"
+  "code.shelf.set_variable.lists.hint": {
+    "en": "Sorting, slices, and unique items.",
+    "ru": "Сортировка, срезы и уникальные элементы.",
+    "uk": "Сортування, зрізи та унікальні елементи.",
+    "ja": "ソート、スライス、一意の要素。"
   },
-  "code.shelf.set_variable.numbers.title": {
-    "en": "Numbers.",
-    "ru": "Числа",
-    "uk": "метрів",
-    "ja": "数字"
-  },
-  "code.shelf.set_variable.other.hint": {
-    "en": "The rest of the block's activities.",
-    "ru": "Остальные действия этого блока.",
-    "uk": "Інші дії блоку.",
-    "ja": "このブロックの残りのアクション。"
-  },
-  "code.shelf.set_variable.other.title": {
-    "en": "Others.",
-    "ru": "Прочее",
-    "uk": "Інше",
-    "ja": "他の"
+  "code.shelf.set_variable.lists.title": {
+    "en": "Lists and sets",
+    "ru": "Списки и множества",
+    "uk": "Списки і множини",
+    "ja": "リストと集合"
   },
   "code.shelf.set_variable.text.hint": {
     "en": "Lines and replacements.",
-    "ru": "Строки и замены.",
+    "ru": "Склейка, обрезка, замена и регистр.",
     "uk": "Рядки і заміни.",
     "ja": "弦と代替品。"
   },
@@ -19744,6 +24082,18 @@
     "ru": "Текст",
     "uk": "Текст",
     "ja": "文章"
+  },
+  "code.shelf.set_variable.vectors.hint": {
+    "en": "Angle, products, ray, and distance.",
+    "ru": "Угол, произведения, луч и расстояние.",
+    "uk": "Кут, добутки, промінь і відстань.",
+    "ja": "角度、積、レイ、距離。"
+  },
+  "code.shelf.set_variable.vectors.title": {
+    "en": "Vectors and points",
+    "ru": "Векторы и точки",
+    "uk": "Вектори і точки",
+    "ja": "ベクトルと点"
   },
   "code.shelf.world_event.blocks.hint": {
     "en": "Break, install and grow.",
@@ -19759,7 +24109,7 @@
   },
   "code.shelf.world_event.entities.hint": {
     "en": "Mob death and shell hit.",
-    "ru": "Смерть моба и попадание снаряда.",
+    "ru": "Смерть моба, снаряды и столкновения.",
     "uk": "Смерть моба і потрапляння снаряда.",
     "ja": "暴徒の死亡と発射物の直撃。"
   },
@@ -19831,7 +24181,7 @@
   },
   "code.tool.else_if.hint": {
     "en": "Checks the next condition without nested brackets. Right-click to choose the condition.",
-    "ru": "Следующая проверка, без лесенки из скобок. ПКМ — какое условие.",
+    "ru": "Следующая проверка, без лесенки из скобок.",
     "uk": "Наступна перевірка - без лісу з дужок, ПКМ - це умова.",
     "ja": "次の条件を追加します。右クリックで条件を選択します。"
   },
@@ -19900,5 +24250,89 @@
     "ru": "Да",
     "uk": "Так.",
     "ja": "はい"
+  },
+  "code.aim.all": {
+    "en": "All players",
+    "ru": "Все игроки",
+    "uk": "Усі гравці",
+    "ja": "全プレイヤー"
+  },
+  "code.aim.default": {
+    "en": "Default",
+    "ru": "По умолчанию",
+    "uk": "За замовчуванням",
+    "ja": "デフォルト"
+  },
+  "code.aim.random": {
+    "en": "Random",
+    "ru": "Случайный",
+    "uk": "Випадковий",
+    "ja": "ランダム"
+  },
+  "code.aim.victim": {
+    "en": "Victim",
+    "ru": "Жертва",
+    "uk": "Жертва",
+    "ja": "被害者"
+  },
+  "code.aim.damager": {
+    "en": "Attacker",
+    "ru": "Атакующий",
+    "uk": "Атакувальник",
+    "ja": "攻撃者"
+  },
+  "code.aim.killer": {
+    "en": "Killer",
+    "ru": "Убийца",
+    "uk": "Убивця",
+    "ja": "殺害者"
+  },
+  "code.aim.shooter": {
+    "en": "Shooter",
+    "ru": "Стрелок",
+    "uk": "Стрілець",
+    "ja": "射手"
+  },
+  "code.aim.entity": {
+    "en": "Entity",
+    "ru": "Сущность",
+    "uk": "Сутність",
+    "ja": "エンティティ"
+  },
+  "code.aim.last": {
+    "en": "Last",
+    "ru": "Последний",
+    "uk": "Останній",
+    "ja": "最後"
+  },
+  "code.aim.spawned": {
+    "en": "Spawned",
+    "ru": "Созданный",
+    "uk": "Створений",
+    "ja": "生成された"
+  },
+  "code.join.all": {
+    "en": "All",
+    "ru": "Все",
+    "uk": "Усі",
+    "ja": "すべて"
+  },
+  "code.join.any": {
+    "en": "Any",
+    "ru": "Любой",
+    "uk": "Будь-який",
+    "ja": "任意"
+  },
+  "code.join.first": {
+    "en": "First",
+    "ru": "Первый",
+    "uk": "Перший",
+    "ja": "最初"
+  },
+  "code.misc.mark-not-top": {
+    "en": "! NOT !",
+    "ru": "! НЕ !",
+    "uk": "! НЕ !",
+    "ja": "! NOT !"
   }
 }

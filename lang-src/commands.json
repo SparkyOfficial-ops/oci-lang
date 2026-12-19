@@ -454,5 +454,35 @@
     "ru": "/edit durability <число> | maxdurability <число>",
     "uk": "/edit durability <число> | maxdurability <число>",
     "ja": "/edit durability <数値> | maxdurability <数値>"
+  },
+  "cmd.2014-already": {
+    "en": "You are already in 2014.",
+    "ru": "Ты уже в 2014.",
+    "uk": "Ти вже в 2014.",
+    "ja": "君はすでに2014にいる。"
+  },
+  "cmd.2014-failed": {
+    "en": "Failed to enter 2014.",
+    "ru": "Не удалось войти в 2014.",
+    "uk": "Не вдалося увійти в 2014.",
+    "ja": "2014に入れなかった。"
+  },
+  "cmd.2014-stopped": {
+    "en": "Stopped /2014 sessions: {count}",
+    "ru": "Остановлено сессий /2014: {count}",
+    "uk": "Зупинено сесій /2014: {count}",
+    "ja": "/2014 セッションを停止: {count}"
+  },
+  "cmd.devknight-stopped": {
+    "en": "Stopped Knight events: {count}",
+    "ru": "Остановлено событий Рыцаря: {count}",
+    "uk": "Зупинено подій Лицаря: {count}",
+    "ja": "騎士イベントを停止: {count}"
+  },
+  "cmd.devknight-summoned": {
+    "en": "The Rumbling Knight has been summoned to {player}.",
+    "ru": "Рокочущий Рыцарь призван к {player}.",
+    "uk": "Рокітливого Лицаря викликано до {player}.",
+    "ja": "轟く騎士を {player} のもとへ召喚した。"
   }
 }

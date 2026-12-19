@@ -244,5 +244,41 @@
     "ru": "<gray>•</gray> <gray>{player}</gray>",
     "uk": "<gray>•</gray> <gray>{player}</gray>",
     "ja": "<gray>•</gray> <gray>{player}</gray>"
+  },
+  "studio.disabled": {
+    "en": "Studio is disabled in config.yml (studio.enabled).",
+    "ru": "Студия выключена в config.yml (studio.enabled).",
+    "uk": "Студію вимкнено в config.yml (studio.enabled).",
+    "ja": "スタジオは config.yml (studio.enabled) で無効です。"
+  },
+  "studio.unreachable": {
+    "en": "Studio is not responding: {backend}",
+    "ru": "Студия не отвечает: {backend}",
+    "uk": "Студія не відповідає: {backend}",
+    "ja": "スタジオが応答しません: {backend}"
+  },
+  "studio.title": {
+    "en": "oci Studio · ",
+    "ru": "oci Студия · ",
+    "uk": "oci Студія · ",
+    "ja": "oci スタジオ · "
+  },
+  "studio.open-browser": {
+    "en": "Open in browser",
+    "ru": "Открыть в браузере",
+    "uk": "Відкрити в браузері",
+    "ja": "ブラウザで開く"
+  },
+  "studio.link-note": {
+    "en": "The link lives for 3 minutes and expires after you enter.",
+    "ru": "Ссылка живёт 3 минуты и сгорает после входа.",
+    "uk": "Посилання живе 3 хвилини та згорає після входу.",
+    "ja": "リンクの有効期限は3分で、入場後に失効します。"
+  },
+  "studio.tier-connected": {
+    "en": "Tier {tier} has been connected.",
+    "ru": "Тариф {tier} подключён.",
+    "uk": "Тариф {tier} підключено.",
+    "ja": "プラン {tier} を有効化しました。"
   }
 }
