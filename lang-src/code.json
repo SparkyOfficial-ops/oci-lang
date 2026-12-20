@@ -22625,6 +22625,66 @@
     "uk": "● УВІМКНЕНО",
     "ja": "● オン"
   },
+  "code.hint.action": {
+    "en": "Right-click — choose an action, Shift+right-click — choose a target",
+    "ru": "ПКМ — выбрать действие, Shift+ПКМ — выбрать цель",
+    "uk": "ПКМ — вибрати дію, Shift+ПКМ — вибрати ціль",
+    "ja": "右クリック — アクションを選ぶ、Shift+右クリック — 対象を選ぶ"
+  },
+  "code.hint.action-set": {
+    "en": "Right-click — action settings, Shift+right-click — choose an action",
+    "ru": "ПКМ — настройки действия, Shift+ПКМ — выбрать действие",
+    "uk": "ПКМ — налаштування дії, Shift+ПКМ — вибрати дію",
+    "ja": "右クリック — アクション設定、Shift+右クリック — アクションを選ぶ"
+  },
+  "code.hint.condition": {
+    "en": "Right-click — choose a condition, Shift+right-click — choose a target",
+    "ru": "ПКМ — выбрать условие, Shift+ПКМ — выбрать цель",
+    "uk": "ПКМ — вибрати умову, Shift+ПКМ — вибрати ціль",
+    "ja": "右クリック — 条件を選ぶ、Shift+右クリック — 対象を選ぶ"
+  },
+  "code.hint.condition-set": {
+    "en": "Right-click — condition settings, Shift+right-click — choose a condition",
+    "ru": "ПКМ — настройки условия, Shift+ПКМ — выбрать условие",
+    "uk": "ПКМ — налаштування умови, Shift+ПКМ — вибрати умову",
+    "ja": "右クリック — 条件設定、Shift+右クリック — 条件を選ぶ"
+  },
+  "code.hint.cycle": {
+    "en": "Right-click — change ticks, Shift+right-click — set a name",
+    "ru": "ПКМ — изменить тики, Shift+ПКМ — задать имя",
+    "uk": "ПКМ — змінити тіки, Shift+ПКМ — задати ім'я",
+    "ja": "右クリック — ティックを変える、Shift+右クリック — 名前を付ける"
+  },
+  "code.hint.else": {
+    "en": "Right-click — open otherwise",
+    "ru": "ПКМ — открыть иначе",
+    "uk": "ПКМ — відкрити інакше",
+    "ja": "右クリック — そうでなければを開く"
+  },
+  "code.hint.else-if": {
+    "en": "Right-click — choose a condition, Shift+right-click — choose a target",
+    "ru": "ПКМ — выбрать условие, Shift+ПКМ — выбрать цель",
+    "uk": "ПКМ — вибрати умову, Shift+ПКМ — вибрати ціль",
+    "ja": "右クリック — 条件を選ぶ、Shift+右クリック — 対象を選ぶ"
+  },
+  "code.hint.event": {
+    "en": "Right-click — choose an event",
+    "ru": "ПКМ — выбрать событие",
+    "uk": "ПКМ — вибрати подію",
+    "ja": "右クリック — イベントを選ぶ"
+  },
+  "code.hint.event-set": {
+    "en": "Right-click — event settings, Shift+right-click — choose an event",
+    "ru": "ПКМ — настройки события, Shift+ПКМ — выбрать событие",
+    "uk": "ПКМ — налаштування події, Shift+ПКМ — вибрати подію",
+    "ja": "右クリック — イベント設定、Shift+右クリック — イベントを選ぶ"
+  },
+  "code.hint.name": {
+    "en": "Right-click — set a name",
+    "ru": "ПКМ — задать имя",
+    "uk": "ПКМ — задати ім'я",
+    "ja": "右クリック — 名前を付ける"
+  },
   "code.misc.back": {
     "en": "[← Back]",
     "ru": "[← Назад]",

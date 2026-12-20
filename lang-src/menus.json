@@ -880,5 +880,119 @@
     "ru": "Песочница",
     "uk": "Пісочниця",
     "ja": "サンドボックス"
+  },
+  "links.discord": {
+    "en": "<font:oci:ui><white>\uE285</white></font> <gray>Discord:</gray> <click:open_url:'https://discord.gg/7xqU5bJNMh'><#5865F2><underlined>discord.gg/7xqU5bJNMh</underlined></#5865F2></click>",
+    "ru": "<font:oci:ui><white>\uE285</white></font> <gray>Discord:</gray> <click:open_url:'https://discord.gg/7xqU5bJNMh'><#5865F2><underlined>discord.gg/7xqU5bJNMh</underlined></#5865F2></click>",
+    "uk": "<font:oci:ui><white>\uE285</white></font> <gray>Discord:</gray> <click:open_url:'https://discord.gg/7xqU5bJNMh'><#5865F2><underlined>discord.gg/7xqU5bJNMh</underlined></#5865F2></click>",
+    "ja": "<font:oci:ui><white>\uE285</white></font> <gray>Discord:</gray> <click:open_url:'https://discord.gg/7xqU5bJNMh'><#5865F2><underlined>discord.gg/7xqU5bJNMh</underlined></#5865F2></click>"
+  },
+  "links.github": {
+    "en": "<font:oci:ui><white>\uE286</white></font> <gray>GitHub translations. Volunteers welcome:</gray> <click:open_url:'https://github.com/SparkyOfficial-ops/oci-lang'><white><underlined>github.com/SparkyOfficial-ops/oci-lang</underlined></white></click>",
+    "ru": "<font:oci:ui><white>\uE286</white></font> <gray>Перевод на GitHub. Волонтёры приветствуются:</gray> <click:open_url:'https://github.com/SparkyOfficial-ops/oci-lang'><white><underlined>github.com/SparkyOfficial-ops/oci-lang</underlined></white></click>",
+    "uk": "<font:oci:ui><white>\uE286</white></font> <gray>Переклад на GitHub. Волонтери вітаються:</gray> <click:open_url:'https://github.com/SparkyOfficial-ops/oci-lang'><white><underlined>github.com/SparkyOfficial-ops/oci-lang</underlined></white></click>",
+    "ja": "<font:oci:ui><white>\uE286</white></font> <gray>GitHubの翻訳。協力者を歓迎します:</gray> <click:open_url:'https://github.com/SparkyOfficial-ops/oci-lang'><white><underlined>github.com/SparkyOfficial-ops/oci-lang</underlined></white></click>"
+  },
+  "menu.link-discord": {
+    "en": "<font:oci:ui><white>\uE285</white></font> <gray>Discord</gray>",
+    "ru": "<font:oci:ui><white>\uE285</white></font> <gray>Discord</gray>",
+    "uk": "<font:oci:ui><white>\uE285</white></font> <gray>Discord</gray>",
+    "ja": "<font:oci:ui><white>\uE285</white></font> <gray>Discord</gray>"
+  },
+  "menu.link-discord-lore": {
+    "en": "Server chat",
+    "ru": "Чат сервера",
+    "uk": "Чат сервера",
+    "ja": "サーバーのチャット"
+  },
+  "menu.link-github": {
+    "en": "<font:oci:ui><white>\uE286</white></font> <gray>Translations</gray>",
+    "ru": "<font:oci:ui><white>\uE286</white></font> <gray>Перевод</gray>",
+    "uk": "<font:oci:ui><white>\uE286</white></font> <gray>Переклад</gray>",
+    "ja": "<font:oci:ui><white>\uE286</white></font> <gray>翻訳</gray>"
+  },
+  "menu.link-github-lore": {
+    "en": "Volunteers welcome",
+    "ru": "Волонтёры приветствуются",
+    "uk": "Волонтери вітаються",
+    "ja": "協力者を歓迎します"
+  },
+  "path.create": {
+    "en": "<white>Create a world</white>",
+    "ru": "<white>Создай мир</white>",
+    "uk": "<white>Створи світ</white>",
+    "ja": "<white>世界を作る</white>"
+  },
+  "path.create.title": {
+    "en": "Your world",
+    "ru": "Свой мир",
+    "uk": "Свій світ",
+    "ja": "自分の世界"
+  },
+  "path.create.desc": {
+    "en": "Open the compass → Create",
+    "ru": "Нажми компас → Создать мир",
+    "uk": "Натисни компас → Створити світ",
+    "ja": "コンパス → 世界を作る"
+  },
+  "path.about": {
+    "en": "<white>Add a description</white>",
+    "ru": "<white>Добавь описание</white>",
+    "uk": "<white>Додай опис</white>",
+    "ja": "<white>説明を書く</white>"
+  },
+  "path.about.title": {
+    "en": "Description",
+    "ru": "Описание",
+    "uk": "Опис",
+    "ja": "説明"
+  },
+  "path.about.desc": {
+    "en": "Open /world and write one",
+    "ru": "Открой /world и задай описание",
+    "uk": "Відкрий /world і задай опис",
+    "ja": "/world で説明を書く"
+  },
+  "path.genre": {
+    "en": "<white>Pick a genre</white>",
+    "ru": "<white>Выбери жанр</white>",
+    "uk": "<white>Обери жанр</white>",
+    "ja": "<white>ジャンルを選ぶ</white>"
+  },
+  "path.genre.title": {
+    "en": "Genre",
+    "ru": "Жанр мира",
+    "uk": "Жанр світу",
+    "ja": "ジャンル"
+  },
+  "path.genre.desc": {
+    "en": "Pick a genre in /world",
+    "ru": "Выбери жанр в настройках /world",
+    "uk": "Обери жанр у налаштуваннях /world",
+    "ja": "/world でジャンルを選ぶ"
+  },
+  "path.visit": {
+    "en": "<white>Visit another world</white>",
+    "ru": "<white>Зайди в чужой мир</white>",
+    "uk": "<white>Зайди в чужий світ</white>",
+    "ja": "<white>他人の世界へ</white>"
+  },
+  "path.visit.title": {
+    "en": "Guest",
+    "ru": "Гость",
+    "uk": "Гість",
+    "ja": "ゲスト"
+  },
+  "path.visit.desc": {
+    "en": "Join someone else's world",
+    "ru": "Зайди в чужой мир через меню",
+    "uk": "Зайди в чужий світ через меню",
+    "ja": "メニューから他人の世界へ"
+  },
+  "path.head": {
+    "en": "<#fbbf24><bold>Path {n}/{total}</bold></#fbbf24>",
+    "ru": "<#fbbf24><bold>Путь {n}/{total}</bold></#fbbf24>",
+    "uk": "<#fbbf24><bold>Шлях {n}/{total}</bold></#fbbf24>",
+    "ja": "<#fbbf24><bold>道 {n}/{total}</bold></#fbbf24>"
   }
 }

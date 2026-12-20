@@ -473,6 +473,24 @@
     "uk": "Зупинено сесій /2014: {count}",
     "ja": "/2014 セッションを停止: {count}"
   },
+  "cmd.2027-already": {
+    "en": "You are already in 2027.",
+    "ru": "Ты уже в 2027.",
+    "uk": "Ти вже в 2027.",
+    "ja": "君はすでに2027にいる。"
+  },
+  "cmd.2027-failed": {
+    "en": "Failed to enter 2027.",
+    "ru": "Не удалось войти в 2027.",
+    "uk": "Не вдалося увійти в 2027.",
+    "ja": "2027に入れなかった。"
+  },
+  "cmd.2027-stopped": {
+    "en": "Stopped /2027 sessions: {count}",
+    "ru": "Остановлено сессий /2027: {count}",
+    "uk": "Зупинено сесій /2027: {count}",
+    "ja": "/2027 セッションを停止: {count}"
+  },
   "cmd.devknight-stopped": {
     "en": "Stopped Knight events: {count}",
     "ru": "Остановлено событий Рыцаря: {count}",

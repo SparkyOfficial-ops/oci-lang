@@ -5,6 +5,48 @@
     "uk": "Код ставиться на підлогу майданчика",
     "ja": "コードは床面に置きます"
   },
+  "editor.ask-number": {
+    "en": "Type the number for this slot. An empty message cancels.",
+    "ru": "Напиши число для слота. Пустое сообщение — отмена.",
+    "uk": "Напиши число для слота. Порожнє повідомлення — скасування.",
+    "ja": "このスロットの数を入力。空のメッセージで取消。"
+  },
+  "editor.ask-text": {
+    "en": "Type the text for this slot. An empty message cancels.",
+    "ru": "Напиши текст для слота. Пустое сообщение — отмена.",
+    "uk": "Напиши текст для слота. Порожнє повідомлення — скасування.",
+    "ja": "このスロットの文字を入力。空のメッセージで取消。"
+  },
+  "editor.ask-var": {
+    "en": "Type the variable name. An empty message cancels.",
+    "ru": "Напиши имя переменной. Пустое сообщение — отмена.",
+    "uk": "Напиши ім'я змінної. Порожнє повідомлення — скасування.",
+    "ja": "変数名を入力。空のメッセージで取消。"
+  },
+  "editor.ask-cancel": {
+    "en": "Input cancelled.",
+    "ru": "Ввод отменён.",
+    "uk": "Введення скасовано.",
+    "ja": "入力を取り消しました。"
+  },
+  "editor.code-problems": {
+    "en": "The code has empty or broken blocks: {count}.",
+    "ru": "В коде есть незаполненные или сломанные блоки: {count}.",
+    "uk": "У коді є незаповнені або зламані блоки: {count}.",
+    "ja": "コードに未入力または壊れたブロックがあります: {count}。"
+  },
+  "editor.number-shift": {
+    "en": "Number: {value}",
+    "ru": "Число: {value}",
+    "uk": "Число: {value}",
+    "ja": "数: {value}"
+  },
+  "editor.var-scope": {
+    "en": "Variable: {scope}",
+    "ru": "Переменная: {scope}",
+    "uk": "Змінна: {scope}",
+    "ja": "変数: {scope}"
+  },
   "editor.slot-event": {
     "en": "Put an event, loop, function or method here",
     "ru": "Сюда ставится событие, цикл, функция или метод",

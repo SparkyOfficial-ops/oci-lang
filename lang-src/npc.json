@@ -143,6 +143,30 @@
     "uk": "НІХТО НЕ МАЄ ПРАВА ОБИРАТИ ЩОСЬ У ЦЬОМУ СВІТІ.",
     "ja": "この世界で何かを選ぶ権利は誰にもない。"
   },
+  "npc.line-15": {
+    "en": "ARE YOU ALONE RIGHT NOW?",
+    "ru": "ТЫ СЕЙЧАС ОДИН?",
+    "uk": "ТИ ЗАРАЗ ОДИН?",
+    "ja": "今、一人か？"
+  },
+  "npc.line-16": {
+    "en": "YOUR WORLD IS...",
+    "ru": "ТВОЙ МИР ЭТО...",
+    "uk": "ТВІЙ СВІТ ЦЕ...",
+    "ja": "君の世界は…"
+  },
+  "npc.line-17": {
+    "en": "ARE YOU THERE?",
+    "ru": "ВЫ ЗДЕСЬ?",
+    "uk": "ВИ ТУТ?",
+    "ja": "そこにいるか？"
+  },
+  "npc.line-18": {
+    "en": "THEN WE MAY BEGIN.",
+    "ru": "ТОГДА МЫ МОЖЕМ НАЧАТЬ",
+    "uk": "ТОДІ МИ МОЖЕМО ПОЧАТИ",
+    "ja": "では、始めよう。"
+  },
   "npc.tree-01": {
     "en": "* (Someone is standing behind the tree.)",
     "ru": "* (За деревом кто-то стоит.)",
@@ -346,6 +370,18 @@
     "ru": "<gray>ЗД: <red>{hearts}</red>  <dark_gray>|</dark_gray>  <aqua>[Пробел] Меч  [Shift] Рывок</aqua>",
     "uk": "<gray>ЗД: <red>{hearts}</red>  <dark_gray>|</dark_gray>  <aqua>[Пробіл] Меч  [Shift] Ривок</aqua>",
     "ja": "<gray>HP: <red>{hearts}</red>  <dark_gray>|</dark_gray>  <aqua>[Space] 剣  [Shift] ダッシュ</aqua>"
+  },
+  "boss.mantle.hud-hp": {
+    "en": "<gray>HP:</gray>",
+    "ru": "<gray>ЗД:</gray>",
+    "uk": "<gray>ЗД:</gray>",
+    "ja": "<gray>HP:</gray>"
+  },
+  "boss.mantle.hud-keys": {
+    "en": "  <dark_gray>|</dark_gray>  <aqua>[Space] Slash  [Shift] Dash</aqua>",
+    "ru": "  <dark_gray>|</dark_gray>  <aqua>[Пробел] Меч  [Shift] Рывок</aqua>",
+    "uk": "  <dark_gray>|</dark_gray>  <aqua>[Пробіл] Меч  [Shift] Ривок</aqua>",
+    "ja": "  <dark_gray>|</dark_gray>  <aqua>[Space] 剣  [Shift] ダッシュ</aqua>"
   },
   "boss.mantle.lose": {
     "en": "TOO DARK...",

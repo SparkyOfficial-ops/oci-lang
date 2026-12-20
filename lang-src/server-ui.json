@@ -185,6 +185,60 @@
     "uk": "<dark_gray>ᴛᴘs {tps} • ᴘɪɴɢ {ping}</dark_gray>",
     "ja": "<dark_gray>ᴛᴘs {tps} • ᴘɪɴɢ {ping}</dark_gray>"
   },
+  "board.cap.player": {
+    "en": "Nick",
+    "ru": "Ник",
+    "uk": "Нік",
+    "ja": "ニック"
+  },
+  "board.cap.group": {
+    "en": "Group",
+    "ru": "Группа",
+    "uk": "Група",
+    "ja": "グループ"
+  },
+  "board.cap.balance": {
+    "en": "Balance",
+    "ru": "Баланс",
+    "uk": "Баланс",
+    "ja": "残高"
+  },
+  "board.cap.worlds": {
+    "en": "Worlds",
+    "ru": "Миры",
+    "uk": "Світи",
+    "ja": "ワールド"
+  },
+  "board.cap.eggs": {
+    "en": "Eggs",
+    "ru": "Яйца",
+    "uk": "Яйця",
+    "ja": "タマゴ"
+  },
+  "board.cap.online": {
+    "en": "Online",
+    "ru": "Онлайн",
+    "uk": "Онлайн",
+    "ja": "オンライン"
+  },
+  "board.cap.role": {
+    "en": "Role",
+    "ru": "Роль",
+    "uk": "Роль",
+    "ja": "ロール"
+  },
+  "board.cap.mode": {
+    "en": "Mode",
+    "ru": "Режим",
+    "uk": "Режим",
+    "ja": "モード"
+  },
+  "board.cap.likes": {
+    "en": "Likes",
+    "ru": "Лайки",
+    "uk": "Лайки",
+    "ja": "いいね"
+  },
   "tab.header-lobby": {
     "en": "<dark_gray><st>                                                  </st></dark_gray>\n \n \n<white>\uE001</white>\n \n \n",
     "ru": "<dark_gray><st>                                                  </st></dark_gray>\n \n \n<white>\uE001</white>\n \n \n",
