@@ -7,8 +7,8 @@
   },
   "we.wand-lore": {
     "en": "Left-click: position 1 · Right-click: position 2",
-    "ru": "ЛКМ — точка 1 · ПКМ — точка 2",
-    "uk": "ЛКМ — точка 1 · ПКМ — точка 2",
+    "ru": "ЛКМ: точка 1 · ПКМ: точка 2",
+    "uk": "ЛКМ: точка 1 · ПКМ: точка 2",
     "ja": "左クリック：位置1 · 右クリック：位置2"
   },
   "we.wand-given": {
@@ -145,14 +145,14 @@
   },
   "we.limit-blocks": {
     "en": "This affects {amount} blocks, above your limit of {limit}.",
-    "ru": "Операция затронет {amount} блоков, ваш лимит — {limit}.",
-    "uk": "Операція зачепить {amount} блоків, ваш ліміт — {limit}.",
+    "ru": "Операция затронет {amount} блоков, ваш лимит: {limit}.",
+    "uk": "Операція зачепить {amount} блоків, ваш ліміт: {limit}.",
     "ja": "対象は{amount}ブロックです。上限は{limit}ブロックです。"
   },
   "we.radius-limit": {
     "en": "The maximum radius or size for you is {limit}.",
-    "ru": "Ваш максимальный радиус или размер — {limit}.",
-    "uk": "Ваш максимальний радіус або розмір — {limit}.",
+    "ru": "Ваш максимальный радиус или размер: {limit}.",
+    "uk": "Ваш максимальний радіус або розмір: {limit}.",
     "ja": "使用できる半径またはサイズの上限は{limit}です。"
   },
   "we.bad-block": {

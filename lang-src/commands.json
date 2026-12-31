@@ -13,8 +13,8 @@
   },
   "cmd.desc-edit": {
     "en": "Edit the held item: name, lore, enchants, glow; durability (/edit durability or /edit wear <amount>)",
-    "ru": "Предмет в руке: имя, описание, чары, свечение; прочность — /edit durability или /edit wear <число>",
-    "uk": "Предмет у руці: назва, опис, чари, сяйво; міцність — /edit durability або /edit wear <число>",
+    "ru": "Предмет в руке: имя, описание, чары, свечение; прочность: /edit durability или /edit wear <число>",
+    "uk": "Предмет у руці: назва, опис, чари, сяйво; міцність: /edit durability або /edit wear <число>",
     "ja": "手に持ったアイテムの名前・説明・エンチャント・光沢；耐久は /edit durability または /edit wear <数>"
   },
   "cmd.desc-join": {
@@ -306,10 +306,10 @@
     "ja": "プレースホルダー"
   },
   "cmd.placeholder-line": {
-    "en": "{token} — {hint}",
-    "ru": "{token} — {hint}",
-    "uk": "{token} — {hint}",
-    "ja": "{token} — {hint}"
+    "en": "{token}: {hint}",
+    "ru": "{token}: {hint}",
+    "uk": "{token}: {hint}",
+    "ja": "{token}: {hint}"
   },
   "cmd.coder-dev-only": {
     "en": "This is done in the code area.",

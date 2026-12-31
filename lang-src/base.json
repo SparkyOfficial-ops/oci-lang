@@ -91,8 +91,8 @@
   },
   "dev-mode": {
     "en": "{prefix}<aqua>Code pad. The event is on the blue block, actions further east.",
-    "ru": "{prefix}<aqua>Площадка кода. Событие — на синей клетке, действия дальше на восток.",
-    "uk": "{prefix}<aqua>Майданчик коду. Подія — на синій клітинці, дії далі на схід.",
+    "ru": "{prefix}<aqua>Площадка кода. Событие: на синей клетке, действия дальше на восток.",
+    "uk": "{prefix}<aqua>Майданчик коду. Подія: на синій клітинці, дії далі на схід.",
     "ja": "{prefix}<aqua>コード広場。イベントは青いブロック、アクションはその東側です。"
   },
   "coding-off": {
@@ -204,16 +204,16 @@
     "ja": "ワールド"
   },
   "compass-lore": {
-    "en": "RMB — menu",
-    "ru": "ПКМ — меню",
-    "uk": "ПКМ — меню",
-    "ja": "右クリック — メニュー"
+    "en": "RMB: menu",
+    "ru": "ПКМ: меню",
+    "uk": "ПКМ: меню",
+    "ja": "右クリック: メニュー"
   },
   "coding-help": {
-    "en": "{prefix}<aqua>Iron ingot</aqua> <gray>— variables. <yellow>Scaffolding</yellow> <gray>— new floor. A chest above the block is not placed: settings open in the menu.",
-    "ru": "{prefix}<aqua>Слиток железа</aqua> <gray>— переменные. <yellow>Строительные леса</yellow> <gray>— новый этаж. Сундук над блоком не ставится: настройки открываются меню.",
-    "uk": "{prefix}<aqua>Злиток заліза</aqua> <gray>— змінні. <yellow>Будівельні ліси</yellow> <gray>— новий поверх. Сундук над блоком не ставиться: налаштування відкриваються меню.",
-    "ja": "{prefix}<aqua>鉄インゴット</aqua> <gray>— 変数。<yellow>足場</yellow> <gray>— 新しい階。ブロック上のチェストは設置されません。設定はメニューで開きます。"
+    "en": "{prefix}<aqua>Iron ingot</aqua> <gray>,  variables. <yellow>Scaffolding</yellow> <gray>,  new floor. A chest above the block is not placed: settings open in the menu.",
+    "ru": "{prefix}<aqua>Слиток железа</aqua> <gray>,  переменные. <yellow>Строительные леса</yellow> <gray>,  новый этаж. Сундук над блоком не ставится: настройки открываются меню.",
+    "uk": "{prefix}<aqua>Злиток заліза</aqua> <gray>,  змінні. <yellow>Будівельні ліси</yellow> <gray>,  новий поверх. Сундук над блоком не ставиться: налаштування відкриваються меню.",
+    "ja": "{prefix}<aqua>鉄インゴット</aqua> <gray>,  変数。<yellow>足場</yellow> <gray>,  新しい階。ブロック上のチェストは設置されません。設定はメニューで開きます。"
   },
   "chat": {
     "en": "<gradient:#5eead4:#38bdf8>{player}</gradient><dark_gray>:</dark_gray> <white>{message}</white>",
@@ -349,9 +349,9 @@
   },
   "tools.brick-lore": {
     "en": "Right-click for the WorldEdit and world menu",
-    "ru": "ПКМ — быстрое меню WorldEdit и мира",
-    "uk": "ПКМ — швидке меню WorldEdit і світу",
-    "ja": "右クリック — WorldEdit とワールドメニュー"
+    "ru": "ПКМ: быстрое меню WorldEdit и мира",
+    "uk": "ПКМ: швидке меню WorldEdit і світу",
+    "ja": "右クリック: WorldEdit とワールドメニュー"
   },
   "tools.menu-title": {
     "en": "Build tools",

@@ -18,9 +18,9 @@
     "ja": "すべてのワールド"
   },
   "menu.hub-all-lore": {
-    "en": "Open worlds of the server. LMB — enter, RMB — favorite.",
-    "ru": "Открытые миры сервера. ЛКМ — войти, ПКМ — в избранное.",
-    "uk": "Відкриті світи сервера. ЛКМ — увійти, ПКМ — в обране.",
+    "en": "Open worlds of the server. LMB: enter, RMB: favorite.",
+    "ru": "Открытые миры сервера. ЛКМ: войти, ПКМ: в избранное.",
+    "uk": "Відкриті світи сервера. ЛКМ: увійти, ПКМ: в обране.",
     "ja": "サーバーの公開ワールド。左クリックで入室、右クリックでお気に入り。"
   },
   "menu.hub-mine": {
@@ -30,10 +30,10 @@
     "ja": "自分のワールド"
   },
   "menu.hub-mine-lore": {
-    "en": "Worlds you own. Shift+LMB — delete.",
-    "ru": "Миры, где ты владелец. Shift+ЛКМ — удалить.",
-    "uk": "Світи, де ти власник. Shift+ЛКМ — видалити.",
-    "ja": "あなたが所有するワールド。Shift+左クリックで削除。"
+    "en": "Worlds you own.",
+    "ru": "Миры, где ты владелец.",
+    "uk": "Світи, де ти власник.",
+    "ja": "あなたが所有するワールド。"
   },
   "menu.create-title": {
     "en": "New world",
@@ -306,22 +306,22 @@
     "ja": "説明なし"
   },
   "menu.icon-left": {
-    "en": "LMB — enter",
-    "ru": "ЛКМ — войти",
-    "uk": "ЛКМ — увійти",
-    "ja": "左クリック — 入室"
+    "en": "LMB: enter",
+    "ru": "ЛКМ: войти",
+    "uk": "ЛКМ: увійти",
+    "ja": "左クリック: 入室"
   },
   "menu.icon-right": {
-    "en": "RMB — favorite",
-    "ru": "ПКМ — избранное",
-    "uk": "ПКМ — в обране",
-    "ja": "右クリック — お気に入り"
+    "en": "RMB: favorite",
+    "ru": "ПКМ: избранное",
+    "uk": "ПКМ: в обране",
+    "ja": "右クリック: お気に入り"
   },
   "menu.icon-shift": {
-    "en": "Shift+LMB — delete",
-    "ru": "Shift+ЛКМ — удалить",
-    "uk": "Shift+ЛКМ — видалити",
-    "ja": "Shift+左クリック — 削除"
+    "en": "Shift+LMB: delete",
+    "ru": "Shift+ЛКМ: удалить",
+    "uk": "Shift+ЛКМ: видалити",
+    "ja": "Shift+左クリック: 削除"
   },
   "menu.players-title": {
     "en": "World players",
@@ -366,10 +366,10 @@
     "ja": "フィルター: {filter}"
   },
   "menu.filter-hint": {
-    "en": "LMB — switch filter",
-    "ru": "ЛКМ — переключить фильтр",
-    "uk": "ЛКМ — перемкнути фільтр",
-    "ja": "左クリック — フィルターを切り替え"
+    "en": "LMB: switch filter",
+    "ru": "ЛКМ: переключить фильтр",
+    "uk": "ЛКМ: перемкнути фільтр",
+    "ja": "左クリック: フィルターを切り替え"
   },
   "menu.filter-player-all": {
     "en": "All",
@@ -720,22 +720,22 @@
     "ja": "役割: {roles}"
   },
   "menu.head-left": {
-    "en": "LMB — manage rights",
-    "ru": "ЛКМ — управление правами",
-    "uk": "ЛКМ — керування правами",
-    "ja": "左クリック — 権限を管理"
+    "en": "LMB: manage rights",
+    "ru": "ЛКМ: управление правами",
+    "uk": "ЛКМ: керування правами",
+    "ja": "左クリック: 権限を管理"
   },
   "menu.head-right": {
-    "en": "RMB — teleport to player",
-    "ru": "ПКМ — телепорт к игроку",
-    "uk": "ПКМ — телепорт до гравця",
-    "ja": "右クリック — プレイヤーの元へ"
+    "en": "RMB: teleport to player",
+    "ru": "ПКМ: телепорт к игроку",
+    "uk": "ПКМ: телепорт до гравця",
+    "ja": "右クリック: プレイヤーの元へ"
   },
   "menu.head-shift-right": {
-    "en": "Shift+RMB — teleport to yourself",
-    "ru": "Shift+ПКМ — телепорт к себе",
-    "uk": "Shift+ПКМ — телепорт до себе",
-    "ja": "Shift+右クリック — 自分の元へ"
+    "en": "Shift+RMB: teleport to yourself",
+    "ru": "Shift+ПКМ: телепорт к себе",
+    "uk": "Shift+ПКМ: телепорт до себе",
+    "ja": "Shift+右クリック: 自分の元へ"
   },
   "menu.entity-type": {
     "en": "Type: {type}",
@@ -750,22 +750,22 @@
     "ja": "座標: {x}, {y}, {z}"
   },
   "menu.entity-left": {
-    "en": "LMB — teleport to entity",
-    "ru": "ЛКМ — телепорт к сущности",
-    "uk": "ЛКМ — телепорт до сутності",
-    "ja": "左クリック — エンティティの元へ"
+    "en": "LMB: teleport to entity",
+    "ru": "ЛКМ: телепорт к сущности",
+    "uk": "ЛКМ: телепорт до сутності",
+    "ja": "左クリック: エンティティの元へ"
   },
   "menu.entity-right": {
-    "en": "RMB — teleport to yourself",
-    "ru": "ПКМ — телепорт к себе",
-    "uk": "ПКМ — телепорт до себе",
-    "ja": "右クリック — 自分の元へ"
+    "en": "RMB: teleport to yourself",
+    "ru": "ПКМ: телепорт к себе",
+    "uk": "ПКМ: телепорт до себе",
+    "ja": "右クリック: 自分の元へ"
   },
   "menu.entity-shift-left": {
-    "en": "Shift+LMB — delete",
-    "ru": "Shift+ЛКМ — удалить",
-    "uk": "Shift+ЛКМ — видалити",
-    "ja": "Shift+左クリック — 削除"
+    "en": "Shift+LMB: delete",
+    "ru": "Shift+ЛКМ: удалить",
+    "uk": "Shift+ЛКМ: видалити",
+    "ja": "Shift+左クリック: 削除"
   },
   "menu.toggle-on": {
     "en": "On",
@@ -780,10 +780,10 @@
     "ja": "オフ"
   },
   "menu.toggle-hint": {
-    "en": "LMB — toggle",
-    "ru": "ЛКМ — переключить",
-    "uk": "ЛКМ — перемкнути",
-    "ja": "左クリック — 切り替え"
+    "en": "LMB: toggle",
+    "ru": "ЛКМ: переключить",
+    "uk": "ЛКМ: перемкнути",
+    "ja": "左クリック: 切り替え"
   },
   "catalog.shelf.all": {
     "en": "All worlds",
@@ -994,5 +994,143 @@
     "ru": "<#fbbf24><bold>Путь {n}/{total}</bold></#fbbf24>",
     "uk": "<#fbbf24><bold>Шлях {n}/{total}</bold></#fbbf24>",
     "ja": "<#fbbf24><bold>道 {n}/{total}</bold></#fbbf24>"
+  },
+  "menu.hub-shop": {
+    "en": "Coin shop",
+    "ru": "Магазин монет",
+    "uk": "Магазин монет",
+    "ja": "コインショップ"
+  },
+  "menu.hub-shop-lore": {
+    "en": "Ranks up to CORE, a balloon and extra world slots. Balance: {balance}",
+    "ru": "Ранги до CORE, шарик и слоты миров. Баланс: {balance}",
+    "uk": "Ранги до CORE, кулька і слоти світів. Баланс: {balance}",
+    "ja": "COREまでのランク、風船、ワールド枠。残高: {balance}"
+  },
+  "shop.coin-title": {
+    "en": "Coin shop",
+    "ru": "Магазин за монеты",
+    "uk": "Магазин за монети",
+    "ja": "コインショップ"
+  },
+  "shop.coin-balance": {
+    "en": "Balance: {balance}",
+    "ru": "Баланс: {balance}",
+    "uk": "Баланс: {balance}",
+    "ja": "残高: {balance}"
+  },
+  "shop.coin-balance-lore": {
+    "en": "Server coins. Buy ranks up to CORE forever.",
+    "ru": "Серверные монеты. Ранги можно взять до CORE навсегда.",
+    "uk": "Серверні монети. Ранги можна взяти до CORE назавжди.",
+    "ja": "サーバーコイン。ランクはCORE永久まで。"
+  },
+  "shop.coin-rank-lore": {
+    "en": "Price: {coins} coins. Click to buy.",
+    "ru": "Цена: {coins} монет. Нажми, чтобы купить.",
+    "uk": "Ціна: {coins} монет. Натисни, щоб купити.",
+    "ja": "価格: {coins} コイン。クリックで購入。"
+  },
+  "shop.coin-balloon": {
+    "en": "Balloon with a HeadDatabase head",
+    "ru": "Шарик с головой из HeadDatabase",
+    "uk": "Кулька з головою з HeadDatabase",
+    "ja": "HeadDatabaseの頭の風船"
+  },
+  "shop.coin-balloon-lore": {
+    "en": "One balloon for {coins} coins. Hold an HDB head or type its id. The head cannot be changed: buy a new balloon.",
+    "ru": "Один шарик за {coins} монет. Держи голову HDB или введи её номер. Голову менять нельзя: купи новый шарик.",
+    "uk": "Одна кулька за {coins} монет. Тримай голову HDB або введи її номер. Голову змінити не можна: купи нову кульку.",
+    "ja": "風船は1つ、{coins}コイン。HDBの頭を持つか番号を入力。頭は変更不可。新しい風船を買う。"
+  },
+  "shop.coin-balloon-none": {
+    "en": "You have no balloon yet.",
+    "ru": "Шарика пока нет.",
+    "uk": "Кульки поки немає.",
+    "ja": "風船はまだありません。"
+  },
+  "shop.coin-balloon-owned": {
+    "en": "Current head: {id}. A new purchase replaces it.",
+    "ru": "Сейчас голова {id}. Новая покупка заменит шарик.",
+    "uk": "Зараз голова {id}. Нова покупка замінить кульку.",
+    "ja": "現在の頭: {id}。再購入で置き換わります。"
+  },
+  "shop.coin-balloon-ask": {
+    "en": "Type the HeadDatabase head id in chat.",
+    "ru": "Напиши в чат номер головы из HeadDatabase.",
+    "uk": "Напиши в чат номер голови з HeadDatabase.",
+    "ja": "チャットにHeadDatabaseの頭番号を入力。"
+  },
+  "shop.coin-balloon-ok": {
+    "en": "Balloon bought for {coins} coins.",
+    "ru": "Шарик куплен за {coins} монет.",
+    "uk": "Кульку куплено за {coins} монет.",
+    "ja": "風船を{coins}コインで購入しました。"
+  },
+  "shop.coin-balloon-bad": {
+    "en": "HeadDatabase has no head with that id.",
+    "ru": "В HeadDatabase нет головы с таким номером.",
+    "uk": "У HeadDatabase немає голови з таким номером.",
+    "ja": "その番号の頭はHeadDatabaseにありません。"
+  },
+  "shop.coin-slot": {
+    "en": "+1 world slot",
+    "ru": "+1 слот мира",
+    "uk": "+1 слот світу",
+    "ja": "+1 ワールド枠"
+  },
+  "shop.coin-slot-lore": {
+    "en": "Next slot costs {coins} coins. Bought extras: {extra}/{max}. Price grows as 100 × n².",
+    "ru": "Следующий слот стоит {coins} монет. Докуплено: {extra}/{max}. Цена растёт как 100 × n².",
+    "uk": "Наступний слот коштує {coins} монет. Докуплено: {extra}/{max}. Ціна росте як 100 × n².",
+    "ja": "次の枠は{coins}コイン。追加済み: {extra}/{max}。価格は 100 × n²。"
+  },
+  "shop.coin-slot-ok": {
+    "en": "World slot bought for {coins} coins. Extra slots: {extra}.",
+    "ru": "Слот мира куплен за {coins} монет. Дополнительных слотов: {extra}.",
+    "uk": "Слот світу куплено за {coins} монет. Додаткових слотів: {extra}.",
+    "ja": "ワールド枠を{coins}コインで購入。追加枠: {extra}。"
+  },
+  "shop.coin-slot-max": {
+    "en": "You already bought the maximum extra world slots.",
+    "ru": "Дополнительные слоты миров уже куплены до предела.",
+    "uk": "Додаткові слоти світів уже куплені до межі.",
+    "ja": "追加ワールド枠は上限です。"
+  },
+  "shop.coin-poor": {
+    "en": "Need {coins} coins, you have {balance}.",
+    "ru": "Нужно {coins} монет, у тебя {balance}.",
+    "uk": "Потрібно {coins} монет, у тебе {balance}.",
+    "ja": "{coins}コイン必要です。所持: {balance}。"
+  },
+  "shop.coin-rank-ok": {
+    "en": "{title} bought for {coins} coins.",
+    "ru": "{title} куплен за {coins} монет.",
+    "uk": "{title} куплено за {coins} монет.",
+    "ja": "{title}を{coins}コインで購入しました。"
+  },
+  "shop.coin-rank-fail": {
+    "en": "LuckPerms did not grant the rank. Coins were returned.",
+    "ru": "LuckPerms не выдал ранг. Монеты возвращены.",
+    "uk": "LuckPerms не видав ранг. Монети повернено.",
+    "ja": "LuckPermsがランクを付与できませんでした。コインを戻しました。"
+  },
+  "shop.coin-rank-higher": {
+    "en": "You already have a higher rank.",
+    "ru": "У тебя уже более высокий ранг.",
+    "uk": "У тебе вже вищий ранг.",
+    "ja": "すでに上位ランクがあります。"
+  },
+  "shop.coin-no-lp": {
+    "en": "LuckPerms is not installed, ranks cannot be granted.",
+    "ru": "LuckPerms не установлен, ранг выдать нельзя.",
+    "uk": "LuckPerms не встановлено, ранг видати не можна.",
+    "ja": "LuckPermsがないためランクを付与できません。"
+  },
+  "shop.coin-no-hdb": {
+    "en": "HeadDatabase is not installed, balloons are closed.",
+    "ru": "HeadDatabase не установлен, шарики закрыты.",
+    "uk": "HeadDatabase не встановлено, кульки закриті.",
+    "ja": "HeadDatabaseがないため風船は買えません。"
   }
 }
